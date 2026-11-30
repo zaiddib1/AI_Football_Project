@@ -13,6 +13,9 @@ Rebuild it after main-page changes with `python scripts/build_visual_page.py` fr
   Open scoring details for definitions and examples. Expand the class-balance section for position-level results
   and corrected/new mismatches. The tuning section explains its scores separately.
 - **Accuracy & time:** compare eight measured configurations and inspect their timing/convergence.
+- **Feature importance:** switch between linear/logistic coefficient heatmaps and
+  held-out neural permutation importance, for fixed and tuned configurations.
+  PNG/PDF figures and CSV evidence are available directly from the view.
 - **Player styles:** defaults to the new WhoScored fit (21 statistics, 1,542 records).
   Search/filter the UMAP, inspect event profiles and compare styles within positions.
   A flow diagram shows how the same records regroup from 10 to 21 statistics.
@@ -44,6 +47,7 @@ The style maps retain their separate cohorts.
 - `app.js`: chart labels and summaries driven by saved results.
 - `model-interpretation.js`: takeaway numbers and scoring explanations.
 - `presentation.css`: larger charts, figures and the presentation layout.
+- `feature-importance.js`, `.css`: the importance charts and model/version controls.
 - `whoscored-styles.html`, `.js`, `.css`: the style map and feature-change flow.
 
 The main views prioritize charts and short takeaways. Scoring, preprocessing,
@@ -54,6 +58,25 @@ After frontend edits, rebuild both derived pages without fitting models:
 python scripts/build_visual_page.py
 python scripts/build_style_page.py
 ```
+
+To regenerate feature importance from the saved model experiment:
+
+```sh
+python scripts/analyze_feature_importance.py
+python scripts/export_feature_importance.py
+python scripts/build_visual_page.py
+python -m unittest discover -s tests -p test_feature_importance.py
+```
+
+The analysis reads existing full-data linear/logistic weights. Neural importance
+reconstructs the saved outer-fold fits and checks every unperturbed probability
+against archived predictions before shuffling each feature 20 times within its
+held-out fold. The tuned neural view describes the nested selection procedure;
+its fold configurations can differ from the final full-data network. No search
+or feature selection is repeated. Original results, pipelines and notebooks are
+checksum-verified as unchanged. `results/feature_importance/latest.json` selects
+the completed analysis. `--resume <analysis-directory>` reuses verified checkpoints
+when code, dependencies, inputs and settings are identical.
 
 ## Refresh the display data
 

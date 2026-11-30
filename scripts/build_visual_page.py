@@ -46,12 +46,12 @@ def main():
         marker = '<section id="panel-cases" role="tabpanel" aria-labelledby="tab-cases" class="view" hidden>'
         html = html.replace(marker,marker+'''
       <div class="case-photo-banner"><img src="assets/photos/football.webp" width="1200" height="1600" alt="A football on a green pitch" loading="lazy"><div><span>Behind the statistics</span><h2>15 players. Different stories.</h2><p>Profiles, comparisons and model predictions from the saved records.</p></div></div>''')
-    icon_map = {'models':'chart','runtime':'clock','styles':'pitch','cases':'people'}
+    icon_map = {'models':'chart','importance':'chart','runtime':'clock','styles':'pitch','cases':'people'}
     def decorate(match):
         start,view,label = match.groups()
         if '<svg' in label:return match.group(0)
         return start+f'<svg class="icon" aria-hidden="true"><use href="#icon-{icon_map[view]}"/></svg>'+label+'</button>'
-    html = re.sub(r'(<button[^>]*data-view="(models|runtime|styles|cases)"[^>]*>)(.*?)</button>',decorate,html)
+    html = re.sub(r'(<button[^>]*data-view="(models|importance|runtime|styles|cases)"[^>]*>)(.*?)</button>',decorate,html)
     if 'id="visual-photo-credits"' not in html:
         html = html.replace('<h3>Reproducibility</h3>', '<h3 id="visual-photo-credits">Photography</h3><p>Photos by <a href="https://unsplash.com/photos/wnmtuxbOuAs" target="_blank" rel="noreferrer">Willian Justen de Vasconcellos</a> and <a href="https://unsplash.com/photos/kl6VSadl5mA" target="_blank" rel="noreferrer">Joshua Hoehne</a> / Unsplash.</p><h3>Reproducibility</h3>', 1)
     script = (SITE/'app.js').read_text()

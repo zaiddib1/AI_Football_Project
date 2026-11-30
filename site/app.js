@@ -542,7 +542,7 @@
     if (caseId) view = 'cases';
     const tuningRequested = view === 'tuning';
     if (tuningRequested) view = 'models';
-    if (!['models', 'runtime', 'styles', 'cases'].includes(view)) view = 'models';
+    if (!['models', 'importance', 'runtime', 'styles', 'cases'].includes(view)) view = 'models';
     state.view = view;
     for (const tab of document.querySelectorAll('[data-view]')) {
       const active = tab.dataset.view === view;
@@ -555,6 +555,7 @@
       if (tuningRequested && D.tuning) ready.then(() => $('tuning-section').scrollIntoView({block: 'start'}));
     }
     if (view === 'runtime') renderRuntime();
+    if (view === 'importance') window.dispatchEvent(new Event('football-importance-show'));
     if (view === 'styles') { renderStyles(); renderPositions(); }
     if (view === 'cases') { renderCases(); if (caseId) openCase(caseId); }
   }

@@ -1,0 +1,19 @@
+.importance-grid{display:grid;grid-template-columns:minmax(0,2.7fr) minmax(240px,1fr);gap:36px;align-items:start}
+.importance-chart{height:740px;width:100%;min-width:0;overflow:hidden}
+.importance-aside{border-left:1px solid var(--line);padding-left:26px;min-width:0}
+.importance-aside>h3{font-size:1rem;color:var(--muted);font-weight:400;margin-bottom:24px}
+.importance-finding{border-bottom:1px solid var(--line);padding:0 0 22px;margin-bottom:22px}
+.importance-finding span{display:block;color:var(--accent);font-size:1.2rem;margin-bottom:5px}
+.importance-finding strong{display:block;font-size:1.55rem;font-weight:500;line-height:1.2;overflow-wrap:anywhere;letter-spacing:-.025em}
+.importance-finding small{display:block;color:var(--muted);font-size:.875rem;margin-top:8px}
+.importance-top b{display:block;font-size:2.7rem;color:var(--accent);letter-spacing:-.04em;margin-top:16px;font-weight:500}
+.importance-process{padding:0;list-style:none;color:var(--muted);font-size:.95rem;line-height:1.4;margin-top:30px}
+.importance-process li{padding:10px 0}.importance-process li:not(:last-child):after{content:'↓';display:block;color:var(--accent);margin-top:12px;font-size:1.4rem}
+.importance-downloads{display:flex;gap:14px;align-items:center;font-size:.8rem}
+.importance-sample{font-size:.875rem;color:var(--muted);margin:0 0 10px auto}
+/* Five views remain reachable without compressing their names on a phone. */
+.tabs{display:flex;max-width:100%;overflow-x:auto;gap:28px;scrollbar-width:thin}
+.tabs button{flex:0 0 auto;white-space:nowrap;min-height:48px}
+.explorer-nav{max-width:100%;overflow:hidden}
+@media(max-width:900px){.importance-grid{grid-template-columns:1fr}.importance-aside{border-left:0;border-top:1px solid var(--line);padding:22px 0 0}.importance-aside>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.importance-process{display:flex;flex-wrap:wrap;gap:15px}.importance-process li:not(:last-child):after{content:'→';display:inline;margin-left:12px}.importance-finding strong{font-size:1.35rem}}
+@media(max-width:540px){.importance-chart{height:700px}.importance-aside>div{grid-template-columns:1fr}.importance-finding{padding-bottom:18px;margin-bottom:0}.importance-sample{margin:0}.importance-top b{font-size:2.4rem}.importance-downloads{font-size:.8rem}.tabs{gap:22px}.importance-process{font-size:.85rem}}
