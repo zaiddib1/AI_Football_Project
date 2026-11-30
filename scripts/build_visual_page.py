@@ -52,8 +52,8 @@ def main():
         if '<svg' in label:return match.group(0)
         return start+f'<svg class="icon" aria-hidden="true"><use href="#icon-{icon_map[view]}"/></svg>'+label+'</button>'
     html = re.sub(r'(<button[^>]*data-view="(models|runtime|styles|cases)"[^>]*>)(.*?)</button>',decorate,html)
-    if 'class="photo-credit"' not in html:
-        html = html.replace('</footer>','''</footer><p class="photo-credit">Photography: <a href="https://unsplash.com/photos/wnmtuxbOuAs" target="_blank" rel="noreferrer">Willian Justen de Vasconcellos</a> &amp; <a href="https://unsplash.com/photos/kl6VSadl5mA" target="_blank" rel="noreferrer">Joshua Hoehne</a> / Unsplash.</p>''',1)
+    if 'id="visual-photo-credits"' not in html:
+        html = html.replace('<h3>Reproducibility</h3>', '<h3 id="visual-photo-credits">Photography</h3><p>Photos by <a href="https://unsplash.com/photos/wnmtuxbOuAs" target="_blank" rel="noreferrer">Willian Justen de Vasconcellos</a> and <a href="https://unsplash.com/photos/kl6VSadl5mA" target="_blank" rel="noreferrer">Joshua Hoehne</a> / Unsplash.</p><h3>Reproducibility</h3>', 1)
     script = (SITE/'app.js').read_text()
     if 'class="case-avatar"' not in script:
         script = script.replace('return `<article class="case-card"><div><h3>',

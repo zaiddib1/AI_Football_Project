@@ -39,7 +39,7 @@
   }
 
   function plot(id, traces, chartLayout) {
-    return Plotly.react($(id), traces, chartLayout, {responsive: true, displaylogo: false, scrollZoom: false,
+    return Plotly.react($(id), traces, chartLayout, {responsive: true, displaylogo: false, displayModeBar: false, scrollZoom: false,
       modeBarButtonsToRemove: ['select2d', 'lasso2d', 'autoScale2d'],
       toImageButtonOptions: {filename: `football-${id}`, format: 'png', scale: 2}});
   }
@@ -59,9 +59,8 @@
 
   function initCohort() {
     $('cohort-strip').innerHTML = [
-      `<span><b>${num(D.cohort.comparison_records)}</b> matched records</span>`,
-      `<span><b>${num(D.cohort.unique_players)}</b> unique players</span>`,
-      `<span><b>${num(D.cohort.multi_position_records)}</b> multi-position records</span>`,
+      `<span><b>${num(D.cohort.comparison_records)}</b> records</span>`,
+      '<span><b>12 → 23</b> predictors</span>',
       '<span><b>5 folds</b> grouped by player</span>',
     ].join('');
     const reconciliation = D.reconciliation;
@@ -95,14 +94,14 @@
       return f[metric] > baseline[metric];
     }).length;
     $('fold-conclusion').textContent = evaluation === 'cv'
-      ? `${foldImprovement} of 5 folds improve on this accuracy measure.`
+      ? `${foldImprovement}/5 folds improve`
       : `The holdout contains ${arms.Baseline.n_holdout} matched records before any single-position restriction.`;
     const notes = {
-      any_position_accuracy: `A prediction is correct if it matches any official label. ${D.cohort.multi_position_records} multi-position records have more than one valid answer.`,
-      primary_accuracy: 'Only the first official position counts as correct. Alternative position labels do not add valid answers.',
-      single_position_accuracy: 'Only players with a single official position are evaluated. The denominator is smaller than the full cohort.',
+      any_position_accuracy: 'Correct = any listed position matches',
+      primary_accuracy: 'Correct = first-listed position matches',
+      single_position_accuracy: 'Single-position records only',
     };
-    $('model-metric-note').textContent = `${notes[metric]} ${evaluation === 'cv' ? 'CV scores pool held-out predictions across all five folds.' : 'This holdout overlaps the CV population; it is not an independent replication.'}`;
+    $('model-metric-note').textContent = `${notes[metric]} · ${evaluation === 'cv' ? 'player-grouped CV' : 'player-group holdout'}`;
     $('model-table').querySelector('tbody').innerHTML = D.models.map((m) => {
       const b = m.result.arms.Baseline[evaluation][metric];
       const a = m.result.arms['Baseline + advanced'][evaluation][metric];
@@ -114,7 +113,7 @@
       y: D.models.map((m) => 100 * m.result.arms[arm][evaluation][metric]),
       text: D.models.map((m) => pct(m.result.arms[arm][evaluation][metric])),
       customdata: D.models.map((m) => m.id), textposition: 'outside', cliponaxis: false,
-      textfont: {size: 13, color: index ? COLORS.accent : COLORS.muted},
+      textfont: {size: innerWidth < 600 ? 14 : 19, color: index ? COLORS.accent : COLORS.muted},
       marker: {color: index ? D.models.map((m) => m.id === kind ? COLORS.accent : '#7b9e86') : COLORS.baseline,
         line: {color: D.models.map((m) => m.id === kind ? '#d1dfd5' : 'rgba(0,0,0,0)'), width: 1}},
       hovertemplate: `%{x}<br>${index ? 'Advanced' : 'Baseline'}: %{y:.2f}%<extra></extra>`,
@@ -123,7 +122,7 @@
       margin: {l: 55, r: 12, t: 48, b: 42},
       yaxis: {range: [0, 108], tickvals: [0, 20, 40, 60, 80, 100], ticksuffix: '%', gridcolor: COLORS.grid,
         zeroline: false, tickfont: {color: COLORS.muted, size: 12}},
-      xaxis: {showgrid: false, tickfont: {color: COLORS.text, size: 13}, fixedrange: true},
+      xaxis: {showgrid: false, tickfont: {color: COLORS.text, size: innerWidth < 600 ? 13 : 16}, fixedrange: true},
       legend: {orientation: 'h', x: 0, y: 1.22, font: {size: 12, color: COLORS.muted}},
     }));
     clickHandler('model-chart', (event) => {
@@ -160,7 +159,7 @@
     $('tuning-prompt').hidden = false;
     const rows = D.tuning.summary;
     const count = Object.values(D.tuning.candidate_counts).reduce((a, b) => a + b, 0);
-    $('tuning-description').textContent = `Evaluate ${num(count)} configurations through ${num(count * 18)} inner-validation fits, using all 23 predictors.`;
+    $('tuning-description').textContent = `${num(count)} configurations · ${num(count * 18)} inner-validation fits`;
     const mapping = {
       accuracy: ['fixed_accuracy', 'nested_tuned_accuracy'],
       primary_accuracy: ['fixed_primary_accuracy', 'tuned_primary_accuracy'],
@@ -182,14 +181,14 @@
     const duration = (value) => value >= 60 ? `${(value / 60).toFixed(1)} min` : `${value.toFixed(1)} s`;
     $('tuning-cost-table').querySelector('tbody').innerHTML = rows.map((row) => `<tr><th scope="row">${escape(row.model_label)}</th><td>${duration(row.search_wall_seconds)}</td><td>${(row.fixed_final_fit_seconds * 1000).toFixed(2)} ms</td><td>${(row.tuned_final_fit_seconds * 1000).toFixed(2)} ms</td></tr>`).join('');
     $('tuning-cost-note').textContent = `Search includes five nested selections plus final full-data selection, with ${D.tuning.parallel_workers} candidate workers. Final fitting uses all ${num(D.cohort.comparison_records)} records: median of three fresh fits, one numerical-library thread. ${D.tuning.cpu}. Search time and fitting time have different scopes.`;
-    const improved = rows.filter((row) => row.nested_tuned_accuracy > row.fixed_accuracy + 1e-10).length;
-    $('tuning-takeaway').textContent = `Parameter selection improves any-listed outer-CV accuracy for ${improved} of the ${rows.length} model families. The cost table separates the search from fitting the final model.`;
+    const improved = rows.filter((row) => row[tunedKey] > row[fixedKey] + 1e-10).length;
+    $('tuning-takeaway').innerHTML = `<strong>${improved}/${rows.length}</strong><span>model families improve</span>`;
     const scale = metric === 'macro_f1' ? 1 : 100;
     const traces = [false, true].map((tuned) => ({type: 'bar', name: tuned ? 'Nested parameter selection' : 'Fixed advanced configuration',
       x: rows.map((row) => row.model === 'linear' ? 'Linear family' : row.model_label),
       y: rows.map((row) => scale * row[tuned ? tunedKey : fixedKey]),
       text: rows.map((row) => metric === 'macro_f1' ? row[tuned ? tunedKey : fixedKey].toFixed(3) : pct(row[tuned ? tunedKey : fixedKey])),
-      textposition: 'outside', cliponaxis: false, textfont: {color: tuned ? COLORS.accent : COLORS.muted, size: 13},
+      textposition: 'outside', cliponaxis: false, textfont: {color: tuned ? COLORS.accent : COLORS.muted, size: innerWidth < 600 ? 14 : 19},
       marker: {color: tuned ? COLORS.accent : COLORS.baseline}, customdata: rows.map((row) => row.model),
       hovertemplate: '%{x}<br>%{text}<extra></extra>',
     }));
@@ -197,7 +196,7 @@
       margin: {l: 55, r: 12, t: 48, b: 42},
       yaxis: {range: [0, scale * 1.08], tickvals: [0, .2, .4, .6, .8, 1].map((v) => v * scale), ticksuffix: metric === 'macro_f1' ? '' : '%',
         gridcolor: COLORS.grid, zeroline: false, tickfont: {color: COLORS.muted, size: 12}},
-      xaxis: {showgrid: false, tickfont: {color: COLORS.text, size: 12}, fixedrange: true},
+      xaxis: {showgrid: false, tickfont: {color: COLORS.text, size: innerWidth < 600 ? 13 : 16}, fixedrange: true},
       legend: {orientation: 'h', x: 0, y: 1.22, font: {size: 12, color: COLORS.muted}},
     }));
     clickHandler('tuning-chart', (event) => {
@@ -228,9 +227,10 @@
       ['Mean actual iterations', row.mean_actual_iterations == null ? 'Not applicable' : row.mean_actual_iterations.toFixed(1)],
       ['Convergence warnings', `${row.convergence_warnings_per_repeat} / repeat`]];
     $('runtime-config').innerHTML = settings.map(([key, value]) => `<dt>${escape(key)}</dt><dd>${escape(value)}</dd>`).join('');
+    $('runtime-warning').hidden = row.convergence_warnings_per_repeat === 0;
     $('runtime-warning').textContent = row.convergence_warnings_per_repeat > 0
-      ? 'Some fits reached the iteration cap. A warning indicates incomplete convergence, not a measured loss of predictive quality.'
-      : 'No convergence warnings in these fits. Convergence alone does not guarantee better held-out accuracy.';
+      ? `${row.convergence_warnings_per_repeat} fits reached the iteration cap` : '';
+
   }
 
   async function renderRuntime() {

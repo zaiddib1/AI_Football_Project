@@ -23,7 +23,7 @@
       <p id="reading-holdout-note" hidden>Select 5-fold CV to compare performance within the three recorded position groups.</p>
       <a class="text-link" href="downloads/model-interpretation.json" download>Download interpretation counts</a>
     </details>`;
-  $('cohort-strip').before(section);
+  document.querySelector('#panel-models > .model-grid').after(section);
   if ($('tuning-takeaway')) {
     const note=document.createElement('div');note.id='tuning-reading';note.className='tuning-reading';
     $('tuning-takeaway').after(note);

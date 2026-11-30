@@ -9,12 +9,13 @@ snapshot are separate so concurrent main-layout edits do not remove the visual p
 Rebuild it after main-page changes with `python scripts/build_visual_page.py` from the repository root.
 
 - **Position models:** select a model, accuracy definition and evaluation split;
-  read matching/mismatching record counts, the effect of adding statistics and examples
-  of the scoring rules. Expand the class-balance section for position-level results
+  see large accuracy figures, added correct predictions and error reduction.
+  Open scoring details for definitions and examples. Expand the class-balance section for position-level results
   and corrected/new mismatches. The tuning section explains its scores separately.
 - **Accuracy & time:** compare eight measured configurations and inspect their timing/convergence.
 - **Player styles:** defaults to the new WhoScored fit (21 statistics, 1,542 records).
   Search/filter the UMAP, inspect event profiles and compare styles within positions.
+  A flow diagram shows how the same records regroup from 10 to 21 statistics.
   Use **Clustering data** to switch to the preserved original CSV study, or open
   [the new map directly](whoscored-styles.html). Player-story map links select their original snapshot.
 - **Player stories:** filter fifteen player records, compare event profiles and open a player on the map.
@@ -36,6 +37,23 @@ Roma/Parma records remain excluded for inconsistent source exposure; two minute
 threshold edge cases remain outside the exact 270-minute cohort. The optional
 1,245-record rounding sensitivity is not used in the displayed model results.
 The style maps retain their separate cohorts.
+
+## Edit the presentation
+
+- `index.html`: headings, navigation and static copy.
+- `app.js`: chart labels and summaries driven by saved results.
+- `model-interpretation.js`: takeaway numbers and scoring explanations.
+- `presentation.css`: larger charts, figures and the presentation layout.
+- `whoscored-styles.html`, `.js`, `.css`: the style map and feature-change flow.
+
+The main views prioritize charts and short takeaways. Scoring, preprocessing,
+source reconciliation and diagnostics open through disclosures or Methods & data.
+After frontend edits, rebuild both derived pages without fitting models:
+
+```sh
+python scripts/build_visual_page.py
+python scripts/build_style_page.py
+```
 
 ## Refresh the display data
 
