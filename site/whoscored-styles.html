@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Player styles · WhoScored edition</title>
+  <link rel="stylesheet" href="whoscored-styles.css">
+  <script defer src="assets/plotly.min.js"></script>
+  <script defer src="assets/whoscored-styles-data.js"></script>
+  <script defer src="whoscored-styles.js"></script>
+</head>
+<body><main>
+  <header><a href="visual.html#styles">Football Role Explorer</a><span>2026/27 · WhoScored edition</span></header>
+  <h1>More than a position.</h1>
+  <p class="intro">Five playing styles. Discover the differences within each position.</p>
+  <div class="summary" id="ws-summary" aria-live="polite"></div>
+  <section aria-labelledby="map-title">
+    <div class="section-heading"><h2 id="map-title">Explore player styles</h2><button id="ws-download">Download visible players</button></div>
+    <div class="controls">
+      <label class="search">Player or club<input id="ws-search" type="search" placeholder="Try Pedri or Barcelona" autocomplete="off"></label>
+      <label>League<select id="ws-league"><option value="all">All five leagues</option></select></label>
+      <label>Position<select id="ws-position"><option value="all">All positions</option><option>DF</option><option>MF</option><option>FW</option></select></label>
+      <label>Style<select id="ws-style"><option value="all">All styles</option></select></label>
+      <label>Color by<select id="ws-color"><option value="style">Playing style</option><option value="position">Official position</option></select></label>
+      <label>UMAP neighbors<select id="ws-layout"><option>30</option><option>15</option><option>50</option></select></label>
+      <label>Minimum minutes<input id="ws-minutes" type="number" min="180" step="10" value="180"></label>
+      <button id="ws-reset">Reset filters</button>
+    </div>
+    <div class="map-grid">
+      <div class="card"><p id="ws-count" aria-live="polite"></p><div id="ws-legend" class="key-row" role="list" aria-label="Map colors"></div><div id="ws-map" class="map" role="img" aria-label="Interactive UMAP of WhoScored player styles"></div><p id="ws-empty" hidden>No players match. Reset the filters or try another name.</p><p class="caption">Nearby points have similar event profiles · UMAP is a display, not a pitch.</p></div>
+      <aside class="card"><h3 id="ws-player">Select a player</h3><p id="ws-player-meta"></p><p id="ws-player-style"></p><div id="ws-player-chart" class="profile" role="img" aria-label="Selected player's largest standardized feature differences"></div><p class="caption">Bars: player · dots: style mean · cohort standard deviations</p><details><summary>All statistics and assignment stability</summary><p id="ws-stability"></p><div class="table-wrap"><table><caption>Player rates and units</caption><thead><tr><th>Statistic</th><th>Value</th><th>Unit</th></tr></thead><tbody id="ws-rates"></tbody></table></div></details></aside>
+    </div>
+    <div id="ws-player-list" class="player-list" aria-label="Matching players"></div>
+  </section>
+  <section aria-labelledby="profiles-title"><h2 id="profiles-title">What distinguishes the groups?</h2><p>Five groups, defined by their event profiles.</p><div id="ws-style-cards" class="style-cards"></div><details><summary>Compare standardized cluster profiles</summary><div id="ws-heatmap" class="heatmap" role="img" aria-label="Standardized event profiles of the five WhoScored clusters"></div><p class="caption">Cohort standard deviations. All rates have equal variance after scaling; correlated columns can still give a football action extra weight.</p></details></section>
+  <section aria-labelledby="positions-title"><h2 id="positions-title">One position, several playing styles</h2><p id="ws-position-takeaway"></p><div id="ws-position-legend" class="key-row" role="list" aria-label="Style colors"></div><div id="ws-position-chart" class="positions" role="img" aria-label="Playing styles within official WhoScored positions"></div><p class="caption">Positions are WhoScored's broad Defender/Midfielder/Forward categories, revealed only after fitting. They differ from the older CSV's first-listed labels. DF/MF/FW were never included in the feature matrix.</p></section>
+  <section class="method" aria-labelledby="feature-change-title">
+    <h2 id="feature-change-title">More statistics. Different groups.</h2>
+    <div class="feature-comparison"><div><strong>10 → 21</strong><span>statistics · same 1,542 records</span></div><div><strong id="ws-comparison-score"></strong><span>adjusted Rand agreement · 1 = identical</span></div></div>
+    <div id="ws-feature-flow" class="feature-flow" role="img" aria-label="Player records moving between the five core-statistic groups and the five enriched-statistic groups"></div>
+    <p class="caption">How the same records regroup after adding features. Exploratory styles; no ground-truth style label.</p>
+    <details id="ws-methods"><summary>Sample exclusions, reliability and reproduction</summary>
+      <p id="ws-comparison"></p><p class="source-note">Updated from the saved 21 November WhoScored captures. Every count uses exact minutes; pass completion remains a percentage. This population differs from the original CSV study.</p>
+      <div id="ws-method-details"></div>
+      <h3>Preprocessing</h3><ol class="preprocessing-flow"><li>Per-90 counts</li><li>Median imputation</li><li>Standard scaling</li><li>K-means · k = 5</li></ol>
+      <dl class="method-facts"><dt>Rates</dt><dd>90 × total / exact minutes. Pass completion stays a percentage; per-game averages are not per-90 rates.</dd><dt>Missing values</dt><dd>None in this eligible snapshot; observed zeros stay zero. Preprocessing belongs to the fitting pipeline.</dd><dt>Excluded from fitting</dt><dd>Identity, club, league, minutes, age, birth year, positions and ratings. Season aggregates have no match-date field.</dd><dt>Source limitations</dt><dd><code>foulGiven</code> / <code>foulCommitted</code> direction is unverified; omitted from compact profile charts. xG and xA are unavailable.</dd><dt>Interpretation</dt><dd>Positions are revealed after fitting. Labels describe event profiles, not player quality. UMAP is only a display; filters and layouts do not refit clusters.</dd><dt>Sensitivity</dt><dd>Passes and accurate passes are correlated. Reduced-feature and higher-minute fits test sensitivity. Resampling refits preprocessing and K-means; agreement is descriptive stability, not held-out accuracy.</dd></dl>
+      <div class="method-downloads"><a href="downloads/whoscored-style-cohort-audit.csv" download>Sample audit</a><a href="downloads/whoscored-player-styles.csv" download>All player assignments</a><a href="downloads/whoscored-style-manifest.json" download>Methods and source hashes</a><a href="visual.html?style-source=original#styles">Original CSV map</a></div>
+    </details>
+  </section>
+</main></body></html>

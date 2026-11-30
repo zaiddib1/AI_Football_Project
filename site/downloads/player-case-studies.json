@@ -1,0 +1,1998 @@
+[
+  {
+    "id": "haaland",
+    "source_row": 887,
+    "name": "Erling Haaland",
+    "club": "Manchester City",
+    "title": "A scorer’s profile, without the crossing.",
+    "theme": "Shooting",
+    "body": "A high-volume-shooter cluster can contain very different event mixes. This record combines high goal and shot rates with no recorded crosses. Compare it with Mbappé rather than treating the shared cluster as an identical role.",
+    "compare_with": "mbappe",
+    "highlights": [
+      {
+        "key": "Gls_p90",
+        "label": "Goals",
+        "value": 1.0137672090112642,
+        "unit": "per 90",
+        "percentile": 99.05660377358491
+      },
+      {
+        "key": "Sh_p90",
+        "label": "Shots",
+        "value": 3.8297872340425534,
+        "unit": "per 90",
+        "percentile": 96.49595687331536
+      },
+      {
+        "key": "Crs_p90",
+        "label": "Crosses",
+        "value": 0.0,
+        "unit": "per 90",
+        "percentile": 8.153638814016173
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 12.39795918367347,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 0.5510204081632653,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 64.44444444444444,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 1.010204081632653,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 2.1122448979591835,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 0.5510204081632653,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 980,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        }
+      }
+    ],
+    "official_positions": [
+      "FW"
+    ],
+    "source_player_id": 315227,
+    "source_team_id": 167
+  },
+  {
+    "id": "mbappe",
+    "source_row": 1375,
+    "name": "Kylian Mbappé",
+    "club": "Real Madrid",
+    "title": "Same cluster. A different shot volume.",
+    "theme": "Shooting",
+    "body": "Both Mbappé and Haaland fall into the high-volume-shooter group, but their shot and crossing rates differ. The five-cluster label is a useful summary, not a complete description of either player.",
+    "compare_with": "haaland",
+    "highlights": [
+      {
+        "key": "Sh_p90",
+        "label": "Shots",
+        "value": 5.31027466937945,
+        "unit": "per 90",
+        "percentile": 99.25876010781671
+      },
+      {
+        "key": "Gls_p90",
+        "label": "Goals",
+        "value": 1.0986775178026449,
+        "unit": "per 90",
+        "percentile": 99.52830188679245
+      },
+      {
+        "key": "Ast_p90",
+        "label": "Assists",
+        "value": 0.18311291963377416,
+        "unit": "per 90",
+        "percentile": 74.7978436657682
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 31.675977653631286,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 1.675977653631285,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 86.24338624338624,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 0.0,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 0.08379888268156424,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 3.100558659217877,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 1074,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        }
+      }
+    ],
+    "official_positions": [
+      "FW"
+    ],
+    "source_player_id": 300713,
+    "source_team_id": 52
+  },
+  {
+    "id": "kane",
+    "source_row": 1056,
+    "name": "Harry Kane",
+    "club": "Bayern Munich",
+    "title": "A shooter with an assist signal.",
+    "theme": "Shooting",
+    "body": "Shot volume and assists coexist in this record. Compare Kane with another high-volume shooter to see a contribution that a single forward label, or even a single style label, can hide.",
+    "compare_with": "mbappe",
+    "highlights": [
+      {
+        "key": "Sh_p90",
+        "label": "Shots",
+        "value": 5.353697749196141,
+        "unit": "per 90",
+        "percentile": 99.39353099730458
+      },
+      {
+        "key": "Ast_p90",
+        "label": "Assists",
+        "value": 0.8681672025723473,
+        "unit": "per 90",
+        "percentile": 99.7978436657682
+      },
+      {
+        "key": "Gls_p90",
+        "label": "Goals",
+        "value": 0.5787781350482315,
+        "unit": "per 90",
+        "percentile": 93.93530997304582
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 25.959183673469386,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 2.693877551020408,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 79.71698113207547,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 0.8571428571428571,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 0.9795918367346939,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 0.7346938775510204,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 735,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        }
+      }
+    ],
+    "official_positions": [
+      "FW"
+    ],
+    "source_player_id": 83532,
+    "source_team_id": 37
+  },
+  {
+    "id": "yamal",
+    "source_row": 2247,
+    "name": "Lamine Yamal",
+    "club": "Barcelona",
+    "title": "Two position labels. One shooting profile.",
+    "theme": "Labels & roles",
+    "body": "The supplied record lists FW,MF. Any-listed scoring accepts either prediction, while first-listed scoring accepts only FW. His shooting profile makes this a concrete example of why those accuracy definitions differ.",
+    "compare_with": "saka",
+    "highlights": [
+      {
+        "key": "Sh_p90",
+        "label": "Shots",
+        "value": 5.8934517203107655,
+        "unit": "per 90",
+        "percentile": 99.7978436657682
+      },
+      {
+        "key": "Ast_p90",
+        "label": "Assists",
+        "value": 0.6992230854605993,
+        "unit": "per 90",
+        "percentile": 98.71967654986523
+      },
+      {
+        "key": "Crs_p90",
+        "label": "Crosses",
+        "value": 2.796892341842397,
+        "unit": "per 90",
+        "percentile": 76.88679245283019
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 52.37185929648241,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 3.708542713567839,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 78.58376511226253,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 0.18090452261306533,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 0.0,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 4.432160804020101,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 995,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": false
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": false
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": false
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": false
+        },
+        "tuned": {
+          "label": "FW",
+          "correct": true,
+          "primary_correct": true
+        }
+      }
+    ],
+    "official_positions": [
+      "FW",
+      "MF"
+    ],
+    "source_player_id": 480249,
+    "source_team_id": 65
+  },
+  {
+    "id": "vinicius",
+    "source_row": 1036,
+    "name": "Vinicius Júnior",
+    "club": "Real Madrid",
+    "title": "When a position label meets an attacking profile.",
+    "theme": "Labels & roles",
+    "body": "This dataset records MF as the official label. An FW prediction remains an error against that label, even if the event profile looks attacking. The disagreement is evidence to inspect, not permission to relabel the target.",
+    "compare_with": "yamal",
+    "highlights": [
+      {
+        "key": "Sh_p90",
+        "label": "Shots",
+        "value": 3.5628227194492257,
+        "unit": "per 90",
+        "percentile": 95.01347708894879
+      },
+      {
+        "key": "Fld_p90",
+        "label": "Fouls drawn",
+        "value": 3.5628227194492257,
+        "unit": "per 90",
+        "percentile": 99.25876010781671
+      },
+      {
+        "key": "Gls_p90",
+        "label": "Goals",
+        "value": 0.1549053356282272,
+        "unit": "per 90",
+        "percentile": 66.44204851752022
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 28.76923076923077,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 2.0,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 79.14438502673796,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 0.0,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 0.0,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 2.1538461538461537,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 585,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "FW",
+          "correct": false,
+          "primary_correct": false
+        },
+        "advanced": {
+          "label": "FW",
+          "correct": false,
+          "primary_correct": false
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "FW",
+          "correct": false,
+          "primary_correct": false
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      }
+    ],
+    "official_positions": [
+      "MF"
+    ],
+    "source_player_id": 337782,
+    "source_team_id": 52
+  },
+  {
+    "id": "saka",
+    "source_row": 1873,
+    "name": "Bukayo Saka",
+    "club": "Arsenal",
+    "title": "A midfield label with a wide event mix.",
+    "theme": "Midfield variety",
+    "body": "Saka and Bellingham share the supplied MF label and the shots-and-fouls-drawn cluster. Their crossing rates still differ substantially. Inspect the individual rates rather than treating either shared label as a complete playing style.",
+    "compare_with": "bellingham",
+    "highlights": [
+      {
+        "key": "Crs_p90",
+        "label": "Crosses",
+        "value": 4.077181208053691,
+        "unit": "per 90",
+        "percentile": 87.93800539083558
+      },
+      {
+        "key": "Sh_p90",
+        "label": "Shots",
+        "value": 2.5671140939597317,
+        "unit": "per 90",
+        "percentile": 84.09703504043127
+      },
+      {
+        "key": "TklW_p90",
+        "label": "Tackles won",
+        "value": 1.2080536912751678,
+        "unit": "per 90",
+        "percentile": 67.58760107816711
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 33.95659432387312,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 1.5025041736227045,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 80.53097345132744,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 1.0517529215358932,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 0.4507512520868113,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 1.2020033388981637,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 599,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "FW",
+          "correct": false,
+          "primary_correct": false
+        },
+        "advanced": {
+          "label": "FW",
+          "correct": false,
+          "primary_correct": false
+        },
+        "tuned": {
+          "label": "FW",
+          "correct": false,
+          "primary_correct": false
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "FW",
+          "correct": false,
+          "primary_correct": false
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      }
+    ],
+    "official_positions": [
+      "MF"
+    ],
+    "source_player_id": 367185,
+    "source_team_id": 13
+  },
+  {
+    "id": "bellingham",
+    "source_row": 215,
+    "name": "Jude Bellingham",
+    "club": "Real Madrid",
+    "title": "One midfield label, several statistical stories.",
+    "theme": "Midfield variety",
+    "body": "Compare this shots-and-fouls-drawn profile with Pedri’s low-event profile. Both records say MF; their shot, foul and defensive-event mixes explain why a position label alone is an incomplete summary.",
+    "compare_with": "pedri",
+    "highlights": [
+      {
+        "key": "Sh_p90",
+        "label": "Shots",
+        "value": 2.3958333333333335,
+        "unit": "per 90",
+        "percentile": 80.39083557951483
+      },
+      {
+        "key": "Gls_p90",
+        "label": "Goals",
+        "value": 0.4166666666666667,
+        "unit": "per 90",
+        "percentile": 88.94878706199461
+      },
+      {
+        "key": "TklW_p90",
+        "label": "Tackles won",
+        "value": 1.4583333333333333,
+        "unit": "per 90",
+        "percentile": 80.5256064690027
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 42.55741127348643,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 2.066805845511482,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 88.74172185430463,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 0.6576200417536534,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 0.6576200417536534,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 2.8183716075156577,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 958,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "FW",
+          "correct": false,
+          "primary_correct": false
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      }
+    ],
+    "official_positions": [
+      "MF"
+    ],
+    "source_player_id": 379868,
+    "source_team_id": 52
+  },
+  {
+    "id": "pedri",
+    "source_row": 1673,
+    "name": "Pedri",
+    "club": "Barcelona",
+    "title": "“Low-event” is not a quality rating.",
+    "theme": "Feature blind spots",
+    "body": "The style model sees ten event rates and omits passing volume and pass completion. The later WhoScored record adds those variables. Read the low-event label as a description of this limited feature set, not an assessment of player quality.",
+    "compare_with": "vitinha",
+    "highlights": [
+      {
+        "key": "Sh_p90",
+        "label": "Shots",
+        "value": 0.8388814913448736,
+        "unit": "per 90",
+        "percentile": 38.67924528301887
+      },
+      {
+        "key": "TklW_p90",
+        "label": "Tackles won",
+        "value": 1.1984021304926764,
+        "unit": "per 90",
+        "percentile": 66.64420485175202
+      },
+      {
+        "key": "Ast_p90",
+        "label": "Assists",
+        "value": 0.2396804260985353,
+        "unit": "per 90",
+        "percentile": 80.39083557951483
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 83.51829988193624,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 2.3376623376623376,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 91.34860050890585,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 0.9563164108618654,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 0.10625737898465171,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 0.8500590318772137,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 847,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "DF",
+          "correct": false,
+          "primary_correct": false
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "DF",
+          "correct": false,
+          "primary_correct": false
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "DF",
+          "correct": false,
+          "primary_correct": false
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      }
+    ],
+    "official_positions": [
+      "MF"
+    ],
+    "source_player_id": 402197,
+    "source_team_id": 65
+  },
+  {
+    "id": "fernandes",
+    "source_row": 693,
+    "name": "Bruno Fernandes",
+    "club": "Manchester Utd",
+    "title": "Crossing volume separates midfield records.",
+    "theme": "Midfield variety",
+    "body": "Crossing is the clearest elevated event in this record, which belongs to the crossing-and-assist group. Compare him with Rice: they share the cluster, but the underlying crossing and assist rates remain different.",
+    "compare_with": "rice",
+    "highlights": [
+      {
+        "key": "Crs_p90",
+        "label": "Crosses",
+        "value": 6.75,
+        "unit": "per 90",
+        "percentile": 97.37196765498652
+      },
+      {
+        "key": "Sh_p90",
+        "label": "Shots",
+        "value": 3.125,
+        "unit": "per 90",
+        "percentile": 91.0377358490566
+      },
+      {
+        "key": "Ast_p90",
+        "label": "Assists",
+        "value": 0.125,
+        "unit": "per 90",
+        "percentile": 66.27358490566037
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 59.333333333333336,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 2.5555555555555554,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 80.89887640449439,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 0.2222222222222222,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 0.1111111111111111,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 0.2222222222222222,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 810,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      }
+    ],
+    "official_positions": [
+      "MF"
+    ],
+    "source_player_id": 123761,
+    "source_team_id": 32
+  },
+  {
+    "id": "rice",
+    "source_row": 1788,
+    "name": "Declan Rice",
+    "club": "Arsenal",
+    "title": "A crossing-and-assist profile inside midfield.",
+    "theme": "Midfield variety",
+    "body": "Rice’s record is assigned to crossing-and-assist profiles, while Camavinga’s is assigned to ball-winning profiles. Their common MF label conceals that distinction in these particular event statistics.",
+    "compare_with": "camavinga",
+    "highlights": [
+      {
+        "key": "Ast_p90",
+        "label": "Assists",
+        "value": 0.5921052631578947,
+        "unit": "per 90",
+        "percentile": 97.67520215633422
+      },
+      {
+        "key": "Crs_p90",
+        "label": "Crosses",
+        "value": 3.789473684210526,
+        "unit": "per 90",
+        "percentile": 85.64690026954179
+      },
+      {
+        "key": "Int_p90",
+        "label": "Interceptions",
+        "value": 1.1842105263157894,
+        "unit": "per 90",
+        "percentile": 68.86792452830188
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 72.69649334945586,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 1.8500604594921404,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 90.11976047904191,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 1.958887545344619,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 1.1970979443772671,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 0.7617896009673518,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 827,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "DF",
+          "correct": false,
+          "primary_correct": false
+        },
+        "tuned": {
+          "label": "DF",
+          "correct": false,
+          "primary_correct": false
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "DF",
+          "correct": false,
+          "primary_correct": false
+        },
+        "advanced": {
+          "label": "DF",
+          "correct": false,
+          "primary_correct": false
+        },
+        "tuned": {
+          "label": "DF",
+          "correct": false,
+          "primary_correct": false
+        }
+      }
+    ],
+    "official_positions": [
+      "MF"
+    ],
+    "source_player_id": 332325,
+    "source_team_id": 13
+  },
+  {
+    "id": "camavinga",
+    "source_row": 347,
+    "name": "Eduardo Camavinga",
+    "club": "Real Madrid",
+    "title": "A ball-winning profile with a small sample.",
+    "theme": "Midfield variety",
+    "body": "The ball-winning group adds another midfield example. This source record has relatively few minutes, so its per-90 rates should be read with that exposure in mind; a short snapshot is not a settled season-long role.",
+    "compare_with": "rice",
+    "highlights": [
+      {
+        "key": "TklW_p90",
+        "label": "Tackles won",
+        "value": 1.2244897959183674,
+        "unit": "per 90",
+        "percentile": 68.59838274932615
+      },
+      {
+        "key": "Int_p90",
+        "label": "Interceptions",
+        "value": 1.2244897959183674,
+        "unit": "per 90",
+        "percentile": 70.95687331536388
+      },
+      {
+        "key": "Min",
+        "label": "Minutes",
+        "value": 294.0,
+        "unit": "minutes",
+        "percentile": null
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 72.24489795918367,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 0.9183673469387755,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 92.37288135593221,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 1.836734693877551,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 0.9183673469387755,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 0.9183673469387755,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 294,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      }
+    ],
+    "official_positions": [
+      "MF"
+    ],
+    "source_player_id": 369109,
+    "source_team_id": 52
+  },
+  {
+    "id": "vandijk",
+    "source_row": 2167,
+    "name": "Virgil van Dijk",
+    "club": "Liverpool",
+    "title": "What a quiet event profile leaves out.",
+    "theme": "Feature blind spots",
+    "body": "The original style inputs omit clearances and aerial duels. The later WhoScored record includes both. Their absence helps explain why a low-event cluster cannot summarize the full defensive contribution captured by a richer dataset.",
+    "compare_with": "bastoni",
+    "highlights": [
+      {
+        "key": "Int_p90",
+        "label": "Interceptions",
+        "value": 1.3333333333333333,
+        "unit": "per 90",
+        "percentile": 75.57277628032345
+      },
+      {
+        "key": "TklW_p90",
+        "label": "Tackles won",
+        "value": 0.5555555555555556,
+        "unit": "per 90",
+        "percentile": 27.526954177897572
+      },
+      {
+        "key": "Sh_p90",
+        "label": "Shots",
+        "value": 0.5555555555555556,
+        "unit": "per 90",
+        "percentile": 25.067385444743934
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 68.6,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 0.5,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 88.48396501457727,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 7.1,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 3.8,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 0.0,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 900,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        }
+      }
+    ],
+    "official_positions": [
+      "DF"
+    ],
+    "source_player_id": 95408,
+    "source_team_id": 26
+  },
+  {
+    "id": "hakimi",
+    "source_row": 896,
+    "name": "Achraf Hakimi",
+    "club": "Paris SG",
+    "title": "A defender label with an attacking event profile.",
+    "theme": "Labels & roles",
+    "body": "The supplied DF label sits alongside a shots-and-fouls-drawn style. Compare the held-out predictions across feature sets: if a model says MF, that is still a mismatch with the recorded label, not proof that the model discovered the correct position.",
+    "compare_with": "bastoni",
+    "highlights": [
+      {
+        "key": "Sh_p90",
+        "label": "Shots",
+        "value": 3.015873015873016,
+        "unit": "per 90",
+        "percentile": 89.75741239892183
+      },
+      {
+        "key": "Crs_p90",
+        "label": "Crosses",
+        "value": 2.5396825396825395,
+        "unit": "per 90",
+        "percentile": 73.98921832884096
+      },
+      {
+        "key": "Gls_p90",
+        "label": "Goals",
+        "value": 0.47619047619047616,
+        "unit": "per 90",
+        "percentile": 91.40835579514824
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 82.35204855842186,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 1.9119878603945373,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 90.21558872305141,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 0.40971168437025796,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 0.2731411229135053,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 1.3657056145675266,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 659,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "MF",
+          "correct": false,
+          "primary_correct": false
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": false,
+          "primary_correct": false
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": false,
+          "primary_correct": false
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "MF",
+          "correct": false,
+          "primary_correct": false
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": false,
+          "primary_correct": false
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": false,
+          "primary_correct": false
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "MF",
+          "correct": false,
+          "primary_correct": false
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": false,
+          "primary_correct": false
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": false,
+          "primary_correct": false
+        }
+      }
+    ],
+    "official_positions": [
+      "DF"
+    ],
+    "source_player_id": 320834,
+    "source_team_id": 304
+  },
+  {
+    "id": "vitinha",
+    "source_row": 2200,
+    "name": "Vitinha",
+    "club": "Paris SG",
+    "title": "Passing volume sits outside the style model.",
+    "theme": "Feature blind spots",
+    "body": "This is the Paris SG record, not the different player also named Vitinha at Genoa. Its low-event cluster omits passing; the separate WhoScored panel shows that missing dimension. Identity and feature coverage both matter before drawing conclusions.",
+    "compare_with": "pedri",
+    "highlights": [
+      {
+        "key": "Sh_p90",
+        "label": "Shots",
+        "value": 2.1465076660988074,
+        "unit": "per 90",
+        "percentile": 76.28032345013477
+      },
+      {
+        "key": "Ast_p90",
+        "label": "Assists",
+        "value": 0.15332197614991483,
+        "unit": "per 90",
+        "percentile": 70.61994609164421
+      },
+      {
+        "key": "TklW_p90",
+        "label": "Tackles won",
+        "value": 0.7666098807495741,
+        "unit": "per 90",
+        "percentile": 40.76819407008086
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 121.81952662721893,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 2.1301775147928996,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 92.6775956284153,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 1.198224852071006,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 0.13313609467455623,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 0.665680473372781,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 676,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "DF",
+          "correct": false,
+          "primary_correct": false
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "DF",
+          "correct": false,
+          "primary_correct": false
+        },
+        "advanced": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "MF",
+          "correct": true,
+          "primary_correct": true
+        }
+      }
+    ],
+    "official_positions": [
+      "MF"
+    ],
+    "source_player_id": 384887,
+    "source_team_id": 304
+  },
+  {
+    "id": "bastoni",
+    "source_row": 187,
+    "name": "Alessandro Bastoni",
+    "club": "Inter",
+    "title": "Two defenders can share a cluster, not a profile.",
+    "theme": "Feature blind spots",
+    "body": "Bastoni and Van Dijk share a DF label and a low-event cluster in this snapshot, yet their crossing rates differ. Five clusters compress a continuous feature space; the comparison chart keeps those within-cluster differences visible.",
+    "compare_with": "vandijk",
+    "highlights": [
+      {
+        "key": "Crs_p90",
+        "label": "Crosses",
+        "value": 2.3586206896551722,
+        "unit": "per 90",
+        "percentile": 71.69811320754717
+      },
+      {
+        "key": "Int_p90",
+        "label": "Interceptions",
+        "value": 0.7448275862068966,
+        "unit": "per 90",
+        "percentile": 44.94609164420485
+      },
+      {
+        "key": "TklW_p90",
+        "label": "Tackles won",
+        "value": 0.8689655172413793,
+        "unit": "per 90",
+        "percentile": 47.7088948787062
+      }
+    ],
+    "advanced": [
+      {
+        "key": "passes_p90",
+        "label": "Passes",
+        "value": 83.85365853658537,
+        "unit": "per 90"
+      },
+      {
+        "key": "key_passes_p90",
+        "label": "Key passes",
+        "value": 0.7682926829268293,
+        "unit": "per 90"
+      },
+      {
+        "key": "pass_completion_pct",
+        "label": "Pass completion",
+        "value": 91.62303664921465,
+        "unit": "%"
+      },
+      {
+        "key": "clearances_p90",
+        "label": "Clearances",
+        "value": 2.6341463414634148,
+        "unit": "per 90"
+      },
+      {
+        "key": "aerial_duels_won_p90",
+        "label": "Aerial duels won",
+        "value": 1.0975609756097562,
+        "unit": "per 90"
+      },
+      {
+        "key": "successful_dribbles_p90",
+        "label": "Successful dribbles",
+        "value": 0.21951219512195122,
+        "unit": "per 90"
+      }
+    ],
+    "advanced_minutes": 820,
+    "predictions": [
+      {
+        "model": "linear",
+        "baseline": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "logistic",
+        "baseline": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        }
+      },
+      {
+        "model": "neural",
+        "baseline": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "advanced": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        },
+        "tuned": {
+          "label": "DF",
+          "correct": true,
+          "primary_correct": true
+        }
+      }
+    ],
+    "official_positions": [
+      "DF"
+    ],
+    "source_player_id": 329665,
+    "source_team_id": 75
+  }
+]

@@ -1,0 +1,3 @@
+arm,features,records,fit_transform_seconds,silhouette,inertia_per_feature_record
+WhoScored core,10,1542,0.08039108302909881,0.1403120399243694,0.5908234312560846
+WhoScored core + advanced,21,1542,0.06963141699088737,0.12195495685075931,0.5919770922928649

@@ -1,0 +1,74 @@
+# Football Role Explorer
+
+Open **[index.html](index.html)** in a browser. The complete site works offline;
+keep this folder's files together. No Python server, package install or account is needed to view it.
+
+The **[visual edition](visual.html)** adds locally bundled football photography and original
+icons. It includes the same analyses and all 15 player stories. Its entry point and frontend
+snapshot are separate so concurrent main-layout edits do not remove the visual preview.
+Rebuild it after main-page changes with `python scripts/build_visual_page.py` from the repository root.
+
+- **Position models:** select a model, accuracy definition and evaluation split;
+  read matching/mismatching record counts, the effect of adding statistics and examples
+  of the scoring rules. Expand the class-balance section for position-level results
+  and corrected/new mismatches. The tuning section explains its scores separately.
+- **Accuracy & time:** compare eight measured configurations and inspect their timing/convergence.
+- **Player styles:** defaults to the new WhoScored fit (21 statistics, 1,542 records).
+  Search/filter the UMAP, inspect event profiles and compare styles within positions.
+  Use **Clustering data** to switch to the preserved original CSV study, or open
+  [the new map directly](whoscored-styles.html). Player-story map links select their original snapshot.
+- **Player stories:** filter fifteen player records, compare event profiles and open a player on the map.
+
+Model configurations open in wide sections below the charts, with grouped settings,
+plain-language explanations, neural layer diagrams and a separate exact-values appendix.
+The fixed comparison and the final configuration selected by tuning are labelled separately.
+Exact comparison results remain available in expandable sections.
+All charts, controls and downloads work without a network connection.
+
+The methods dialog explains sample sizes, units, target definitions and limitations.
+CSV/JSON downloads contain the evidence behind the page. The page does not fit models.
+
+The position views now use the **1,243-record reconciled cohort**: all three fixed
+model families, both feature sets, the runtime benchmark and the nested parameter
+search are rebuilt together. The 154 recovered records include reviewed name
+aliases and country-metadata discrepancies retained as flags. Twenty-three
+Roma/Parma records remain excluded for inconsistent source exposure; two minute
+threshold edge cases remain outside the exact 270-minute cohort. The optional
+1,245-record rounding sensitivity is not used in the displayed model results.
+The style maps retain their separate cohorts.
+
+## Refresh the display data
+
+From the repository root, after reproducing the saved results:
+
+```sh
+python -m pip install -r requirements/site.txt
+python scripts/run_reconciled_position_models.py --jobs 4
+python scripts/build_site_data.py
+python scripts/build_visual_page.py
+python scripts/update_whoscored_styles.py --exports-only
+python -m unittest discover -s tests -p test_static_site.py
+python -m unittest discover -s tests -p 'test_whoscored_style*.py'
+```
+
+The exporter verifies source hashes, benchmark/model agreement and player-profile alignment.
+`results/position_experiments/latest.json` selects one completed model/search/benchmark
+bundle for every position view and download. An incomplete training run cannot
+activate itself. Earlier 1,089-record results remain in `results/position_models/`
+and `results/hyperparameter_search/`; the new runs use distinct directories with
+the `_reconciled` suffix. Resume an interrupted new search with
+`python scripts/run_reconciled_position_models.py --jobs 4 --resume <dated-search-directory>`.
+It also regenerates interpretation counts from saved predictions, without fitting models.
+Refresh only those explanations with `python scripts/build_model_interpretation.py`.
+Browser tests require Google Chrome. Plotly.js is bundled locally with its MIT license.
+
+For HTTP preview: `python3 -m http.server 8000 --directory site`, then open
+`http://localhost:8000`. For static hosting, use this entire `site/` folder as the publish
+directory. Links work under a project subpath. Use `#models`, `#runtime` or `#styles`
+at the end of the URL to start a slide demonstration on a particular view.
+Use `#tuning` to jump to the parameter-search results, `#cases` to open player stories,
+or `#case/pedri` to open a specific player record.
+
+Photographs are bundled locally with [source credits](assets/photos/README.md); the SVG
+icons are original artwork. The cases keep the November 2 style snapshot separate from
+the later WhoScored collection. CSV/JSON case downloads preserve the exact record identities.

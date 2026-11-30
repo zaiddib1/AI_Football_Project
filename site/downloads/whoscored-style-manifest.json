@@ -1,0 +1,242 @@
+{
+  "signature": "f0390e5227ed0c26116c1c59bea170a551c1926e39ed82bbc7a2839b96d904b9:9df822517af3342de75e358eac29bcaa68b3775b20e720697e2a8d8fadb76abc:4fea2a3e41f33fde08db9117561c56788fa1c7cec7ea9308705b89f18e31b512:2a4f381d382034fb99be7992d39b7d07592432ff4f048d2ddaa1b7040157884a:b9ee1502ed8aa1ad837c711a105e4cf4dabb4c101c3fe206e577c76871953e3a:e255327f76816abf6cb7b24a0e0d37ab2a27b5c4125492bf465e6883149ab9e2:f879d39c29f7de67ab11ca6033832e233c27fdb88f8e8fccb96b85eb1efb1ac2:06a9b276cde57e6207168b7c946813000d627d0e2d1c40d60015493387c4a57f",
+  "season": "2026/2027",
+  "records": 1542,
+  "unique_players": 1540,
+  "minimum_minutes": 180,
+  "features": [
+    "Sh_p90",
+    "SoT_p90",
+    "Gls_p90",
+    "Ast_p90",
+    "Crs_p90",
+    "Int_p90",
+    "TklW_p90",
+    "foulGiven_p90",
+    "foulCommitted_p90",
+    "Off_p90",
+    "key_passes_p90",
+    "passes_p90",
+    "accurate_passes_p90",
+    "pass_completion_pct",
+    "long_balls_p90",
+    "successful_dribbles_p90",
+    "aerial_duels_won_p90",
+    "clearances_p90",
+    "blocks_p90",
+    "dispossessions_p90",
+    "poor_controls_p90"
+  ],
+  "baseline_features": [
+    "Sh_p90",
+    "SoT_p90",
+    "Gls_p90",
+    "Ast_p90",
+    "Crs_p90",
+    "Int_p90",
+    "TklW_p90",
+    "foulGiven_p90",
+    "foulCommitted_p90",
+    "Off_p90"
+  ],
+  "added_features": [
+    "key_passes_p90",
+    "passes_p90",
+    "accurate_passes_p90",
+    "pass_completion_pct",
+    "long_balls_p90",
+    "successful_dribbles_p90",
+    "aerial_duels_won_p90",
+    "clearances_p90",
+    "blocks_p90",
+    "dispossessions_p90",
+    "poor_controls_p90"
+  ],
+  "feature_labels": {
+    "Sh_p90": "Shots",
+    "SoT_p90": "Shots on target",
+    "Gls_p90": "Goals",
+    "Ast_p90": "Assists",
+    "Crs_p90": "Crosses",
+    "Int_p90": "Interceptions",
+    "TklW_p90": "Tackles won",
+    "foulGiven_p90": "Fouls: source foulGiven",
+    "foulCommitted_p90": "Fouls: source foulCommitted",
+    "Off_p90": "Offsides",
+    "key_passes_p90": "Key passes",
+    "passes_p90": "Passes",
+    "accurate_passes_p90": "Accurate passes",
+    "pass_completion_pct": "Pass completion",
+    "long_balls_p90": "Long balls",
+    "successful_dribbles_p90": "Successful dribbles",
+    "aerial_duels_won_p90": "Aerial duels won",
+    "clearances_p90": "Clearances",
+    "blocks_p90": "Blocks",
+    "dispossessions_p90": "Dispossessions",
+    "poor_controls_p90": "Poor controls"
+  },
+  "position_labels_in_fit": false,
+  "position_comparison_source": "WhoScored positionText broad category; NOT the older CSV first-listed label",
+  "exposure_rule": "Same source player ID, club, competition, appearances and exact minutes in all feature blocks",
+  "foul_semantics": "The two source foul fields are retained verbatim; their drawn/committed direction is not independently verified.",
+  "config": {
+    "k": 5,
+    "n_init": 30,
+    "random_state": 42,
+    "imputation": "median",
+    "scaling": "StandardScaler; all 21 columns have equal variance",
+    "umap_neighbors": [
+      30,
+      15,
+      50
+    ],
+    "umap_min_dist": 0.15,
+    "umap_metric": "euclidean",
+    "umap_compatibility_layout": true,
+    "stability_refits": 20,
+    "stability_sample_fraction": 0.8
+  },
+  "quality": {
+    "source_player_club_records": 2327,
+    "advanced_source_records": 2326,
+    "advanced_only_records": 0,
+    "exact_duplicate_category_rows_removed": 0,
+    "duplicate_eligible_record_ids": 0,
+    "exclusion_counts": {
+      "included": 1542,
+      "fewer_than_180_minutes": 618,
+      "excluded_goalkeeper": 140,
+      "baseline_advanced_exposure_mismatch": 27
+    },
+    "missing_feature_values": {
+      "Sh_p90": 0,
+      "SoT_p90": 0,
+      "Gls_p90": 0,
+      "Ast_p90": 0,
+      "Crs_p90": 0,
+      "Int_p90": 0,
+      "TklW_p90": 0,
+      "foulGiven_p90": 0,
+      "foulCommitted_p90": 0,
+      "Off_p90": 0,
+      "key_passes_p90": 0,
+      "passes_p90": 0,
+      "accurate_passes_p90": 0,
+      "pass_completion_pct": 0,
+      "long_balls_p90": 0,
+      "successful_dribbles_p90": 0,
+      "aerial_duels_won_p90": 0,
+      "clearances_p90": 0,
+      "blocks_p90": 0,
+      "dispossessions_p90": 0,
+      "poor_controls_p90": 0
+    },
+    "feature_dtypes": {
+      "Sh_p90": "float64",
+      "SoT_p90": "float64",
+      "Gls_p90": "float64",
+      "Ast_p90": "float64",
+      "Crs_p90": "float64",
+      "Int_p90": "float64",
+      "TklW_p90": "float64",
+      "foulGiven_p90": "float64",
+      "foulCommitted_p90": "float64",
+      "Off_p90": "float64",
+      "key_passes_p90": "float64",
+      "passes_p90": "float64",
+      "accurate_passes_p90": "float64",
+      "pass_completion_pct": "float64",
+      "long_balls_p90": "float64",
+      "successful_dribbles_p90": "float64",
+      "aerial_duels_won_p90": "float64",
+      "clearances_p90": "float64",
+      "blocks_p90": "float64",
+      "dispossessions_p90": "float64",
+      "poor_controls_p90": "float64"
+    },
+    "baseline_capture_finished_utc": {
+      "de Bundesliga": "2026-11-21T19:00:13.898Z",
+      "eng Premier League": "2026-11-21T18:58:51.566Z",
+      "es La Liga": "2026-11-21T18:59:32.835Z",
+      "fr Ligue 1": "2026-11-21T19:02:09.648Z",
+      "it Serie A": "2026-11-21T19:01:28.161Z"
+    },
+    "position_counts": {
+      "DF": 609,
+      "MF": 537,
+      "FW": 396
+    }
+  },
+  "baseline_enriched_ari": 0.24700547770915485,
+  "resampling_ari_mean": 0.9000182202674306,
+  "umap_seconds": {
+    "30": 7.783887374971528,
+    "15": 2.062785124988295,
+    "50": 3.010788457992021
+  },
+  "inputs": {
+    "data/sources/position_baselines/bundesliga_baseline.json": "9df822517af3342de75e358eac29bcaa68b3775b20e720697e2a8d8fadb76abc",
+    "data/sources/position_baselines/epl_baseline.json": "4fea2a3e41f33fde08db9117561c56788fa1c7cec7ea9308705b89f18e31b512",
+    "data/sources/position_baselines/laliga_baseline.json": "2a4f381d382034fb99be7992d39b7d07592432ff4f048d2ddaa1b7040157884a",
+    "data/sources/position_baselines/ligue1_baseline.json": "b9ee1502ed8aa1ad837c711a105e4cf4dabb4c101c3fe206e577c76871953e3a",
+    "data/sources/position_baselines/seriea_baseline.json": "e255327f76816abf6cb7b24a0e0d37ab2a27b5c4125492bf465e6883149ab9e2",
+    "data/processed/players_advanced_whoscored_2026_2027_totals.csv": "f879d39c29f7de67ab11ca6033832e233c27fdb88f8e8fccb96b85eb1efb1ac2",
+    "data/processed/players_advanced_whoscored_2026_2027_per90.csv": "06a9b276cde57e6207168b7c946813000d627d0e2d1c40d60015493387c4a57f"
+  },
+  "processed_sha256": "9bc3119d3b5dc1d5d86b535f95383995cb9090fa24b4614297ee6638f2306c64",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "umap-learn": "0.6.0"
+  },
+  "interpretation": "Exploratory clusters, not accuracy or player quality. Between-space silhouettes are descriptive, not a test of improvement.",
+  "artifacts": {
+    "cohort_audit.csv": "6588d2f0778e035b4788f3034b94f33111710623c59d1075e2e60d9b55231bb5",
+    "baseline_enriched_transition_counts.csv": "825a640f548be4af80c5b3e206cf0759f532fb8b0171397cdea4287da57a277c",
+    "representative_players.csv": "abc04de0440336b0015fdfd7f6670aa1e7f1c94c390bd4bcd9348c002e133506",
+    "cluster_position_counts.csv": "7ad3394654c7e28e21897628d074ac33066c06a2dab7948a19974fe0676d055e",
+    "player_style_assignments.csv": "f0393fd9cafe4d077b6eff267371ff589406359e85798fbfccbe92ba3a3ba5ac",
+    "cluster_profiles_standardized.csv": "fe157b5f316583462d62371117c6985ee2fddb0b1eb53b91d7acb395c5f20f9d",
+    "standardized_clustering_features.csv": "644f033a8e47d584084257e313b9a3841be0b973f39824c77f679cb6ea3d2b51",
+    "same_cohort_comparison.csv": "08f995fa4c0e1c2fa64cd94b97c74ffa8a13d8eea1818287b58edb7a1601fbc2",
+    "cluster_count_diagnostics.csv": "c279d4040880c92c9dc59280c95d4efee4cde6cd6d73ce5fbd9516f3562f0cd7",
+    "sensitivity.csv": "422c23c5cd881871ff3913ce1a665930fee68f06bbee05461b5f3b8b99156d5d",
+    "position_style_percent.csv": "bcdeb020c39878abf031a342d1d671338bb3123359442954a2cc93557fa11aae",
+    "cluster_descriptions.csv": "275b3eb914e246b9fa24961e75a430ad01008c4d1ce718c64be8bd10851bea1f",
+    "resampling_stability.csv": "c5fcc09c54f94254bceeb85c2afb97db809603840121e6de02c743a65fce275d",
+    "cluster_profiles_per90.csv": "29b8b0c18af0960bc38ae828b21c054e750fe0ea1f3d3bde95c541eeb4014279"
+  },
+  "styles": [
+    {
+      "cluster": 0,
+      "style": "Aerial and clearance specialists",
+      "description": "Above-average clearances, blocks, aerial duels and long balls; relatively little shooting or dribbling.",
+      "records": 335
+    },
+    {
+      "cluster": 1,
+      "style": "Creative dribblers and crossers",
+      "description": "High key-pass, crossing, dribbling and assist rates, with above-average shooting.",
+      "records": 321
+    },
+    {
+      "cluster": 2,
+      "style": "High-volume passers",
+      "description": "High passing volume and completion, with lower shooting volume. These passing events were absent from the original map.",
+      "records": 275
+    },
+    {
+      "cluster": 3,
+      "style": "Shot-focused profiles",
+      "description": "High shots, shots on target, goals and offsides; lower passing volume and completion.",
+      "records": 221
+    },
+    {
+      "cluster": 4,
+      "style": "Ball-winning generalists",
+      "description": "Above-average tackles won and interceptions, with lower passing and shooting volume. A broad, mixed group rather than a sharply isolated role.",
+      "records": 390
+    }
+  ]
+}

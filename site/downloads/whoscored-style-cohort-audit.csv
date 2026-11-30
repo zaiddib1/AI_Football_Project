@@ -1,0 +1,2328 @@
+source_player_id,source_team_id,Player,Squad,Comp,MP,Min,position_text,status
+10454,611,Djibril Sidibé,Le Mans,fr Ligue 1,5,279,Defender,included
+13754,37,Manuel Neuer,Bayern Munich,de Bundesliga,5,405,Goalkeeper,excluded_goalkeeper
+19580,71,Lorenzo De Silvestri,Bologna,it Serie A,1,32,Defender,fewer_than_180_minutes
+20874,80,Luka Modric,AC Milan,it Serie A,11,747,Midfielder,included
+23220,71,Matteo Darmian,Bologna,it Serie A,6,429,Defender,included
+24444,607,Olivier Giroud,Lille,fr Ligue 1,9,427,Forward,included
+24845,39,Edin Dzeko,Schalke 04,de Bundesliga,7,203,Forward,included
+25191,613,Axel Witsel,Nice,fr Ligue 1,9,667,Midfielder,included
+28421,75,Henrikh Mkhitaryan,Inter,it Serie A,6,277,Midfielder,included
+38128,2889,Nemanja Matic,Sassuolo,it Serie A,10,743,Midfielder,included
+39187,7614,Ørjan Nyland,RB Leipzig,de Bundesliga,1,90,Goalkeeper,excluded_goalkeeper
+39308,15,Danny Welbeck,Chelsea,eng Premier League,9,153,Forward,fewer_than_180_minutes
+39722,86,David Alaba,Udinese,it Serie A,2,64,Defender,fewer_than_180_minutes
+41073,72,Duván Zapata,Torino,it Serie A,4,40,Forward,fewer_than_180_minutes
+43415,607,Benjamin André,Lille,fr Ligue 1,8,554,Midfielder,included
+44120,59,Pierre-Emerick Aubameyang,Deportivo de A Coruna,es La Liga,10,716,Forward,included
+44189,56,Sergio Canales,Racing Santander,es La Liga,12,896,Midfielder,included
+56057,53,Yuri Berchiche,Athletic Club,es La Liga,10,816,Defender,included
+61610,72,Ricardo Rodríguez,Torino,it Serie A,2,63,Defender,fewer_than_180_minutes
+64846,248,Lukás Hrádecky,Monaco,fr Ligue 1,10,900,Goalkeeper,excluded_goalkeeper
+66424,2832,Kevin Trapp,Paris FC,fr Ligue 1,9,810,Goalkeeper,excluded_goalkeeper
+67369,839,Péter Gulácsi,Villarreal,es La Liga,8,720,Goalkeeper,excluded_goalkeeper
+68393,86,Christian Kabasele,Udinese,it Serie A,7,499,Defender,included
+68659,15,Jordan Henderson,Chelsea,eng Premier League,6,515,Midfielder,included
+69467,45,Timothy Chandler,Eintracht Frankfurt,de Bundesliga,2,24,Defender,fewer_than_180_minutes
+69877,183,Adam Smith,Bournemouth,eng Premier League,11,938,Defender,included
+70087,278,Stephan El Shaarawy,Genoa,it Serie A,7,334,Forward,included
+71757,796,Christopher Trimmel,Union Berlin,de Bundesliga,5,130,Defender,fewer_than_180_minutes
+71824,211,Pascal Groß,Brighton,eng Premier League,10,881,Midfielder,included
+71833,614,Anthony Lopes,Angers,fr Ligue 1,10,900,Goalkeeper,excluded_goalkeeper
+73084,276,Kevin De Bruyne,Napoli,it Serie A,11,624,Midfielder,included
+73265,70,Leandro Cabrera,Espanyol,es La Liga,10,900,Defender,included
+73379,65,Wojciech Szczesny,Barcelona,es La Liga,1,45,Goalkeeper,excluded_goalkeeper
+73380,174,Chris Wood,Nottingham Forest,eng Premier League,9,129,Forward,fewer_than_180_minutes
+73798,52,Thibaut Courtois,Real Madrid,es La Liga,11,990,Goalkeeper,excluded_goalkeeper
+75217,1211,Andrej Kramaric,Hoffenheim,de Bundesliga,10,320,Forward,included
+75919,819,Kiko Femenía,Getafe,es La Liga,8,334,Defender,included
+76662,63,Jan Oblak,Atletico Madrid,es La Liga,12,1080,Goalkeeper,excluded_goalkeeper
+77397,71,Lukasz Skorupski,Bologna,it Serie A,9,810,Goalkeeper,excluded_goalkeeper
+77417,819,Nemanja Gudelj,Getafe,es La Liga,10,824,Midfielder,included
+77440,1211,Oliver Baumann,Hoffenheim,de Bundesliga,10,900,Goalkeeper,excluded_goalkeeper
+78386,174,Matz Sels,Nottingham Forest,eng Premier League,11,990,Goalkeeper,excluded_goalkeeper
+78880,87,Mattia Perin,Juventus,it Serie A,1,1,Goalkeeper,excluded_goalkeeper
+79554,73,David de Gea,Fiorentina,it Serie A,11,990,Goalkeeper,excluded_goalkeeper
+79583,170,Tom Cairney,Fulham,eng Premier League,4,44,Midfielder,fewer_than_180_minutes
+80382,45,Mario Götze,Eintracht Frankfurt,de Bundesliga,7,185,Midfielder,included
+80758,64,Florian Lejeune,Rayo Vallecano,es La Liga,12,1080,Defender,included
+80764,63,Koke,Atletico Madrid,es La Liga,9,521,Midfielder,included
+81523,832,Mathew Ryan,Levante,es La Liga,12,1080,Goalkeeper,excluded_goalkeeper
+81842,796,Frederik Rønnow,Union Berlin,de Bundesliga,9,810,Goalkeeper,excluded_goalkeeper
+82277,23,Dan Burn,Newcastle,eng Premier League,5,272,Defender,included
+82726,23,Fabian Schär,Newcastle,eng Premier League,5,210,Defender,included
+82989,54,Isco,Real Betis,es La Liga,11,614,Midfielder,included
+83532,37,Harry Kane,Bayern Munich,de Bundesliga,10,735,Forward,included
+83686,54,Marc Bartra,Real Betis,es La Liga,8,535,Defender,included
+83809,228,Nicolás Tagliafico,Lyon,fr Ligue 1,3,149,Defender,fewer_than_180_minutes
+83824,24,Marco Bizot,Aston Villa,eng Premier League,1,90,Goalkeeper,excluded_goalkeeper
+84008,62,Marcos Alonso,Celta Vigo,es La Liga,9,694,Defender,included
+84603,85,Juan Jesus,Venezia,it Serie A,8,651,Defender,included
+84919,1730,Michael Gregoritsch,Augsburg,de Bundesliga,8,512,Forward,included
+85070,84,Marten de Roon,Roma,it Serie A,8,472,Midfielder,included
+86441,211,Lewis Dunk,Brighton,eng Premier League,9,751,Defender,included
+89401,16,Granit Xhaka,Sunderland,eng Premier League,10,814,Midfielder,included
+89925,304,Lucas Digne,Paris Saint-Germain,fr Ligue 1,4,251,Defender,included
+90115,832,Aïssa Mandi,Levante,es La Liga,10,873,Defender,included
+91023,134,Daniel Batz,Borussia M.Gladbach,de Bundesliga,3,270,Goalkeeper,excluded_goalkeeper
+91194,131,Aitor Fernández,Osasuna,es La Liga,6,540,Goalkeeper,excluded_goalkeeper
+91242,62,Iago Aspas,Celta Vigo,es La Liga,10,367,Forward,included
+91978,249,Geoffrey Kondogbia,Marseille,fr Ligue 1,6,222,Midfielder,included
+92051,44,Marcel Sabitzer,Borussia Dortmund,de Bundesliga,9,256,Midfielder,included
+92173,170,Bernd Leno,Fulham,eng Premier League,11,990,Goalkeeper,excluded_goalkeeper
+92329,276,Leonardo Spinazzola,Napoli,it Serie A,7,477,Defender,included
+92547,24,Ross Barkley,Aston Villa,eng Premier League,11,404,Midfielder,included
+93894,167,Mateo Kovacic,Manchester City,eng Premier League,3,93,Midfielder,fewer_than_180_minutes
+94934,219,Danny da Costa,Mainz 05,de Bundesliga,9,527,Defender,included
+95408,26,Virgil van Dijk,Liverpool,eng Premier League,10,900,Defender,included
+97351,1730,Jeffrey Gouweleeuw,Augsburg,de Bundesliga,8,325,Defender,included
+97659,839,Gerard Moreno,Villarreal,es La Liga,10,436,Forward,included
+97743,219,Alexander Schwolow,Mainz 05,de Bundesliga,5,450,Goalkeeper,excluded_goalkeeper
+98126,131,Ante Budimir,Osasuna,es La Liga,12,931,Forward,included
+99143,309,Florian Thauvin,Lens,fr Ligue 1,10,877,Forward,included
+99487,32,Harry Maguire,Manchester United,eng Premier League,10,856,Defender,included
+100008,24,Victor Lindelöf,Aston Villa,eng Premier League,10,900,Defender,included
+100881,59,Ximo Navarro,Deportivo de A Coruna,es La Liga,10,699,Defender,included
+101238,131,Moi Gómez,Osasuna,es La Liga,9,640,Forward,included
+101374,75,John Stones,Inter,it Serie A,3,100,Defender,fewer_than_180_minutes
+101537,309,Thorgan Hazard,Lens,fr Ligue 1,8,327,Midfielder,included
+101613,64,Iván Balliu,Rayo Vallecano,es La Liga,8,345,Defender,included
+101856,31,Christian Nørgaard,Everton,eng Premier League,1,5,Midfielder,fewer_than_180_minutes
+101859,249,Pierre-Emile Højbjerg,Marseille,fr Ligue 1,8,714,Midfielder,included
+101949,304,Marquinhos,Paris Saint-Germain,fr Ligue 1,6,461,Defender,included
+101955,249,Emerson,Marseille,fr Ligue 1,9,733,Defender,included
+102248,15,Emiliano Martínez,Chelsea,eng Premier League,7,615,Goalkeeper,excluded_goalkeeper
+103542,146,Yvon Mvogo,Lorient,fr Ligue 1,10,900,Goalkeeper,excluded_goalkeeper
+103622,219,Silvan Widmer,Mainz 05,de Bundesliga,5,130,Defender,fewer_than_180_minutes
+103837,30,Ben Davies,Tottenham,eng Premier League,2,22,Defender,fewer_than_180_minutes
+104010,52,Antonio Rüdiger,Real Madrid,es La Liga,4,306,Defender,included
+104011,134,Kevin Stöger,Borussia M.Gladbach,de Bundesliga,3,161,Midfielder,fewer_than_180_minutes
+104058,42,Niclas Füllkrug,Werder Bremen,de Bundesliga,9,747,Forward,included
+104376,16,Thomas Meunier,Sunderland,eng Premier League,9,629,Defender,included
+104917,7614,Willi Orbán,RB Leipzig,de Bundesliga,10,883,Defender,included
+105151,2332,Kenny Lala,Brest,fr Ligue 1,10,832,Defender,included
+105198,313,Brice Samba,Rennes,fr Ligue 1,8,720,Goalkeeper,excluded_goalkeeper
+105742,214,Matt Crooks,Hull,eng Premier League,6,383,Midfielder,included
+106525,60,Denis Suárez,Deportivo Alaves,es La Liga,11,567,Midfielder,included
+106586,53,Iñigo Ruiz de Galarreta,Athletic Club,es La Liga,10,503,Midfielder,included
+106883,819,Dani Carvajal,Getafe,es La Liga,4,350,Defender,included
+107176,39,Loris Karius,Schalke 04,de Bundesliga,9,772,Goalkeeper,excluded_goalkeeper
+107252,63,Alejandro Grimaldo,Atletico Madrid,es La Liga,11,940,Defender,included
+107941,31,Michael Keane,Everton,eng Premier League,3,99,Defender,fewer_than_180_minutes
+108100,833,Pedro Bigas,Elche,es La Liga,6,212,Defender,included
+108105,308,Paul Nardi,Auxerre,fr Ligue 1,4,360,Goalkeeper,excluded_goalkeeper
+108632,214,John Egan,Hull,eng Premier League,10,844,Defender,included
+108638,162,Will Hughes,Crystal Palace,eng Premier League,4,40,Midfielder,fewer_than_180_minutes
+108914,42,Mitchell Weiser,Werder Bremen,de Bundesliga,6,174,Defender,fewer_than_180_minutes
+109149,84,Bryan Cristante,Roma,it Serie A,10,874,Midfielder,baseline_advanced_exposure_mismatch
+110165,219,Dominik Kohr,Mainz 05,de Bundesliga,1,80,Defender,fewer_than_180_minutes
+110182,50,Matthias Ginter,Freiburg,de Bundesliga,10,900,Defender,included
+110189,31,Jordan Pickford,Everton,eng Premier League,10,900,Goalkeeper,excluded_goalkeeper
+110260,300,Sead Kolasinac,Atalanta,it Serie A,7,361,Defender,included
+110266,796,Rani Khedira,Union Berlin,de Bundesliga,10,900,Midfielder,included
+110272,796,Janik Haberer,Union Berlin,de Bundesliga,10,618,Midfielder,included
+110273,67,Odysseas Vlachodimos,Sevilla,es La Liga,12,1080,Goalkeeper,excluded_goalkeeper
+110373,75,Hakan Çalhanoğlu,Inter,it Serie A,9,485,Midfielder,included
+111306,50,Lukas Kübler,Freiburg,de Bundesliga,8,226,Defender,included
+111372,1211,Vladimír Coufal,Hoffenheim,de Bundesliga,9,789,Defender,included
+111892,276,Stanislav Lobotka,Napoli,it Serie A,9,628,Midfielder,included
+113069,31,Jack Grealish,Everton,eng Premier League,5,299,Midfielder,included
+113069,167,Jack Grealish,Manchester City,eng Premier League,1,8,Midfielder,fewer_than_180_minutes
+113747,313,Adrien Thomasson,Rennes,fr Ligue 1,10,633,Midfielder,included
+114147,26,Alisson Becker,Liverpool,eng Premier League,10,900,Goalkeeper,excluded_goalkeeper
+114863,84,Paulo Dybala,Roma,it Serie A,7,558,Forward,baseline_advanced_exposure_mismatch
+115131,36,Mark Flekken,Bayer Leverkusen,de Bundesliga,10,900,Goalkeeper,excluded_goalkeeper
+115163,36,Jonas Hofmann,Bayer Leverkusen,de Bundesliga,7,109,Midfielder,fewer_than_180_minutes
+115508,613,Morgan Sanson,Nice,fr Ligue 1,4,52,Midfielder,fewer_than_180_minutes
+115519,24,Leon Goretzka,Aston Villa,eng Premier League,5,243,Midfielder,included
+115726,30,Andy Robertson,Tottenham,eng Premier League,10,679,Defender,included
+115917,60,Jonny Otto,Deportivo Alaves,es La Liga,11,847,Defender,included
+116465,1290,Marc Oliver Kempf,Como,it Serie A,9,657,Defender,included
+116609,80,Adrien Rabiot,AC Milan,it Serie A,9,666,Midfielder,included
+117973,248,Eric Dier,Monaco,fr Ligue 1,8,720,Defender,included
+118147,77,Danilo Cataldi,Lazio,it Serie A,1,9,Midfielder,fewer_than_180_minutes
+118163,79,Wladimiro Falcone,Lecce,it Serie A,12,1080,Goalkeeper,excluded_goalkeeper
+118169,75,Piotr Zielinski,Inter,it Serie A,10,623,Midfielder,included
+118244,32,Luke Shaw,Manchester United,eng Premier League,5,427,Defender,included
+118542,2889,Domenico Berardi,Sassuolo,it Serie A,9,620,Forward,included
+118667,75,Ivan Provedel,Inter,it Serie A,2,180,Goalkeeper,excluded_goalkeeper
+119120,65,Dominik Livakovic,Barcelona,es La Liga,1,90,Goalkeeper,excluded_goalkeeper
+119189,131,Rubén García,Osasuna,es La Liga,12,698,Midfielder,included
+119501,37,Serge Gnabry,Bayern Munich,de Bundesliga,5,159,Forward,fewer_than_180_minutes
+119817,55,José Gayà,Valencia,es La Liga,10,794,Defender,included
+119822,249,Neal Maupay,Marseille,fr Ligue 1,8,157,Forward,fewer_than_180_minutes
+120590,217,Vincent Sasso,Le Havre,fr Ligue 1,5,338,Defender,included
+121192,50,Vincenzo Grifo,Freiburg,de Bundesliga,9,138,Midfielder,fewer_than_180_minutes
+122117,53,Aymeric Laporte,Athletic Club,es La Liga,11,909,Defender,included
+122140,36,Robert Andrich,Bayer Leverkusen,de Bundesliga,7,202,Midfielder,included
+122294,165,Chuba Akpom,Ipswich,eng Premier League,8,119,Forward,fewer_than_180_minutes
+122398,85,Ridgeciano Haps,Venezia,it Serie A,8,433,Defender,included
+122402,71,Federico Bernardeschi,Bologna,it Serie A,11,784,Forward,included
+122469,276,Giovanni Di Lorenzo,Napoli,it Serie A,10,846,Defender,included
+122683,276,Matteo Politano,Napoli,it Serie A,11,580,Forward,included
+123167,24,Tyrone Mings,Aston Villa,eng Premier League,6,441,Defender,included
+123178,810,Sven Michel,Paderborn,de Bundesliga,1,11,Forward,fewer_than_180_minutes
+123232,54,Diego Llorente,Real Betis,es La Liga,5,377,Defender,included
+123253,2332,Gautier Lloris,Brest,fr Ligue 1,9,791,Defender,included
+123761,32,Bruno Fernandes,Manchester United,eng Premier League,9,810,Midfielder,included
+124021,219,Phillipp Mwene,Mainz 05,de Bundesliga,8,677,Defender,included
+125211,54,Héctor Bellerín,Real Betis,es La Liga,11,847,Defender,included
+128882,183,Ryan Christie,Bournemouth,eng Premier League,10,486,Midfielder,included
+128967,65,João Cancelo,Barcelona,es La Liga,9,418,Defender,included
+129368,134,Tim Kleindienst,Borussia M.Gladbach,de Bundesliga,3,219,Forward,included
+129620,832,Jeremy Toljan,Levante,es La Liga,11,612,Defender,included
+129903,300,Mario Pasalic,Atalanta,it Serie A,9,478,Midfielder,included
+130123,796,Robert Skov,Union Berlin,de Bundesliga,1,1,Midfielder,fewer_than_180_minutes
+130304,162,Walter Benítez,Crystal Palace,eng Premier League,5,450,Goalkeeper,excluded_goalkeeper
+130331,65,Andreas Christensen,Barcelona,es La Liga,7,433,Defender,included
+130368,78,Alessandro Deiola,Cagliari,it Serie A,12,921,Midfielder,included
+131464,31,James Tarkowski,Everton,eng Premier League,10,900,Defender,included
+132011,1134,Jan Gyamerah,Elversberg,de Bundesliga,7,467,Defender,included
+132896,38,Daniel Heuer Fernandes,Hamburger SV,de Bundesliga,9,810,Goalkeeper,excluded_goalkeeper
+132943,38,Yussuf Poulsen,Hamburger SV,de Bundesliga,7,275,Forward,included
+132962,833,Thomas Lemar,Elche,es La Liga,8,413,Midfielder,included
+133464,162,Jefferson Lerma,Crystal Palace,eng Premier League,7,269,Midfielder,included
+133839,72,Giovanni Simeone,Torino,it Serie A,11,832,Forward,included
+134115,189,Callum Wilson,Brentford,eng Premier League,7,57,Forward,fewer_than_180_minutes
+134373,16,Luke O'Nien,Sunderland,eng Premier League,6,458,Midfielder,included
+134695,819,Enes Ünal,Getafe,es La Liga,11,809,Forward,included
+134894,228,Corentin Tolisso,Lyon,fr Ligue 1,10,754,Midfielder,included
+134946,37,Jonathan Tah,Bayern Munich,de Bundesliga,7,546,Defender,included
+134984,24341,Diego Carlos,Parma Calcio 1913,it Serie A,6,425,Defender,included
+135098,819,Johan Mojica,Getafe,es La Liga,10,811,Defender,included
+135345,64,Álvaro García,Rayo Vallecano,es La Liga,11,766,Midfielder,included
+135366,839,Ayoze Pérez,Villarreal,es La Liga,12,649,Forward,included
+135914,59,José María Giménez,Deportivo de A Coruna,es La Liga,10,824,Defender,included
+135914,63,José María Giménez,Atletico Madrid,es La Liga,2,35,Defender,fewer_than_180_minutes
+136279,78,Roberto Gagliardini,Cagliari,it Serie A,3,66,Midfielder,fewer_than_180_minutes
+136345,32,Youri Tielemans,Manchester United,eng Premier League,9,659,Midfielder,included
+136451,26,Joe Gomez,Liverpool,eng Premier League,3,14,Defender,fewer_than_180_minutes
+136456,183,Lewis Cook,Bournemouth,eng Premier League,11,403,Midfielder,included
+136459,30,Dominic Solanke,Tottenham,eng Premier League,11,555,Forward,included
+136464,30,Tosin Adarabioyo,Tottenham,eng Premier League,2,76,Defender,fewer_than_180_minutes
+136481,87,Zeki Çelik,Juventus,it Serie A,8,599,Defender,included
+136741,52,Bernardo Silva,Real Madrid,es La Liga,10,544,Midfielder,included
+136776,214,Matt Targett,Hull,eng Premier League,1,5,Defender,fewer_than_180_minutes
+136812,39,Kevin Müller,Schalke 04,de Bundesliga,1,38,Goalkeeper,excluded_goalkeeper
+136824,170,Alex Iwobi,Fulham,eng Premier League,11,897,Forward,included
+137015,30,James Maddison,Tottenham,eng Premier League,7,259,Midfielder,included
+137031,833,Ezequiel Ponce,Elche,es La Liga,3,121,Forward,fewer_than_180_minutes
+137227,219,Sheraldo Becker,Mainz 05,de Bundesliga,9,683,Forward,included
+137521,607,Nabil Bentaleb,Lille,fr Ligue 1,10,765,Midfielder,included
+137837,134,Franck Honorat,Borussia M.Gladbach,de Bundesliga,6,263,Midfielder,included
+138584,17,Matt Grimes,Coventry,eng Premier League,11,789,Midfielder,included
+138695,214,Oliver McBurnie,Hull,eng Premier League,10,888,Forward,included
+139186,304,Lucas Hernández,Paris Saint-Germain,fr Ligue 1,8,580,Defender,included
+139299,614,Branco van den Boomen,Angers,fr Ligue 1,10,887,Midfielder,included
+140088,59,Adama Traoré,Deportivo de A Coruna,es La Liga,10,314,Forward,included
+140646,39,Kenan Karaman,Schalke 04,de Bundesliga,7,536,Forward,included
+140772,70,Pere Milla,Espanyol,es La Liga,8,213,Midfielder,included
+140906,165,Christian Walton,Ipswich,eng Premier League,7,630,Goalkeeper,excluded_goalkeeper
+141044,60,Antonio Sivera,Deportivo Alaves,es La Liga,13,1170,Goalkeeper,excluded_goalkeeper
+141169,170,Timothy Castagne,Fulham,eng Premier League,9,754,Defender,included
+141312,300,Davide Zappacosta,Atalanta,it Serie A,9,649,Defender,included
+141469,19,Dominic Calvert-Lewin,Leeds,eng Premier League,11,956,Forward,included
+141486,23,Jacob Murphy,Newcastle,eng Premier League,9,435,Midfielder,included
+141497,69,Einar Galilea,Malaga,es La Liga,9,721,Defender,included
+141499,55,Stole Dimitrievski,Valencia,es La Liga,13,1170,Goalkeeper,excluded_goalkeeper
+141646,80,Mike Maignan,AC Milan,it Serie A,11,990,Goalkeeper,excluded_goalkeeper
+141726,39,Robin Gosens,Schalke 04,de Bundesliga,8,506,Defender,included
+142529,41,Fabian Bredlow,VfB Stuttgart,de Bundesliga,4,360,Goalkeeper,excluded_goalkeeper
+142959,219,Lee Jae-Sung,Mainz 05,de Bundesliga,8,501,Midfielder,included
+143600,7614,Lukas Klostermann,RB Leipzig,de Bundesliga,1,59,Defender,fewer_than_180_minutes
+143990,78,Harry Winks,Cagliari,it Serie A,8,634,Midfielder,included
+144511,36,Lucas Vázquez,Bayer Leverkusen,de Bundesliga,5,130,Defender,fewer_than_180_minutes
+144710,796,Marvin Friedrich,Union Berlin,de Bundesliga,3,270,Defender,included
+144890,54,Dani Ceballos,Real Betis,es La Liga,8,259,Midfielder,included
+145996,170,Kenny Tete,Fulham,eng Premier League,6,240,Defender,included
+147863,87,Guglielmo Vicario,Juventus,it Serie A,11,990,Goalkeeper,excluded_goalkeeper
+148484,282,Luca Waldschmidt,FC Koln,de Bundesliga,5,44,Forward,fewer_than_180_minutes
+148546,84,Lorenzo Pellegrini,Roma,it Serie A,2,73,Midfielder,fewer_than_180_minutes
+148684,75,Nicolò Barella,Inter,it Serie A,10,842,Midfielder,included
+149029,77,Mattia Zaccagni,Lazio,it Serie A,10,845,Midfielder,included
+149348,249,Ulisses Garcia,Marseille,fr Ligue 1,6,170,Defender,fewer_than_180_minutes
+149474,276,Vanja Milinkovic-Savic,Napoli,it Serie A,4,360,Goalkeeper,excluded_goalkeeper
+201755,23,Joelinton,Newcastle,eng Premier League,4,281,Midfielder,included
+202185,2832,Moses Simon,Paris FC,fr Ligue 1,8,305,Forward,included
+227655,50,Lucas Höler,Freiburg,de Bundesliga,9,265,Forward,included
+228854,86,Mërgim Vojvoda,Udinese,it Serie A,11,861,Defender,included
+229562,189,Rico Henry,Brentford,eng Premier League,1,2,Defender,fewer_than_180_minutes
+231135,170,Joachim Andersen,Fulham,eng Premier League,3,190,Defender,included
+231144,313,Valentin Rongier,Rennes,fr Ligue 1,10,817,Midfielder,included
+232262,134,Kevin Diks,Borussia M.Gladbach,de Bundesliga,8,664,Defender,included
+232278,613,Ali Abdi,Nice,fr Ligue 1,4,71,Defender,fewer_than_180_minutes
+232581,229,Hillel Konaté,Troyes,fr Ligue 1,4,360,Goalkeeper,excluded_goalkeeper
+232582,229,Renaud Ripart,Troyes,fr Ligue 1,11,620,Forward,included
+234364,2332,Ludovic Ajorque,Brest,fr Ligue 1,10,892,Forward,included
+234371,217,Gauthier Gallon,Le Havre,fr Ligue 1,6,451,Goalkeeper,excluded_goalkeeper
+236497,229,Adrien Monfray,Troyes,fr Ligue 1,11,990,Defender,included
+236506,44,Serhou Guirassy,Borussia Dortmund,de Bundesliga,8,701,Forward,included
+236546,309,Ruben Aguilar,Lens,fr Ligue 1,9,625,Defender,included
+236552,309,Jonathan Gradit,Lens,fr Ligue 1,4,238,Defender,included
+236553,614,Haris Belkebla,Angers,fr Ligue 1,5,302,Midfielder,included
+236575,64,Unai López,Rayo Vallecano,es La Liga,12,964,Midfielder,included
+238899,53,Alex Berenguer,Athletic Club,es La Liga,12,821,Forward,included
+238903,282,Ellyes Skhiri,FC Koln,de Bundesliga,5,296,Midfielder,included
+238916,13,Mikel Merino,Arsenal,eng Premier League,10,204,Midfielder,included
+239872,839,Nicolas Pepe,Villarreal,es La Liga,8,509,Forward,included
+239881,86,Hassane Kamara,Udinese,it Serie A,11,865,Defender,included
+240990,84,Pierluigi Gollini,Roma,it Serie A,5,450,Goalkeeper,excluded_goalkeeper
+241020,72,Rolando Mandragora,Torino,it Serie A,6,467,Midfielder,included
+241020,73,Rolando Mandragora,Fiorentina,it Serie A,2,35,Midfielder,fewer_than_180_minutes
+241022,276,Alex Meret,Napoli,it Serie A,7,630,Goalkeeper,excluded_goalkeeper
+243262,819,David Soria,Getafe,es La Liga,12,1080,Goalkeeper,excluded_goalkeeper
+243534,19,Nico Elvedi,Leeds,eng Premier League,9,772,Defender,included
+243565,36,Patrik Schick,Bayer Leverkusen,de Bundesliga,10,771,Forward,included
+244303,796,Oliver Burke,Union Berlin,de Bundesliga,5,173,Forward,fewer_than_180_minutes
+244560,248,Aleksandr Golovin,Monaco,fr Ligue 1,10,852,Midfielder,included
+244565,214,Paddy McNair,Hull,eng Premier League,1,26,Defender,fewer_than_180_minutes
+244583,278,Kingsley Ehizibue,Genoa,it Serie A,7,415,Defender,included
+244804,84,Gianluca Mancini,Roma,it Serie A,10,749,Defender,baseline_advanced_exposure_mismatch
+245634,219,Robin Zentner,Mainz 05,de Bundesliga,4,360,Goalkeeper,excluded_goalkeeper
+247454,13,Martin Ødegaard,Arsenal,eng Premier League,10,830,Midfielder,included
+247815,214,Semi Ajayi,Hull,eng Premier League,10,853,Defender,included
+247995,68,Gonçalo Guedes,Real Sociedad,es La Liga,11,554,Forward,included
+248010,37,Konrad Laimer,Bayern Munich,de Bundesliga,7,575,Midfielder,included
+249897,282,Marvin Schwäbe,FC Koln,de Bundesliga,10,900,Goalkeeper,excluded_goalkeeper
+249960,131,Lucas Torró,Osasuna,es La Liga,9,511,Midfielder,included
+251134,2889,Duje Caleta-Car,Sassuolo,it Serie A,7,541,Defender,included
+252419,248,Denis Zakaria,Monaco,fr Ligue 1,10,744,Midfielder,included
+254557,50,Maximilian Eggestein,Freiburg,de Bundesliga,10,900,Midfielder,included
+254582,63,Marcos Llorente,Atletico Madrid,es La Liga,12,860,Midfielder,included
+254692,64,Emil Audero,Rayo Vallecano,es La Liga,8,720,Goalkeeper,excluded_goalkeeper
+255089,59,Angeliño,Deportivo de A Coruna,es La Liga,2,69,Defender,fewer_than_180_minutes
+255167,248,Thilo Kehrer,Monaco,fr Ligue 1,1,1,Defender,fewer_than_180_minutes
+255169,31,Ainsley Maitland-Niles,Everton,eng Premier League,5,311,Midfielder,included
+255182,53,Iñaki Williams,Athletic Club,es La Liga,12,855,Forward,included
+255777,80,Ruben Loftus-Cheek,AC Milan,it Serie A,7,244,Midfielder,included
+255929,75,Federico Dimarco,Inter,it Serie A,11,657,Defender,included
+256419,72,Ché Adams,Torino,it Serie A,9,616,Forward,included
+256536,1290,Jean Butez,Como,it Serie A,9,810,Goalkeeper,excluded_goalkeeper
+259042,62,Borja Iglesias,Celta Vigo,es La Liga,3,79,Forward,fewer_than_180_minutes
+259393,70,Marko Dmitrovic,Espanyol,es La Liga,7,630,Goalkeeper,excluded_goalkeeper
+259648,75,Benjamin Pavard,Inter,it Serie A,4,210,Defender,included
+260592,24,Emiliano Buendía,Aston Villa,eng Premier League,10,648,Midfielder,included
+260809,211,Olivier Boscagli,Brighton,eng Premier League,10,787,Defender,included
+261020,41,Maximilian Mittelstädt,VfB Stuttgart,de Bundesliga,8,643,Defender,included
+261021,219,Nadiem Amiri,Mainz 05,de Bundesliga,9,774,Midfielder,included
+261212,65,Dani Olmo,Barcelona,es La Liga,9,349,Midfielder,included
+261509,69,Alfonso Herrero,Malaga,es La Liga,12,1080,Goalkeeper,excluded_goalkeeper
+262401,165,Darnell Furlong,Ipswich,eng Premier League,2,107,Defender,fewer_than_180_minutes
+262515,167,Gianluigi Donnarumma,Manchester City,eng Premier League,11,990,Goalkeeper,excluded_goalkeeper
+262838,248,Takumi Minamino,Monaco,fr Ligue 1,3,123,Midfielder,fewer_than_180_minutes
+262854,39,Hwang Hee-Chan,Schalke 04,de Bundesliga,7,335,Forward,included
+262856,174,Xaver Schlager,Nottingham Forest,eng Premier League,11,803,Midfielder,included
+270504,68,Álex Remiro,Real Sociedad,es La Liga,11,990,Goalkeeper,excluded_goalkeeper
+270829,282,Borna Sosa,FC Koln,de Bundesliga,7,566,Defender,included
+271086,607,Calvin Verdonk,Lille,fr Ligue 1,7,197,Defender,included
+271603,796,Josip Juranovic,Union Berlin,de Bundesliga,3,254,Defender,included
+273453,833,Josan,Elche,es La Liga,3,25,Midfielder,fewer_than_180_minutes
+273539,87,Manuel Locatelli,Juventus,it Serie A,3,270,Midfielder,included
+274934,309,Florian Sotoca,Lens,fr Ligue 1,7,412,Forward,included
+275036,313,Nicolas Lemaître,Rennes,fr Ligue 1,2,180,Goalkeeper,excluded_goalkeeper
+275698,77,Adam Marusic,Lazio,it Serie A,1,19,Defender,fewer_than_180_minutes
+276205,45,Robin Koch,Eintracht Frankfurt,de Bundesliga,10,856,Defender,included
+276366,13,David Raya,Arsenal,eng Premier League,10,900,Goalkeeper,excluded_goalkeeper
+276489,77,Alfonso Pedraza,Lazio,it Serie A,11,330,Defender,included
+277269,300,Franck Kessie,Atalanta,it Serie A,5,252,Midfielder,included
+278125,41,Grischa Prömel,VfB Stuttgart,de Bundesliga,9,588,Midfielder,included
+278721,819,Borja Mayoral,Getafe,es La Liga,4,27,Forward,fewer_than_180_minutes
+279320,1290,Luis Milla,Como,it Serie A,12,725,Midfielder,included
+279379,65,Gabriel Jesus,Barcelona,es La Liga,7,227,Forward,included
+279423,65,Frenkie de Jong,Barcelona,es La Liga,3,143,Midfielder,fewer_than_180_minutes
+279839,53,Yeray Álvarez,Athletic Club,es La Liga,8,498,Defender,included
+280060,60,Toni Martínez,Deportivo Alaves,es La Liga,12,694,Forward,included
+280663,36,Aleix García,Bayer Leverkusen,de Bundesliga,10,887,Midfielder,included
+280766,87,Jérémie Boga,Juventus,it Serie A,8,235,Forward,included
+281049,17,Taiwo Awoniyi,Coventry,eng Premier League,9,493,Forward,included
+283323,37,Joshua Kimmich,Bayern Munich,de Bundesliga,9,741,Midfielder,included
+283348,278,Stefano Sabelli,Genoa,it Serie A,3,56,Defender,fewer_than_180_minutes
+284451,134,Isac Lidberg,Borussia M.Gladbach,de Bundesliga,9,313,Forward,included
+285654,796,Tim Skarke,Union Berlin,de Bundesliga,10,433,Midfielder,included
+286080,67,Gabriel Suazo,Sevilla,es La Liga,12,1077,Defender,included
+286443,309,Matthieu Udol,Lens,fr Ligue 1,9,738,Defender,included
+286828,71,Riccardo Orsolini,Bologna,it Serie A,5,223,Forward,included
+287086,77,Manuel Lazzari,Lazio,it Serie A,7,109,Midfielder,fewer_than_180_minutes
+288883,2832,Maxime Lopez,Paris FC,fr Ligue 1,10,833,Midfielder,included
+288892,44,Ramy Bensebaini,Borussia Dortmund,de Bundesliga,5,224,Defender,included
+288894,79,Lassana Coulibaly,Lecce,it Serie A,9,685,Midfielder,included
+289018,2832,Hamari Traoré,Paris FC,fr Ligue 1,8,589,Defender,included
+289252,73,Albert Gudmundsson,Fiorentina,it Serie A,1,71,Forward,fewer_than_180_minutes
+289252,77,Albert Gudmundsson,Lazio,it Serie A,4,41,Forward,fewer_than_180_minutes
+289331,2832,Vincent Marchetti,Paris FC,fr Ligue 1,2,11,Midfielder,fewer_than_180_minutes
+291937,2732,Florian Grillitsch,Frosinone,it Serie A,1,8,Midfielder,fewer_than_180_minutes
+294026,1134,Florian Le Joncour,Elversberg,de Bundesliga,2,61,Defender,fewer_than_180_minutes
+294193,304,Fabián Ruiz,Paris Saint-Germain,fr Ligue 1,9,593,Midfielder,included
+294848,55,Pablo Maffeo,Valencia,es La Liga,12,797,Defender,included
+295084,183,David Brooks,Bournemouth,eng Premier League,5,92,Midfielder,fewer_than_180_minutes
+295358,276,Amir Rrahmani,Napoli,it Serie A,10,811,Defender,included
+296240,23,Yoane Wissa,Newcastle,eng Premier League,10,710,Forward,included
+296246,611,Samuel Yohou,Le Mans,fr Ligue 1,8,646,Defender,included
+296319,228,Moussa Niakhaté,Lyon,fr Ligue 1,8,720,Defender,included
+296322,75,Marcus Thuram,Inter,it Serie A,10,724,Forward,included
+296372,611,Habib Diallo,Le Mans,fr Ligue 1,7,297,Forward,included
+296723,62,Ionut Radu,Celta Vigo,es La Liga,12,1080,Goalkeeper,excluded_goalkeeper
+296768,44,Waldemar Anton,Borussia Dortmund,de Bundesliga,10,855,Defender,included
+296769,7614,Benjamin Henrichs,RB Leipzig,de Bundesliga,8,351,Defender,included
+296975,71,Artem Dovbyk,Bologna,it Serie A,5,107,Forward,fewer_than_180_minutes
+297203,54,Pablo Fornals,Real Betis,es La Liga,11,788,Midfielder,included
+297390,75,Manuel Akanji,Inter,it Serie A,10,818,Defender,included
+297395,165,Sasa Lukic,Ipswich,eng Premier League,7,583,Midfielder,included
+297546,55,Umar Sadiq,Valencia,es La Liga,6,329,Forward,included
+298145,219,Phillip Tietz,Mainz 05,de Bundesliga,9,720,Forward,included
+298446,50,Philipp Lienhart,Freiburg,de Bundesliga,10,866,Defender,included
+298689,189,Vitaly Janelt,Brentford,eng Premier League,9,810,Midfielder,included
+298694,80,Pervis Estupiñán,AC Milan,it Serie A,9,404,Defender,included
+298737,24341,Vincent Sierro,Parma Calcio 1913,it Serie A,9,634,Midfielder,baseline_advanced_exposure_mismatch
+298837,309,Amadou Haidara,Lens,fr Ligue 1,9,475,Midfielder,included
+298839,68,Mikel Oyarzabal,Real Sociedad,es La Liga,11,783,Forward,included
+299077,16,Nordi Mukiele,Sunderland,eng Premier League,9,772,Defender,included
+299254,26,Alexander Isak,Liverpool,eng Premier League,9,751,Forward,included
+299271,308,Axel Tuanzebe,Auxerre,fr Ligue 1,7,630,Defender,included
+299272,162,Ben Chilwell,Crystal Palace,eng Premier League,2,29,Defender,fewer_than_180_minutes
+299344,75,Lautaro Martínez,Inter,it Serie A,5,353,Forward,included
+299451,63,Ademola Lookman,Atletico Madrid,es La Liga,11,612,Forward,included
+299513,304,Ousmane Dembélé,Paris Saint-Germain,fr Ligue 1,6,268,Forward,included
+299562,313,Ludovic Blas,Rennes,fr Ligue 1,9,304,Forward,included
+299684,165,Exequiel Palacios,Ipswich,eng Premier League,10,720,Midfielder,included
+300291,131,Romain Del Castillo,Osasuna,es La Liga,2,35,Forward,fewer_than_180_minutes
+300291,2332,Romain Del Castillo,Brest,fr Ligue 1,2,138,Forward,fewer_than_180_minutes
+300299,32,Marcus Rashford,Manchester United,eng Premier League,6,356,Forward,included
+300359,165,Issa Diop,Ipswich,eng Premier League,11,990,Defender,included
+300426,162,Axel Disasi,Crystal Palace,eng Premier League,7,500,Defender,included
+300447,65,Raphinha,Barcelona,es La Liga,11,813,Forward,included
+300634,146,Jean-Victor Makengo,Lorient,fr Ligue 1,10,855,Midfielder,included
+300705,2332,Lucas Tousart,Brest,fr Ligue 1,10,587,Midfielder,included
+300713,52,Kylian Mbappé,Real Madrid,es La Liga,12,1074,Forward,included
+300945,7614,Christopher Nkunku,RB Leipzig,de Bundesliga,8,478,Forward,included
+301019,65,Jules Koundé,Barcelona,es La Liga,6,351,Defender,included
+301024,39,Max Wöber,Schalke 04,de Bundesliga,6,180,Defender,included
+301034,72,Eray Cömert,Torino,it Serie A,4,315,Defender,included
+301066,810,Steffen Tigges,Paderborn,de Bundesliga,9,333,Forward,included
+301243,2832,Pierre Lees-Melou,Paris FC,fr Ligue 1,10,888,Midfielder,included
+301326,607,Gaëtan Perrin,Lille,fr Ligue 1,5,132,Forward,fewer_than_180_minutes
+301415,214,Lewie Coyle,Hull,eng Premier League,10,735,Defender,included
+301440,13,Ezri Konsa,Arsenal,eng Premier League,9,731,Defender,included
+301441,19,James Justin,Leeds,eng Premier League,11,973,Defender,included
+301455,26,Kostas Tsimikas,Liverpool,eng Premier League,4,76,Defender,fewer_than_180_minutes
+301869,613,Jonathan Clauss,Nice,fr Ligue 1,11,927,Defender,included
+302312,19,Joe Rodon,Leeds,eng Premier League,4,129,Defender,fewer_than_180_minutes
+302313,19,Daniel James,Leeds,eng Premier League,4,117,Forward,fewer_than_180_minutes
+302333,611,Antoine Rabillard,Le Mans,fr Ligue 1,8,325,Forward,included
+302497,63,Alexander Sørloth,Atletico Madrid,es La Liga,4,94,Forward,fewer_than_180_minutes
+302588,1211,Bernardo,Hoffenheim,de Bundesliga,4,202,Defender,included
+302650,300,Gianluca Scamacca,Atalanta,it Serie A,7,289,Forward,included
+302692,80,Christian Pulisic,AC Milan,it Serie A,8,550,Midfielder,included
+302709,278,Justin Bijlow,Genoa,it Serie A,11,990,Goalkeeper,excluded_goalkeeper
+302841,611,Nicolas Kocik,Le Mans,fr Ligue 1,8,711,Goalkeeper,excluded_goalkeeper
+302889,55,Pepelu,Valencia,es La Liga,13,1108,Midfielder,included
+303076,77,Danilho Doekhi,Lazio,it Serie A,5,413,Defender,included
+303107,86,Keinan Davis,Udinese,it Serie A,10,688,Forward,included
+303139,65,Rodri,Barcelona,es La Liga,10,697,Midfielder,included
+303268,60,Carles Aleñá,Deportivo Alaves,es La Liga,8,223,Midfielder,included
+303292,611,Dame Gueye,Le Mans,fr Ligue 1,10,541,Forward,included
+303629,64,Augusto Batalla,Rayo Vallecano,es La Liga,2,150,Goalkeeper,excluded_goalkeeper
+303657,30,Rodrigo Bentancur,Tottenham,eng Premier League,7,409,Midfielder,included
+303728,84,Nahuel Molina,Roma,it Serie A,10,640,Defender,baseline_advanced_exposure_mismatch
+303800,60,Lucas Boyé,Deportivo Alaves,es La Liga,12,977,Forward,included
+303876,55,Guido Rodríguez,Valencia,es La Liga,10,819,Midfielder,included
+303908,54,Giovani Lo Celso,Real Betis,es La Liga,3,92,Midfielder,fewer_than_180_minutes
+304008,162,Dean Henderson,Crystal Palace,eng Premier League,6,540,Goalkeeper,excluded_goalkeeper
+306581,170,Antonee Robinson,Fulham,eng Premier League,10,811,Defender,included
+306943,833,Grady Diangana,Elche,es La Liga,2,57,Forward,fewer_than_180_minutes
+306961,810,Tom Baack,Paderborn,de Bundesliga,7,333,Midfielder,included
+307564,72,Lucas Perri,Torino,it Serie A,9,810,Goalkeeper,excluded_goalkeeper
+308802,39,Janik Bachmann,Schalke 04,de Bundesliga,2,48,Midfielder,fewer_than_180_minutes
+312582,42,Cedric Itten,Werder Bremen,de Bundesliga,6,94,Forward,fewer_than_180_minutes
+312666,1730,Marius Wolf,Augsburg,de Bundesliga,7,438,Defender,included
+313171,167,Rúben Dias,Manchester City,eng Premier League,11,990,Defender,included
+313385,614,Carlens Arcus,Angers,fr Ligue 1,9,683,Defender,included
+313542,68,Carlos Soler,Real Sociedad,es La Liga,11,803,Midfielder,included
+313693,146,Alec Georgen,Lorient,fr Ligue 1,2,96,Defender,fewer_than_180_minutes
+315227,167,Erling Haaland,Manchester City,eng Premier League,11,980,Forward,included
+315275,183,Tyler Adams,Bournemouth,eng Premier League,11,800,Midfielder,included
+315287,269,Dany Mota,Monza,it Serie A,8,379,Forward,included
+315543,174,Ola Aina,Nottingham Forest,eng Premier League,7,446,Defender,included
+315566,68,Igor Zubeldia,Real Sociedad,es La Liga,8,533,Defender,included
+316947,2732,Giacomo Calò,Frosinone,it Serie A,11,946,Midfielder,included
+317306,282,Alessio Castro-Montes,FC Koln,de Bundesliga,8,374,Midfielder,included
+317504,309,Odsonne Édouard,Lens,fr Ligue 1,6,253,Forward,included
+317506,24,Tammy Abraham,Aston Villa,eng Premier League,4,71,Forward,fewer_than_180_minutes
+317507,80,Fikayo Tomori,AC Milan,it Serie A,3,125,Defender,fewer_than_180_minutes
+317541,52,Brahim Díaz,Real Madrid,es La Liga,6,149,Midfielder,fewer_than_180_minutes
+317544,77,Andrea Pinamonti,Lazio,it Serie A,10,348,Forward,included
+317630,278,Djibril Sow,Genoa,it Serie A,7,328,Midfielder,included
+317675,73,Dodô,Fiorentina,it Serie A,4,137,Defender,fewer_than_180_minutes
+317804,30,Richarlison,Tottenham,eng Premier League,1,68,Forward,fewer_than_180_minutes
+318432,78,Yerry Mina,Cagliari,it Serie A,4,360,Defender,included
+318449,24,John McGinn,Aston Villa,eng Premier League,11,826,Midfielder,included
+318505,68,Yangel Herrera,Real Sociedad,es La Liga,9,512,Midfielder,included
+318767,17,Jay Dasilva,Coventry,eng Premier League,10,895,Defender,included
+318871,52,Trent Alexander-Arnold,Real Madrid,es La Liga,7,356,Defender,included
+319388,131,Valentin Rosier,Osasuna,es La Liga,5,361,Defender,included
+319396,1134,Amara Condé,Elversberg,de Bundesliga,3,20,Midfielder,fewer_than_180_minutes
+319448,134,Florian Neuhaus,Borussia M.Gladbach,de Bundesliga,7,539,Midfielder,included
+319594,313,Sebastian Szymanski,Rennes,fr Ligue 1,8,493,Midfielder,included
+319767,613,Yéhvann Diouf,Nice,fr Ligue 1,11,990,Goalkeeper,excluded_goalkeeper
+319785,174,Nikola Milenkovic,Nottingham Forest,eng Premier League,7,630,Defender,included
+319888,228,Rémy Descamps,Lyon,fr Ligue 1,2,180,Goalkeeper,excluded_goalkeeper
+320002,796,Felix Uduokhai,Union Berlin,de Bundesliga,6,469,Defender,included
+320040,37,Alphonso Davies,Bayern Munich,de Bundesliga,8,492,Defender,included
+320243,86,Enzo Ebosse,Udinese,it Serie A,8,556,Defender,included
+320436,44,Julian Ryerson,Borussia Dortmund,de Bundesliga,9,619,Defender,included
+320585,86,Jesper Karlström,Udinese,it Serie A,11,956,Midfielder,included
+320834,304,Achraf Hakimi,Paris Saint-Germain,fr Ligue 1,9,659,Defender,included
+321020,170,Sander Berge,Fulham,eng Premier League,11,829,Midfielder,included
+321085,189,Kristoffer Ajer,Brentford,eng Premier League,10,900,Defender,included
+321145,219,Anthony Caci,Mainz 05,de Bundesliga,9,688,Defender,included
+321236,75,Josep Martínez,Inter,it Serie A,9,810,Goalkeeper,excluded_goalkeeper
+321958,211,Ferdi Kadıoğlu,Brighton,eng Premier League,7,520,Defender,included
+322036,13,Ben White,Arsenal,eng Premier League,7,535,Defender,included
+322043,24,Matty Cash,Aston Villa,eng Premier League,8,658,Defender,included
+322094,2832,Jonathan Ikoné,Paris FC,fr Ligue 1,2,25,Forward,fewer_than_180_minutes
+322095,55,Mouctar Diakhaby,Valencia,es La Liga,7,352,Defender,included
+322153,52,Denzel Dumfries,Real Madrid,es La Liga,8,447,Defender,included
+322176,189,Caoimhín Kelleher,Brentford,eng Premier League,10,900,Goalkeeper,excluded_goalkeeper
+322246,56,André Almeida,Racing Santander,es La Liga,8,262,Midfielder,included
+322418,19,Ethan Ampadu,Leeds,eng Premier League,11,990,Midfielder,included
+322611,170,Ryan Sessegnon,Fulham,eng Premier League,7,248,Midfielder,included
+322668,249,Amine Harit,Marseille,fr Ligue 1,10,798,Midfielder,included
+322670,162,Ismaïla Sarr,Crystal Palace,eng Premier League,2,15,Forward,fewer_than_180_minutes
+322671,613,Gauthier Hein,Nice,fr Ligue 1,11,685,Midfielder,included
+322881,134,Moritz Nicolas,Borussia M.Gladbach,de Bundesliga,7,630,Goalkeeper,excluded_goalkeeper
+322971,26,Federico Chiesa,Liverpool,eng Premier League,1,2,Forward,fewer_than_180_minutes
+323148,54,Marc Roca,Real Betis,es La Liga,9,776,Midfielder,included
+323169,39,Timo Becker,Schalke 04,de Bundesliga,8,606,Defender,included
+323236,60,Mariano Díaz,Deportivo Alaves,es La Liga,13,489,Forward,included
+323242,796,Emmanuel Latte Lath,Union Berlin,de Bundesliga,6,297,Forward,included
+323352,131,Diego Rico,Osasuna,es La Liga,2,102,Defender,fewer_than_180_minutes
+323450,84,Evan Ndicka,Roma,it Serie A,10,762,Defender,baseline_advanced_exposure_mismatch
+323546,56,Aarón Martín,Racing Santander,es La Liga,7,246,Defender,included
+323625,55,Arnaut Danjuma,Valencia,es La Liga,12,930,Forward,included
+323663,63,Cristian Romero,Atletico Madrid,es La Liga,6,435,Defender,included
+323678,79,Youssef Maleh,Lecce,it Serie A,12,797,Midfielder,included
+325156,217,Josh Maja,Le Havre,fr Ligue 1,11,696,Forward,included
+326413,13,Kai Havertz,Arsenal,eng Premier League,10,736,Forward,included
+326505,276,David Neres,Napoli,it Serie A,4,131,Forward,fewer_than_180_minutes
+327685,217,Mbwana Samatta,Le Havre,fr Ligue 1,11,745,Forward,included
+327702,796,Michel Aebischer,Union Berlin,de Bundesliga,10,795,Midfielder,included
+327721,37,Dayot Upamecano,Bayern Munich,de Bundesliga,10,836,Defender,included
+327877,810,Felix Götze,Paderborn,de Bundesliga,5,116,Defender,fewer_than_180_minutes
+327905,1730,Alexis Claude-Maurice,Augsburg,de Bundesliga,5,150,Midfielder,fewer_than_180_minutes
+328075,174,Ibrahim Sangaré,Nottingham Forest,eng Premier League,6,156,Midfielder,fewer_than_180_minutes
+328096,162,Jean-Philippe Mateta,Crystal Palace,eng Premier League,4,167,Forward,fewer_than_180_minutes
+328265,246,Niklas Schmidt,Toulouse,fr Ligue 1,6,248,Midfielder,included
+328288,313,Arnaud Nordin,Rennes,fr Ligue 1,3,94,Forward,fewer_than_180_minutes
+328315,59,Álvaro Ferllo,Deportivo de A Coruna,es La Liga,1,1,Goalkeeper,excluded_goalkeeper
+328330,30,Marcos Senesi,Tottenham,eng Premier League,3,269,Defender,included
+328433,2832,Thibault De Smet,Paris FC,fr Ligue 1,2,45,Defender,fewer_than_180_minutes
+328785,269,Samuele Birindelli,Monza,it Serie A,10,894,Defender,included
+328990,73,Moise Kean,Fiorentina,it Serie A,1,27,Forward,fewer_than_180_minutes
+328990,1290,Moise Kean,Como,it Serie A,3,133,Forward,fewer_than_180_minutes
+329019,304,Matvey Safonov,Paris Saint-Germain,fr Ligue 1,11,990,Goalkeeper,excluded_goalkeeper
+329356,36,Martin Terrier,Bayer Leverkusen,de Bundesliga,2,38,Forward,fewer_than_180_minutes
+329665,75,Alessandro Bastoni,Inter,it Serie A,10,820,Defender,included
+329681,269,Patrick Cutrone,Monza,it Serie A,7,231,Forward,included
+329689,38,Bakery Jatta,Hamburger SV,de Bundesliga,3,96,Midfielder,fewer_than_180_minutes
+330505,269,Idrissa Touré,Monza,it Serie A,2,96,Midfielder,fewer_than_180_minutes
+330538,7614,David Raum,RB Leipzig,de Bundesliga,9,810,Defender,included
+330549,19,Gabriel Gudmundsson,Leeds,eng Premier League,9,723,Defender,included
+330614,2332,Hugo Magnetti,Brest,fr Ligue 1,9,718,Midfielder,included
+330672,36,Facundo Medina,Bayer Leverkusen,de Bundesliga,9,723,Defender,included
+330816,16,Kevin Danso,Sunderland,eng Premier League,5,377,Defender,included
+331063,269,Filippo Delli Carri,Monza,it Serie A,2,31,Defender,fewer_than_180_minutes
+331171,56,Asier Villalibre,Racing Santander,es La Liga,8,256,Forward,included
+331235,17,Brandon Thomas-Asante,Coventry,eng Premier League,11,518,Forward,included
+331254,167,Phil Foden,Manchester City,eng Premier League,9,434,Midfielder,included
+331382,23,Harvey Barnes,Newcastle,eng Premier League,10,887,Midfielder,included
+331383,71,Nikola Moro,Bologna,it Serie A,5,106,Midfielder,fewer_than_180_minutes
+331422,84,Mile Svilar,Roma,it Serie A,6,540,Goalkeeper,excluded_goalkeeper
+331425,77,Davide Frattesi,Lazio,it Serie A,12,939,Midfielder,included
+331466,607,Romain Perraud,Lille,fr Ligue 1,10,714,Defender,included
+331579,183,Justin Kluivert,Bournemouth,eng Premier League,9,594,Forward,included
+331790,24,Boubacar Kamara,Aston Villa,eng Premier League,11,973,Midfielder,included
+331924,24,Aaron Wan-Bissaka,Aston Villa,eng Premier League,7,365,Defender,included
+332120,38,Jordan Torunarigha,Hamburger SV,de Bundesliga,5,398,Defender,included
+332143,17,Gustavo Hamer,Coventry,eng Premier League,7,71,Midfielder,fewer_than_180_minutes
+332268,77,Luca Pellegrini,Lazio,it Serie A,1,12,Defender,fewer_than_180_minutes
+332325,13,Declan Rice,Arsenal,eng Premier League,10,827,Midfielder,included
+332398,86,Nicolò Zaniolo,Udinese,it Serie A,6,389,Midfielder,included
+332403,13,Eberechi Eze,Arsenal,eng Premier League,7,232,Midfielder,included
+332419,87,Lloyd Kelly,Juventus,it Serie A,5,170,Defender,fewer_than_180_minutes
+332823,53,Unai Simón,Athletic Club,es La Liga,12,1080,Goalkeeper,excluded_goalkeeper
+332867,174,Morgan Gibbs-White,Nottingham Forest,eng Premier League,10,900,Midfielder,included
+332990,819,Djené Dakonam,Getafe,es La Liga,11,894,Defender,included
+333044,19,Harry Wilson,Leeds,eng Premier League,9,329,Forward,included
+333048,162,Jørgen Strand Larsen,Crystal Palace,eng Premier League,9,596,Forward,included
+333182,170,Jorge Cuenca,Fulham,eng Premier League,1,90,Defender,fewer_than_180_minutes
+333227,42,Marco Friedl,Werder Bremen,de Bundesliga,9,810,Defender,included
+333294,269,Michael Folorunsho,Monza,it Serie A,7,388,Midfielder,included
+333542,87,Randal Kolo Muani,Juventus,it Serie A,11,936,Forward,included
+333741,219,Stefan Posch,Mainz 05,de Bundesliga,7,628,Defender,included
+334087,13,Gabriel Magalhães,Arsenal,eng Premier League,10,900,Defender,included
+334221,55,Dani Raba,Valencia,es La Liga,6,257,Forward,included
+334653,174,Nicolás Domínguez,Nottingham Forest,eng Premier League,2,75,Midfielder,fewer_than_180_minutes
+335041,67,Jon Guridi,Sevilla,es La Liga,8,356,Midfielder,included
+335107,839,Juan Foyth,Villarreal,es La Liga,6,481,Defender,included
+335696,70,Edu Expósito,Espanyol,es La Liga,12,971,Midfielder,included
+335756,282,Ragnar Ache,FC Koln,de Bundesliga,4,192,Forward,included
+336028,44,Gregor Kobel,Borussia Dortmund,de Bundesliga,10,900,Goalkeeper,excluded_goalkeeper
+336037,810,Raphael Obermair,Paderborn,de Bundesliga,10,848,Midfielder,included
+336048,73,Marin Pongracic,Fiorentina,it Serie A,5,208,Defender,included
+336251,131,Kike Barja,Osasuna,es La Liga,9,259,Forward,included
+336370,217,Arnaud Bodart,Le Havre,fr Ligue 1,3,270,Goalkeeper,excluded_goalkeeper
+336915,276,Scott McTominay,Napoli,it Serie A,8,625,Midfielder,included
+337022,67,Chidera Ejuke,Sevilla,es La Liga,10,447,Forward,included
+337443,80,Matteo Gabbia,AC Milan,it Serie A,3,37,Defender,fewer_than_180_minutes
+337782,52,Vinícius Júnior,Real Madrid,es La Liga,8,585,Forward,included
+337879,52,Éder Militão,Real Madrid,es La Liga,1,5,Defender,fewer_than_180_minutes
+337883,87,Douglas Luiz,Juventus,it Serie A,11,916,Midfielder,included
+337916,15,Pedro Neto,Chelsea,eng Premier League,11,772,Forward,included
+338275,87,Weston McKennie,Juventus,it Serie A,8,616,Midfielder,included
+338497,249,Angel Gomes,Marseille,fr Ligue 1,10,492,Midfielder,included
+338762,2732,Alessio Zerbin,Frosinone,it Serie A,9,172,Forward,fewer_than_180_minutes
+338780,13,Bruno Guimarães,Arsenal,eng Premier League,8,390,Midfielder,included
+339500,313,Przemyslaw Frankowski,Rennes,fr Ligue 1,9,596,Midfielder,included
+339579,300,Eljif Elmas,Atalanta,it Serie A,9,454,Midfielder,included
+339671,246,Aron Dønnum,Toulouse,fr Ligue 1,4,183,Midfielder,included
+339674,189,Mathias Jensen,Brentford,eng Premier League,6,319,Midfielder,included
+339875,87,Bremer,Juventus,it Serie A,11,990,Defender,included
+340105,32,Lisandro Martínez,Manchester United,eng Premier League,8,584,Defender,included
+342499,17,Ethan Pinnock,Coventry,eng Premier League,10,822,Defender,included
+342563,23,Joe Willock,Newcastle,eng Premier League,10,572,Midfielder,included
+342811,19,Sean Longstaff,Leeds,eng Premier League,7,225,Midfielder,included
+342830,174,Ryan Yates,Nottingham Forest,eng Premier League,3,170,Midfielder,fewer_than_180_minutes
+342857,308,Danny Namaso,Auxerre,fr Ligue 1,10,796,Forward,included
+342889,211,Matt O'Riley,Brighton,eng Premier League,2,10,Midfielder,fewer_than_180_minutes
+342899,17,Ephron Mason-Clark,Coventry,eng Premier League,7,331,Midfielder,included
+343308,87,Teun Koopmeiners,Juventus,it Serie A,10,420,Midfielder,included
+343317,41,Jeff Chabot,VfB Stuttgart,de Bundesliga,9,687,Defender,included
+343346,32,Mason Mount,Manchester United,eng Premier League,5,164,Midfielder,fewer_than_180_minutes
+343368,78,M'Bala Nzola,Cagliari,it Serie A,5,228,Forward,included
+343435,45,Ritsu Doan,Eintracht Frankfurt,de Bundesliga,9,732,Midfielder,included
+343436,42,Ludovit Reis,Werder Bremen,de Bundesliga,9,762,Midfielder,included
+343501,30,Sandro Tonali,Tottenham,eng Premier League,10,879,Midfielder,included
+343512,24341,Emanuele Valeri,Parma Calcio 1913,it Serie A,12,1021,Defender,baseline_advanced_exposure_mismatch
+343975,72,Nikola Vlasic,Torino,it Serie A,11,889,Midfielder,included
+343982,85,Toma Basic,Venezia,it Serie A,8,510,Midfielder,included
+344041,39,Moussa Sylla,Schalke 04,de Bundesliga,4,287,Forward,included
+344073,819,Orel Mangala,Getafe,es La Liga,9,682,Midfielder,included
+344120,60,Ander Guevara,Deportivo Alaves,es La Liga,8,289,Midfielder,included
+344156,84,Mario Hermoso,Roma,it Serie A,11,815,Defender,baseline_advanced_exposure_mismatch
+344166,162,Daichi Kamada,Crystal Palace,eng Premier League,11,972,Midfielder,included
+344198,309,Michaël Cuisance,Lens,fr Ligue 1,9,572,Midfielder,included
+344200,70,Unai Núñez,Espanyol,es La Liga,8,455,Defender,included
+344259,24,Pau Torres,Aston Villa,eng Premier League,8,562,Defender,included
+344314,183,Marcus Tavernier,Bournemouth,eng Premier League,11,935,Midfielder,included
+344378,73,Pote,Fiorentina,it Serie A,8,196,Midfielder,included
+344639,16,Omar Alderete,Sunderland,eng Premier League,4,210,Defender,included
+344644,52,Federico Valverde,Real Madrid,es La Liga,11,892,Midfielder,included
+345031,52,Andrii Lunin,Real Madrid,es La Liga,2,91,Goalkeeper,excluded_goalkeeper
+345319,26,Alexis Mac Allister,Liverpool,eng Premier League,10,759,Midfielder,included
+345322,87,Nico González,Juventus,it Serie A,6,355,Forward,included
+345396,2332,Mama Baldé,Brest,fr Ligue 1,9,450,Forward,included
+345516,31,Vitalii Mykolenko,Everton,eng Premier League,9,794,Defender,included
+345560,38,Patson Daka,Hamburger SV,de Bundesliga,6,325,Forward,included
+345600,24341,Pontus Almqvist,Parma Calcio 1913,it Serie A,7,98,Forward,fewer_than_180_minutes
+345845,162,Eddie Nketiah,Crystal Palace,eng Premier League,10,301,Forward,included
+345957,52,Ibrahima Konaté,Real Madrid,es La Liga,11,990,Defender,included
+345987,79,Willem Geubbels,Lecce,it Serie A,7,374,Forward,included
+346210,134,Robin Hack,Borussia M.Gladbach,de Bundesliga,10,461,Midfielder,included
+347178,276,Mathías Olivera,Napoli,it Serie A,9,514,Defender,included
+347340,19,Lukas Nmecha,Leeds,eng Premier League,9,198,Forward,included
+347874,60,Nahuel Tenaglia,Deportivo Alaves,es La Liga,13,1126,Defender,included
+347884,41,Atakan Karazor,VfB Stuttgart,de Bundesliga,5,318,Midfielder,included
+348654,249,Amine Gouiri,Marseille,fr Ligue 1,10,856,Forward,included
+349102,38,Albert Sambi Lokonga,Hamburger SV,de Bundesliga,7,513,Midfielder,included
+349125,41,Nikolas Nartey,VfB Stuttgart,de Bundesliga,3,50,Midfielder,fewer_than_180_minutes
+349126,75,Yann Bisseck,Inter,it Serie A,9,677,Defender,included
+349184,300,Raoul Bellanova,Atalanta,it Serie A,7,468,Defender,included
+349368,308,Romain Faivre,Auxerre,fr Ligue 1,10,662,Midfielder,included
+349406,71,Nicolò Casale,Bologna,it Serie A,6,498,Defender,included
+349494,54,Aitor Ruibal,Real Betis,es La Liga,2,37,Forward,fewer_than_180_minutes
+349561,276,Frank Anguissa,Napoli,it Serie A,8,491,Midfielder,included
+349669,65,Anthony Gordon,Barcelona,es La Liga,11,683,Forward,included
+349760,304,Ferran Torres,Paris Saint-Germain,fr Ligue 1,11,703,Forward,included
+349888,41,Chris Führich,VfB Stuttgart,de Bundesliga,8,545,Midfielder,included
+349932,32,Noussair Mazraoui,Manchester United,eng Premier League,5,233,Defender,included
+349960,313,Mahdi Camara,Rennes,fr Ligue 1,9,617,Midfielder,included
+349981,214,Regan Slater,Hull,eng Premier League,10,858,Midfielder,included
+350088,174,Callum Hudson-Odoi,Nottingham Forest,eng Premier League,4,45,Forward,fewer_than_180_minutes
+351252,54,Junior Firpo,Real Betis,es La Liga,2,149,Defender,fewer_than_180_minutes
+351339,41,Ermedin Demirovic,VfB Stuttgart,de Bundesliga,9,543,Forward,included
+351354,84,Donyell Malen,Roma,it Serie A,11,742,Forward,baseline_advanced_exposure_mismatch
+351408,269,Semuel Pizzignacco,Monza,it Serie A,1,90,Goalkeeper,excluded_goalkeeper
+351705,189,Sepp van den Berg,Brentford,eng Premier League,4,320,Defender,included
+352825,26,Cody Gakpo,Liverpool,eng Premier League,8,605,Forward,included
+352891,219,Lennard Maloney,Mainz 05,de Bundesliga,5,40,Midfielder,fewer_than_180_minutes
+353193,50,Niklas Beste,Freiburg,de Bundesliga,10,727,Midfielder,included
+353292,1290,Trevoh Chalobah,Como,it Serie A,6,464,Defender,included
+353377,32,Bryan Mbeumo,Manchester United,eng Premier League,10,893,Forward,included
+353397,36,Moussa Diaby,Bayer Leverkusen,de Bundesliga,7,422,Forward,included
+353418,32,Diogo Dalot,Manchester United,eng Premier League,10,715,Defender,included
+353423,52,Aurélien Tchouaméni,Real Madrid,es La Liga,8,628,Midfielder,included
+353985,1730,Finn Dahmen,Augsburg,de Bundesliga,9,810,Goalkeeper,excluded_goalkeeper
+353991,249,Timothy Weah,Marseille,fr Ligue 1,9,797,Forward,included
+354072,86,Oumar Solet,Udinese,it Serie A,6,486,Defender,included
+354241,41,Josha Vagnoman,VfB Stuttgart,de Bundesliga,6,531,Defender,included
+354283,276,Noa Lang,Napoli,it Serie A,9,604,Forward,included
+354291,19,Jayden Bogle,Leeds,eng Premier League,11,901,Defender,included
+354526,55,Hugo Duro,Valencia,es La Liga,11,423,Forward,included
+354555,282,Linton Maina,FC Koln,de Bundesliga,10,718,Midfielder,included
+355110,68,Sergio Gómez,Real Sociedad,es La Liga,12,886,Forward,included
+355122,246,Mark McKenzie,Toulouse,fr Ligue 1,10,900,Defender,included
+355354,75,Curtis Jones,Inter,it Serie A,4,152,Midfielder,fewer_than_180_minutes
+355609,211,Pascal Struijk,Brighton,eng Premier League,4,156,Defender,fewer_than_180_minutes
+355855,30,Dejan Kulusevski,Tottenham,eng Premier League,4,42,Midfielder,fewer_than_180_minutes
+355856,24341,Enrico Delprato,Parma Calcio 1913,it Serie A,12,1080,Defender,baseline_advanced_exposure_mismatch
+355869,73,Luca Ranieri,Fiorentina,it Serie A,4,310,Defender,included
+355960,165,Azor Matusiwa,Ipswich,eng Premier League,3,44,Midfielder,fewer_than_180_minutes
+355963,86,Jurgen Ekkelenkamp,Udinese,it Serie A,11,939,Midfielder,included
+355994,2889,Armand Laurienté,Sassuolo,it Serie A,11,901,Forward,included
+356176,78,Michel Adopo,Cagliari,it Serie A,12,1040,Midfielder,included
+356183,7614,Ridle Baku,RB Leipzig,de Bundesliga,8,490,Defender,included
+356733,269,Andrea Colpani,Monza,it Serie A,7,321,Midfielder,included
+356743,1211,Ozan Kabak,Hoffenheim,de Bundesliga,10,811,Defender,included
+357073,167,Antoine Semenyo,Manchester City,eng Premier League,7,553,Forward,included
+357091,41,Deniz Undav,VfB Stuttgart,de Bundesliga,9,605,Forward,included
+357133,72,Marcus Pedersen,Torino,it Serie A,1,70,Defender,fewer_than_180_minutes
+357387,64,Mujaid Sadick,Rayo Vallecano,es La Liga,8,586,Defender,included
+357388,833,Gonzalo Villar,Elche,es La Liga,11,870,Midfielder,included
+357427,162,Dwight McNeil,Crystal Palace,eng Premier League,8,363,Forward,included
+357786,69,Juan Cruz,Malaga,es La Liga,7,243,Midfielder,included
+357839,53,Dani Vivian,Athletic Club,es La Liga,3,270,Defender,included
+357897,75,Carlos Augusto,Inter,it Serie A,9,625,Defender,included
+358142,85,Gianluca Busio,Venezia,it Serie A,6,398,Midfielder,included
+360502,246,Cristian Cásseres,Toulouse,fr Ligue 1,10,900,Midfielder,included
+360941,19,Jaka Bijol,Leeds,eng Premier League,5,259,Defender,included
+361284,613,Sofiane Diop,Nice,fr Ligue 1,11,504,Midfielder,included
+361330,15,Reece James,Chelsea,eng Premier League,4,292,Defender,included
+361419,282,Marius Bülter,FC Koln,de Bundesliga,10,552,Forward,included
+361694,165,Zian Flemming,Ipswich,eng Premier League,9,245,Forward,included
+361696,70,Vanja Drkusic,Espanyol,es La Liga,7,362,Defender,included
+361710,309,Jean-Clair Todibo,Lens,fr Ligue 1,6,354,Defender,included
+361797,146,Montassar Talbi,Lorient,fr Ligue 1,10,900,Defender,included
+361812,16,Reinildo Mandava,Sunderland,eng Premier League,10,883,Defender,included
+361815,17,Yann Gboho,Coventry,eng Premier League,3,215,Forward,included
+361815,246,Yann Gboho,Toulouse,fr Ligue 1,2,170,Forward,fewer_than_180_minutes
+361839,248,Jordan Teze,Monaco,fr Ligue 1,5,183,Defender,included
+361843,607,Berke Özer,Lille,fr Ligue 1,9,810,Goalkeeper,excluded_goalkeeper
+361852,77,Diogo Leite,Lazio,it Serie A,7,339,Defender,included
+361867,165,Kjell Scherpen,Ipswich,eng Premier League,4,360,Goalkeeper,excluded_goalkeeper
+361878,1211,Wouter Burger,Hoffenheim,de Bundesliga,9,781,Midfielder,included
+361890,614,Jordan Lefort,Angers,fr Ligue 1,9,779,Defender,included
+361993,71,Juan Miranda,Bologna,it Serie A,10,708,Defender,included
+362151,15,Robert Sánchez,Chelsea,eng Premier League,1,90,Goalkeeper,excluded_goalkeeper
+362151,1290,Robert Sánchez,Como,it Serie A,3,270,Goalkeeper,excluded_goalkeeper
+362192,214,Joe Gelhardt,Hull,eng Premier League,6,129,Forward,fewer_than_180_minutes
+362219,75,Djed Spence,Inter,it Serie A,4,201,Defender,included
+362352,30,Pedro Porro,Tottenham,eng Premier League,7,424,Defender,included
+362354,69,Fernando Calero,Malaga,es La Liga,4,333,Defender,included
+362357,248,Mohammed Salisu,Monaco,fr Ligue 1,2,67,Defender,fewer_than_180_minutes
+362393,60,Carlos Protesoni,Deportivo Alaves,es La Liga,6,241,Midfielder,included
+362423,70,Javi Puado,Espanyol,es La Liga,4,40,Forward,fewer_than_180_minutes
+362426,2889,Arijanet Muric,Sassuolo,it Serie A,8,720,Goalkeeper,excluded_goalkeeper
+362433,211,Georginio Rutter,Brighton,eng Premier League,7,155,Forward,fewer_than_180_minutes
+362434,249,Nayef Aguerd,Marseille,fr Ligue 1,10,690,Defender,included
+362470,67,Youssouf Fofana,Sevilla,es La Liga,9,708,Midfielder,included
+362501,54,Cucho Hernández,Real Betis,es La Liga,9,589,Forward,included
+362543,269,Demba Thiam,Monza,it Serie A,3,270,Goalkeeper,excluded_goalkeeper
+362551,278,Hamed Traoré,Genoa,it Serie A,5,349,Midfielder,included
+362553,71,Jens Odgaard,Bologna,it Serie A,9,548,Forward,included
+362556,300,Éderson,Atalanta,it Serie A,11,929,Midfielder,included
+362602,53,Gorka Guruzeta,Athletic Club,es La Liga,5,183,Forward,included
+362623,832,Oriol Rey,Levante,es La Liga,11,694,Midfielder,included
+362735,839,Santi Comesaña,Villarreal,es La Liga,11,603,Midfielder,included
+362758,32,Matheus Cunha,Manchester United,eng Premier League,10,707,Forward,included
+362779,63,Dávid Hancko,Atletico Madrid,es La Liga,12,933,Defender,included
+362780,78,Elia Caprile,Cagliari,it Serie A,12,1080,Goalkeeper,excluded_goalkeeper
+362788,84,Leonardo Balerdi,Roma,it Serie A,8,473,Defender,baseline_advanced_exposure_mismatch
+362801,611,Billal Brahimi,Le Mans,fr Ligue 1,6,141,Forward,fewer_than_180_minutes
+362815,13,Viktor Gyökeres,Arsenal,eng Premier League,7,181,Forward,included
+362824,15,Morgan Rogers,Chelsea,eng Premier League,11,973,Midfielder,included
+362826,165,Dara O'Shea,Ipswich,eng Premier League,11,990,Defender,included
+362831,214,Ryan Giles,Hull,eng Premier League,10,702,Defender,included
+362837,183,James Hill,Bournemouth,eng Premier League,11,990,Defender,included
+363037,45,Jonathan Burkardt,Eintracht Frankfurt,de Bundesliga,10,758,Forward,included
+363069,134,Joe Scally,Borussia M.Gladbach,de Bundesliga,10,772,Defender,included
+363139,86,Giorgi Chakvetadze,Udinese,it Serie A,8,449,Midfielder,included
+363181,87,Edon Zhegrova,Juventus,it Serie A,9,250,Forward,included
+363496,52,Marc Cucurella,Real Madrid,es La Liga,12,835,Defender,included
+363516,165,Jack Clarke,Ipswich,eng Premier League,10,321,Forward,included
+363535,16,Wilson Isidor,Sunderland,eng Premier League,9,340,Forward,included
+363569,611,Lucas Buadés,Le Mans,fr Ligue 1,6,511,Defender,included
+363618,228,Loïs Openda,Lyon,fr Ligue 1,5,394,Forward,included
+363653,87,Jhon Lucumí,Juventus,it Serie A,10,822,Defender,included
+363654,86,Jakub Piotrowski,Udinese,it Serie A,8,343,Midfielder,included
+363662,39,Dejan Ljubicic,Schalke 04,de Bundesliga,5,294,Midfielder,included
+363665,80,Samuel Chukwueze,AC Milan,it Serie A,7,524,Forward,included
+363666,39,Nikola Katic,Schalke 04,de Bundesliga,9,777,Defender,included
+363686,170,Emile Smith Rowe,Fulham,eng Premier League,4,41,Midfielder,fewer_than_180_minutes
+363884,26,Ryan Gravenberch,Liverpool,eng Premier League,7,344,Midfielder,included
+363966,64,Adrià Pedrosa,Rayo Vallecano,es La Liga,10,717,Defender,included
+363978,24341,Adrián Bernabé,Parma Calcio 1913,it Serie A,7,399,Midfielder,included
+363982,55,Harvey Elliott,Valencia,es La Liga,6,152,Midfielder,fewer_than_180_minutes
+364114,69,Juan Berrocal,Malaga,es La Liga,3,105,Defender,fewer_than_180_minutes
+364214,228,Clinton Mata,Lyon,fr Ligue 1,2,180,Defender,included
+364235,38,Sebastiaan Bornauw,Hamburger SV,de Bundesliga,6,539,Defender,included
+364315,54,Antony,Real Betis,es La Liga,11,699,Forward,included
+364336,71,Torbjørn Heggem,Bologna,it Serie A,7,525,Defender,included
+364337,24341,Lautaro Valenti,Parma Calcio 1913,it Serie A,1,45,Defender,fewer_than_180_minutes
+364716,313,Bryan Reynolds,Rennes,fr Ligue 1,7,356,Defender,included
+365122,77,Boulaye Dia,Lazio,it Serie A,2,159,Forward,fewer_than_180_minutes
+365122,313,Boulaye Dia,Rennes,fr Ligue 1,8,304,Forward,included
+365308,80,Alexis Saelemaekers,AC Milan,it Serie A,4,185,Forward,included
+365332,7614,Maarten Vandevoordt,RB Leipzig,de Bundesliga,9,810,Goalkeeper,excluded_goalkeeper
+365389,85,John Yeboah,Venezia,it Serie A,11,766,Forward,included
+365402,30,Jan Paul van Hecke,Tottenham,eng Premier League,11,990,Defender,included
+365406,276,Benoît Badiashile,Napoli,it Serie A,4,242,Defender,included
+365409,63,Julián Alvarez,Atletico Madrid,es La Liga,8,420,Forward,included
+365831,1730,Han-Noah Massengo,Augsburg,de Bundesliga,9,742,Midfielder,included
+366114,214,Sorba Thomas,Hull,eng Premier League,5,275,Forward,included
+366116,31,Iliman Ndiaye,Everton,eng Premier League,2,180,Forward,included
+366116,167,Iliman Ndiaye,Manchester City,eng Premier League,9,669,Forward,included
+366204,69,Joaquín Muñoz,Malaga,es La Liga,10,481,Forward,included
+366211,165,Leif Davis,Ipswich,eng Premier League,11,983,Defender,included
+366671,72,Ardian Ismajli,Torino,it Serie A,10,748,Defender,included
+366868,796,Jeong Woo-Yeong,Union Berlin,de Bundesliga,10,540,Midfielder,included
+366875,183,Bafodé Diakité,Bournemouth,eng Premier League,5,20,Defender,fewer_than_180_minutes
+366886,607,Osame Sahraoui,Lille,fr Ligue 1,4,116,Forward,fewer_than_180_minutes
+367008,63,Robin Le Normand,Atletico Madrid,es La Liga,7,378,Defender,included
+367177,85,Simon Sohm,Venezia,it Serie A,10,739,Midfielder,included
+367180,85,Thierry Correia,Venezia,it Serie A,5,193,Defender,included
+367182,282,Tom Krauß,FC Koln,de Bundesliga,10,820,Midfielder,included
+367185,13,Bukayo Saka,Arsenal,eng Premier League,7,599,Forward,included
+367207,229,Alexandre Phliponeau,Troyes,fr Ligue 1,3,32,Midfielder,fewer_than_180_minutes
+367260,73,Marco Brescianini,Fiorentina,it Serie A,9,431,Midfielder,included
+367534,134,Philipp Sander,Borussia M.Gladbach,de Bundesliga,10,900,Midfielder,included
+367583,68,Aihen Muñoz,Real Sociedad,es La Liga,4,194,Defender,included
+367742,269,Cyril Ngonge,Monza,it Serie A,4,126,Forward,fewer_than_180_minutes
+367780,63,Lee Kang-In,Atletico Madrid,es La Liga,12,758,Midfielder,included
+367781,31,James Garner,Everton,eng Premier League,10,780,Midfielder,included
+367783,44,Felix Nmecha,Borussia Dortmund,de Bundesliga,10,750,Midfielder,included
+367803,64,Giorgi Tsitaishvili,Rayo Vallecano,es La Liga,9,467,Forward,included
+367857,68,Ander Barrenetxea,Real Sociedad,es La Liga,11,626,Forward,included
+368091,65,Eric García,Barcelona,es La Liga,9,620,Defender,included
+368176,42,Amos Pieper,Werder Bremen,de Bundesliga,9,728,Defender,included
+368272,1290,Maxence Caqueret,Como,it Serie A,10,429,Midfielder,included
+368512,189,Keane Lewis-Potter,Brentford,eng Premier League,10,780,Forward,included
+369109,52,Eduardo Camavinga,Real Madrid,es La Liga,11,294,Midfielder,included
+369414,71,Roberto Piccoli,Bologna,it Serie A,8,481,Forward,included
+369426,73,Nicolò Fagioli,Fiorentina,it Serie A,11,764,Midfielder,included
+369430,15,Enzo Fernández,Chelsea,eng Premier League,1,25,Midfielder,fewer_than_180_minutes
+369430,167,Enzo Fernández,Manchester City,eng Premier League,9,605,Midfielder,included
+369446,36,Edmond Tapsoba,Bayer Leverkusen,de Bundesliga,10,888,Defender,included
+369480,38,Nicolás Capaldo,Hamburger SV,de Bundesliga,6,540,Midfielder,included
+369497,62,Javi Galán,Celta Vigo,es La Liga,10,498,Defender,included
+369525,134,Ko Itakura,Borussia M.Gladbach,de Bundesliga,6,416,Defender,included
+369570,84,Manu Koné,Roma,it Serie A,8,567,Midfielder,baseline_advanced_exposure_mismatch
+369687,796,András Schäfer,Union Berlin,de Bundesliga,10,708,Midfielder,included
+369688,77,Nicolò Rovella,Lazio,it Serie A,3,134,Midfielder,fewer_than_180_minutes
+369712,165,Florentino,Ipswich,eng Premier League,8,438,Midfielder,included
+369813,23,Jacob Ramsey,Newcastle,eng Premier League,5,98,Midfielder,fewer_than_180_minutes
+369875,26,Dominik Szoboszlai,Liverpool,eng Premier League,8,574,Midfielder,included
+369883,300,Gianluca Gaetano,Atalanta,it Serie A,8,452,Midfielder,included
+369970,85,Armel Bella-Kotchap,Venezia,it Serie A,3,196,Defender,included
+369971,278,Leo Østigård,Genoa,it Serie A,11,967,Defender,included
+369979,7614,Christoph Baumgartner,RB Leipzig,de Bundesliga,4,133,Midfielder,fewer_than_180_minutes
+370912,37,Kim Min-Jae,Bayern Munich,de Bundesliga,6,406,Defender,included
+370984,304,Khvicha Kvaratskhelia,Paris Saint-Germain,fr Ligue 1,7,378,Forward,included
+371012,19,Brenden Aaronson,Leeds,eng Premier League,9,303,Midfielder,included
+371027,839,Tajon Buchanan,Villarreal,es La Liga,10,635,Forward,included
+371029,249,Derek Cornelius,Marseille,fr Ligue 1,3,26,Defender,fewer_than_180_minutes
+371257,24341,Hans Nicolussi Caviglia,Parma Calcio 1913,it Serie A,2,17,Midfielder,fewer_than_180_minutes
+371275,44,Nico Schlotterbeck,Borussia Dortmund,de Bundesliga,8,707,Defender,included
+371281,37,Michael Olise,Bayern Munich,de Bundesliga,10,793,Midfielder,included
+371396,78,Gabriele Zappa,Cagliari,it Serie A,1,24,Defender,fewer_than_180_minutes
+371397,2889,Sebastiano Esposito,Sassuolo,it Serie A,8,494,Forward,included
+371497,300,Giacomo Raspadori,Atalanta,it Serie A,4,179,Forward,fewer_than_180_minutes
+371549,229,Iron Gomis,Troyes,fr Ligue 1,10,360,Midfielder,included
+371761,16,Dan Ballard,Sunderland,eng Premier League,5,450,Defender,included
+371820,269,Valentin Antov,Monza,it Serie A,1,16,Defender,fewer_than_180_minutes
+372280,37,Sacha Boey,Bayern Munich,de Bundesliga,3,46,Defender,fewer_than_180_minutes
+372297,2332,Egil Selvik,Brest,fr Ligue 1,10,900,Goalkeeper,excluded_goalkeeper
+372331,64,Andrei Ratiu,Rayo Vallecano,es La Liga,9,810,Defender,included
+372407,2889,Kristian Thorstvedt,Sassuolo,it Serie A,9,412,Midfielder,included
+372411,1134,Nicholas Mickelson,Elversberg,de Bundesliga,5,83,Defender,fewer_than_180_minutes
+372424,13,Martín Zubimendi,Arsenal,eng Premier League,7,101,Midfielder,fewer_than_180_minutes
+372469,64,Sergio Camello,Rayo Vallecano,es La Liga,12,837,Forward,included
+372473,56,Iván Martín,Racing Santander,es La Liga,10,790,Midfielder,included
+372509,1290,Samuele Ricci,Como,it Serie A,9,322,Midfielder,included
+372634,55,Justin de Haas,Valencia,es La Liga,7,505,Defender,included
+372721,229,Timothé Nkada,Troyes,fr Ligue 1,9,300,Forward,included
+372724,189,Nathan Collins,Brentford,eng Premier League,4,242,Defender,included
+372824,229,Paolo Gozzi,Troyes,fr Ligue 1,4,310,Defender,included
+372889,611,Alexandre Lauray,Le Mans,fr Ligue 1,8,481,Midfielder,included
+372927,39,Junior Dina Ebimbe,Schalke 04,de Bundesliga,8,400,Midfielder,included
+373022,79,Corrie Ndaba,Lecce,it Serie A,4,212,Defender,included
+373033,2889,Fali Candé,Sassuolo,it Serie A,4,208,Defender,included
+373340,72,Zakaria Aboukhlal,Torino,it Serie A,6,107,Forward,fewer_than_180_minutes
+373525,15,João Pedro,Chelsea,eng Premier League,6,522,Forward,included
+373544,71,Nicolò Cambiaghi,Bologna,it Serie A,11,799,Forward,included
+373946,15,Wesley Fofana,Chelsea,eng Premier League,7,585,Defender,included
+374631,167,Marc Guéhi,Manchester City,eng Premier League,10,812,Defender,included
+374638,131,Alejandro Catena,Osasuna,es La Liga,11,990,Defender,included
+374813,832,Manu Sánchez,Levante,es La Liga,10,881,Defender,included
+374853,308,Theo Bair,Auxerre,fr Ligue 1,1,19,Forward,fewer_than_180_minutes
+375341,613,Nathan Ngoumou,Nice,fr Ligue 1,8,182,Forward,included
+375461,2889,Andrea Ghion,Sassuolo,it Serie A,2,30,Midfielder,fewer_than_180_minutes
+375621,30,Conor Gallagher,Tottenham,eng Premier League,9,408,Midfielder,included
+376090,19,Noah Okafor,Leeds,eng Premier League,10,559,Forward,included
+377168,37,Luis Díaz,Bayern Munich,de Bundesliga,6,445,Forward,included
+377261,2732,Aleksa Terzic,Frosinone,it Serie A,5,210,Defender,included
+377283,162,Takehiro Tomiyasu,Crystal Palace,eng Premier League,4,191,Defender,included
+377285,68,Takefusa Kubo,Real Sociedad,es La Liga,8,372,Forward,included
+377287,165,Daizen Maeda,Ipswich,eng Premier League,11,572,Forward,included
+377288,607,Ayase Ueda,Lille,fr Ligue 1,4,227,Forward,included
+377308,72,Sandro Kulenovic,Torino,it Serie A,9,200,Forward,included
+377583,613,Hicham Boudaoui,Nice,fr Ligue 1,7,502,Midfielder,included
+378626,62,Carl Starfelt,Celta Vigo,es La Liga,3,218,Defender,included
+379184,85,Lion Lauberbach,Venezia,it Serie A,8,179,Forward,fewer_than_180_minutes
+379228,228,Abner Vinícius,Lyon,fr Ligue 1,9,654,Defender,included
+379230,63,Johnny Cardoso,Atletico Madrid,es La Liga,7,333,Midfielder,included
+379252,41,Jamie Leweling,VfB Stuttgart,de Bundesliga,9,422,Forward,included
+379615,1290,Lucas da Cunha,Como,it Serie A,12,877,Midfielder,included
+379684,55,Filip Ugrinic,Valencia,es La Liga,13,645,Midfielder,included
+379687,282,Thijs Dallinga,FC Koln,de Bundesliga,3,153,Forward,fewer_than_180_minutes
+379688,31,Brennan Johnson,Everton,eng Premier League,10,411,Forward,included
+379700,228,Keito Nakamura,Lyon,fr Ligue 1,6,235,Forward,included
+379703,249,Jeffrey de Lange,Marseille,fr Ligue 1,10,900,Goalkeeper,excluded_goalkeeper
+379732,23,Sven Botman,Newcastle,eng Premier League,7,630,Defender,included
+379760,17,Milan van Ewijk,Coventry,eng Premier League,10,900,Defender,included
+379783,78,Yukinari Sugawara,Cagliari,it Serie A,6,232,Defender,included
+379790,77,Nuno Tavares,Lazio,it Serie A,11,758,Defender,included
+379868,52,Jude Bellingham,Real Madrid,es La Liga,12,958,Midfielder,included
+380546,31,Beto,Everton,eng Premier League,2,31,Forward,fewer_than_180_minutes
+380546,73,Beto,Fiorentina,it Serie A,9,199,Forward,included
+380637,1211,Valentin Gendrey,Hoffenheim,de Bundesliga,2,24,Defender,fewer_than_180_minutes
+380644,38,Rayan Philippe,Hamburger SV,de Bundesliga,1,1,Forward,fewer_than_180_minutes
+380644,810,Rayan Philippe,Paderborn,de Bundesliga,8,156,Forward,fewer_than_180_minutes
+380645,2332,Joris Chotard,Brest,fr Ligue 1,10,863,Midfielder,included
+380655,44,Fábio Silva,Borussia Dortmund,de Bundesliga,9,404,Forward,included
+381045,31,Jarrad Branthwaite,Everton,eng Premier League,9,801,Defender,included
+381107,17,Jack Rudoni,Coventry,eng Premier League,11,827,Midfielder,included
+381161,165,Jacob Greaves,Ipswich,eng Premier League,6,455,Defender,included
+381255,276,Billy Gilmour,Napoli,it Serie A,8,451,Midfielder,included
+381510,53,Oihan Sancet,Athletic Club,es La Liga,9,626,Midfielder,included
+381550,67,Rubén Vargas,Sevilla,es La Liga,5,162,Midfielder,fewer_than_180_minutes
+381643,62,Aleix Febas,Celta Vigo,es La Liga,6,466,Midfielder,included
+381673,131,Jon Moncayola,Osasuna,es La Liga,12,883,Midfielder,included
+381674,131,Sergio Herrera,Osasuna,es La Liga,7,541,Goalkeeper,excluded_goalkeeper
+381713,55,Luis Rioja,Valencia,es La Liga,9,455,Forward,included
+381913,79,Santiago Pierotti,Lecce,it Serie A,7,454,Forward,included
+382157,70,Pol Lozano,Espanyol,es La Liga,9,514,Midfielder,included
+382234,248,Ansu Fati,Monaco,fr Ligue 1,3,97,Forward,fewer_than_180_minutes
+382363,308,Cameron Archer,Auxerre,fr Ligue 1,8,704,Forward,included
+382491,39,Adil Aouchiche,Schalke 04,de Bundesliga,9,682,Midfielder,included
+382492,607,Tanguy Nianzou,Lille,fr Ligue 1,4,336,Defender,included
+382556,44,Joey Veerman,Borussia Dortmund,de Bundesliga,9,507,Midfielder,included
+382587,162,Evann Guessand,Crystal Palace,eng Premier League,3,65,Forward,fewer_than_180_minutes
+382590,19,Ilia Gruev,Leeds,eng Premier League,1,1,Midfielder,fewer_than_180_minutes
+382631,54,Rodrigo Riquelme,Real Betis,es La Liga,11,480,Midfielder,included
+382637,79,Antonino Gallo,Lecce,it Serie A,11,946,Defender,included
+383094,228,Dominik Greif,Lyon,fr Ligue 1,8,720,Goalkeeper,excluded_goalkeeper
+383278,300,Marco Carnesecchi,Atalanta,it Serie A,11,990,Goalkeeper,excluded_goalkeeper
+383585,2889,Sebastian Walukiewicz,Sassuolo,it Serie A,3,175,Defender,fewer_than_180_minutes
+383605,17,Joël Latibeaudiere,Coventry,eng Premier League,1,1,Defender,fewer_than_180_minutes
+383780,832,Adrián de la Fuente,Levante,es La Liga,10,765,Defender,included
+383814,86,Vakoun Bayo,Udinese,it Serie A,5,94,Forward,fewer_than_180_minutes
+383816,313,Mousa Al Tamari,Rennes,fr Ligue 1,10,561,Forward,included
+383847,2732,Romano Schmid,Frosinone,it Serie A,11,837,Midfielder,included
+383855,63,Jonathan David,Atletico Madrid,es La Liga,7,332,Forward,included
+383855,87,Jonathan David,Juventus,it Serie A,1,57,Forward,fewer_than_180_minutes
+383864,80,Strahinja Pavlovic,AC Milan,it Serie A,10,900,Defender,included
+383924,131,Raúl García,Osasuna,es La Liga,12,486,Forward,included
+383956,32,Joshua Zirkzee,Manchester United,eng Premier League,6,89,Forward,fewer_than_180_minutes
+384000,36,Victor Boniface,Bayer Leverkusen,de Bundesliga,2,12,Forward,fewer_than_180_minutes
+384005,174,Arnaud Kalimuendo,Nottingham Forest,eng Premier League,4,50,Forward,fewer_than_180_minutes
+384061,24,Taylor Harwood-Bellis,Aston Villa,eng Premier League,2,180,Defender,included
+384064,54,Troy Parrott,Real Betis,es La Liga,9,387,Forward,included
+384065,248,Folarin Balogun,Monaco,fr Ligue 1,6,152,Forward,fewer_than_180_minutes
+384134,24,Ian Maatsen,Aston Villa,eng Premier League,8,690,Defender,included
+384430,183,Evanilson,Bournemouth,eng Premier League,11,933,Forward,included
+384516,300,Odilon Kossounou,Atalanta,it Serie A,4,360,Defender,included
+384577,86,Sandi Lovric,Udinese,it Serie A,2,17,Midfielder,fewer_than_180_minutes
+384711,26,Ronald Araujo,Liverpool,eng Premier League,10,667,Defender,included
+384887,304,Vitinha,Paris Saint-Germain,fr Ligue 1,9,676,Midfielder,included
+384888,72,Daniel Bragança,Torino,it Serie A,9,557,Midfielder,included
+385080,42,Marco Grüll,Werder Bremen,de Bundesliga,9,782,Forward,included
+386153,167,Rayan Cherki,Manchester City,eng Premier League,10,587,Midfielder,included
+386211,2889,Stefano Turati,Sassuolo,it Serie A,3,270,Goalkeeper,excluded_goalkeeper
+386230,64,Jorge de Frutos,Rayo Vallecano,es La Liga,10,755,Forward,included
+386261,64,Dani Cárdenas,Rayo Vallecano,es La Liga,3,211,Goalkeeper,excluded_goalkeeper
+386262,613,Niels Nkounkou,Nice,fr Ligue 1,9,763,Defender,included
+386390,300,Charles De Ketelaere,Atalanta,it Serie A,11,853,Forward,included
+386519,13,Riccardo Calafiori,Arsenal,eng Premier League,10,771,Defender,included
+386606,23,Nick Woltemade,Newcastle,eng Premier League,1,19,Forward,fewer_than_180_minutes
+386606,87,Nick Woltemade,Juventus,it Serie A,9,407,Forward,included
+386622,62,Sergio Carreira,Celta Vigo,es La Liga,12,706,Defender,included
+386634,32,Amad Diallo,Manchester United,eng Premier League,5,370,Forward,included
+386969,174,Neco Williams,Nottingham Forest,eng Premier League,11,966,Defender,included
+386971,611,Yasser Larouci,Le Mans,fr Ligue 1,6,241,Defender,included
+387125,44,Maximilian Beier,Borussia Dortmund,de Bundesliga,10,656,Forward,included
+388098,167,Jérémy Doku,Manchester City,eng Premier League,7,487,Forward,included
+388493,78,Daniel Maldini,Cagliari,it Serie A,12,794,Forward,included
+388499,611,Ewan Hatfout,Le Mans,fr Ligue 1,3,189,Goalkeeper,excluded_goalkeeper
+388505,67,Lucien Agoumé,Sevilla,es La Liga,12,1077,Midfielder,included
+388567,75,Luis Henrique,Inter,it Serie A,5,210,Forward,included
+388650,13,Jurriën Timber,Arsenal,eng Premier League,6,336,Defender,included
+388651,31,Hayden Hackney,Everton,eng Premier League,9,186,Midfielder,included
+388808,69,Pablo Martínez,Malaga,es La Liga,8,487,Midfielder,included
+389020,839,Georges Mikautadze,Villarreal,es La Liga,12,664,Forward,included
+389064,19,Melvin Bard,Leeds,eng Premier League,3,64,Defender,fewer_than_180_minutes
+389064,613,Melvin Bard,Nice,fr Ligue 1,2,172,Defender,fewer_than_180_minutes
+389087,148,Giovanni Reyna,Strasbourg,fr Ligue 1,10,645,Midfielder,included
+389108,269,Ricardo Mangas,Monza,it Serie A,11,892,Defender,included
+389124,2732,Ilario Monterisi,Frosinone,it Serie A,10,627,Defender,included
+389130,839,Logan Costa,Villarreal,es La Liga,3,263,Defender,included
+389191,819,Zaid Romero,Getafe,es La Liga,7,554,Defender,included
+389375,1730,Yannik Keitel,Augsburg,de Bundesliga,5,228,Midfielder,included
+389376,282,Jan Thielmann,FC Koln,de Bundesliga,5,162,Midfielder,fewer_than_180_minutes
+389378,810,Oliver Batista Meier,Paderborn,de Bundesliga,3,49,Midfielder,fewer_than_180_minutes
+389409,183,Amine Adli,Bournemouth,eng Premier League,4,21,Forward,fewer_than_180_minutes
+389579,162,Tyrick Mitchell,Crystal Palace,eng Premier League,11,961,Defender,included
+389899,219,Ransford Königsdörffer,Mainz 05,de Bundesliga,9,243,Forward,included
+389935,13,Noni Madueke,Arsenal,eng Premier League,7,428,Forward,included
+390240,833,Germán Valera,Elche,es La Liga,12,979,Forward,included
+390493,269,Andrea Carboni,Monza,it Serie A,10,738,Defender,included
+391082,833,Fer Niño,Elche,es La Liga,12,786,Forward,included
+391256,31,Kiernan Dewsbury-Hall,Everton,eng Premier League,10,896,Midfielder,included
+391317,69,Julen Lobete,Malaga,es La Liga,1,5,Forward,fewer_than_180_minutes
+391348,31,Charly Alcaraz,Everton,eng Premier League,5,14,Midfielder,fewer_than_180_minutes
+391521,24341,Edoardo Corvi,Parma Calcio 1913,it Serie A,8,720,Goalkeeper,excluded_goalkeeper
+391527,24341,El Bilal Touré,Parma Calcio 1913,it Serie A,12,898,Forward,baseline_advanced_exposure_mismatch
+391542,613,Youssouf Ndayishimiye,Nice,fr Ligue 1,11,958,Midfielder,included
+391573,85,Filip Stankovic,Venezia,it Serie A,11,990,Goalkeeper,excluded_goalkeeper
+391821,214,Liam Millar,Hull,eng Premier League,2,50,Forward,fewer_than_180_minutes
+391836,87,Pierre Kalulu,Juventus,it Serie A,11,990,Defender,included
+392339,86,Maduka Okoye,Udinese,it Serie A,11,990,Goalkeeper,excluded_goalkeeper
+392644,26,Jeremie Frimpong,Liverpool,eng Premier League,5,202,Defender,included
+392646,65,Karim Adeyemi,Barcelona,es La Liga,12,422,Forward,included
+392647,211,Maxim De Cuyper,Brighton,eng Premier League,10,827,Defender,included
+393039,300,Lazar Samardzic,Atalanta,it Serie A,9,391,Midfielder,included
+393081,59,Giacomo Quagliata,Deportivo de A Coruna,es La Liga,13,1054,Defender,included
+393096,228,Tanner Tessmann,Lyon,fr Ligue 1,9,411,Midfielder,included
+393137,214,Lucas Gourna-Douath,Hull,eng Premier League,4,229,Midfielder,included
+393355,23,Malick Thiaw,Newcastle,eng Premier League,9,716,Defender,included
+394749,30,Omar Marmoush,Tottenham,eng Premier League,10,685,Forward,included
+394786,26,Florian Wirtz,Liverpool,eng Premier League,10,796,Midfielder,included
+394888,174,Luca Netz,Nottingham Forest,eng Premier League,6,76,Defender,fewer_than_180_minutes
+394924,38,Fábio Vieira,Hamburger SV,de Bundesliga,6,333,Midfielder,included
+394933,167,Matheus Nunes,Manchester City,eng Premier League,7,514,Midfielder,included
+395001,1211,Tim Lemperle,Hoffenheim,de Bundesliga,8,517,Forward,included
+395173,73,João Mário,Fiorentina,it Serie A,7,453,Defender,included
+395187,183,Juanlu Sánchez,Bournemouth,eng Premier League,1,18,Midfielder,fewer_than_180_minutes
+395219,278,Lorenzo Colombo,Genoa,it Serie A,9,377,Forward,included
+395221,304,Nuno Mendes,Paris Saint-Germain,fr Ligue 1,4,275,Defender,included
+395242,63,Álex Baena,Atletico Madrid,es La Liga,12,766,Midfielder,included
+395252,37,Jamal Musiala,Bayern Munich,de Bundesliga,4,168,Midfielder,fewer_than_180_minutes
+395320,68,Jon Pacheco,Real Sociedad,es La Liga,1,20,Defender,fewer_than_180_minutes
+395321,131,Aimar Oroz,Osasuna,es La Liga,3,151,Midfielder,fewer_than_180_minutes
+395346,67,Giorgi Kochorashvili,Sevilla,es La Liga,7,276,Midfielder,included
+395374,282,Sebastian Sebulonsen,FC Koln,de Bundesliga,7,519,Defender,included
+395401,162,Chris Richards,Crystal Palace,eng Premier League,11,990,Defender,included
+395472,36,Nathan Tella,Bayer Leverkusen,de Bundesliga,4,171,Forward,fewer_than_180_minutes
+395579,85,Kike Pérez,Venezia,it Serie A,11,876,Midfielder,included
+395595,249,Faris Moumbagna,Marseille,fr Ligue 1,5,17,Forward,fewer_than_180_minutes
+395615,17,Bobby Thomas,Coventry,eng Premier League,9,768,Defender,included
+395692,15,Cole Palmer,Chelsea,eng Premier League,11,971,Midfielder,included
+395708,832,Víctor García,Levante,es La Liga,11,396,Defender,included
+395782,80,Filippo Terracciano,AC Milan,it Serie A,3,31,Defender,fewer_than_180_minutes
+395788,36,Miguel Gutiérrez,Bayer Leverkusen,de Bundesliga,10,893,Defender,included
+395802,80,Gonçalo Ramos,AC Milan,it Serie A,11,981,Forward,included
+395850,41,Tiago Tomás,VfB Stuttgart,de Bundesliga,2,87,Forward,fewer_than_180_minutes
+395932,78,Giuseppe Aurelio,Cagliari,it Serie A,2,7,Defender,fewer_than_180_minutes
+395954,211,Costinha,Brighton,eng Premier League,9,354,Defender,included
+396158,62,Ferran Jutglà,Celta Vigo,es La Liga,11,643,Forward,included
+396188,2889,Rafa Obrador,Sassuolo,it Serie A,5,136,Defender,fewer_than_180_minutes
+396483,17,Ellis Simms,Coventry,eng Premier League,4,117,Forward,fewer_than_180_minutes
+396490,131,Raúl Moro,Osasuna,es La Liga,9,351,Forward,included
+396585,2832,Jean-Philippe Krasso,Paris FC,fr Ligue 1,1,4,Forward,fewer_than_180_minutes
+396971,71,Lewis Ferguson,Bologna,it Serie A,11,990,Midfielder,included
+396975,72,Nathan Patterson,Torino,it Serie A,5,178,Defender,fewer_than_180_minutes
+396976,170,Calvin Bassey,Fulham,eng Premier League,11,990,Defender,included
+397024,2889,Josh Doig,Sassuolo,it Serie A,11,854,Defender,included
+397331,214,Konstantinos Tzolakis,Hull,eng Premier League,10,900,Goalkeeper,excluded_goalkeeper
+397366,308,Sinaly Diomandé,Auxerre,fr Ligue 1,3,270,Defender,included
+397465,36,Malik Tillman,Bayer Leverkusen,de Bundesliga,9,389,Midfielder,included
+397469,162,Óscar Mingueza,Crystal Palace,eng Premier League,4,164,Defender,fewer_than_180_minutes
+397497,174,Igor Jesus,Nottingham Forest,eng Premier League,7,306,Forward,included
+397821,30,Sávio,Tottenham,eng Premier League,5,357,Forward,included
+397893,60,Hugo Novoa,Deportivo Alaves,es La Liga,4,101,Forward,fewer_than_180_minutes
+398301,183,Adrien Truffert,Bournemouth,eng Premier League,11,984,Defender,included
+398372,1730,Chrislain Matsima,Augsburg,de Bundesliga,9,810,Defender,included
+398393,16,Enzo Le Fée,Sunderland,eng Premier League,11,958,Midfielder,included
+398398,229,Jérémy Le Douaron,Troyes,fr Ligue 1,9,419,Forward,included
+398414,174,Dan Ndoye,Nottingham Forest,eng Premier League,11,671,Forward,included
+398416,36,Loïc Badé,Bayer Leverkusen,de Bundesliga,5,192,Defender,included
+398417,229,Ismaël Boura,Troyes,fr Ligue 1,3,187,Defender,included
+398922,70,Tyrhys Dolan,Espanyol,es La Liga,10,640,Forward,included
+398931,45,Lilian Brassier,Eintracht Frankfurt,de Bundesliga,9,810,Defender,included
+399003,217,Fodé Doucouré,Le Havre,fr Ligue 1,2,95,Defender,fewer_than_180_minutes
+399014,214,Mohamed-Ali Cho,Hull,eng Premier League,7,189,Forward,included
+399014,613,Mohamed-Ali Cho,Nice,fr Ligue 1,1,31,Forward,fewer_than_180_minutes
+399047,839,Pape Gueye,Villarreal,es La Liga,11,809,Midfielder,included
+399296,13,Christos Tzolis,Arsenal,eng Premier League,7,519,Forward,included
+399385,1211,Adam Hlozek,Hoffenheim,de Bundesliga,10,549,Forward,included
+399426,77,Fisayo Dele-Bashiru,Lazio,it Serie A,8,241,Midfielder,included
+399490,148,Andrew Omobamidele,Strasbourg,fr Ligue 1,2,180,Defender,included
+399501,42,Karl Hein,Werder Bremen,de Bundesliga,9,810,Goalkeeper,excluded_goalkeeper
+399608,217,Ahmed Touba,Le Havre,fr Ligue 1,10,900,Defender,included
+399773,217,Timothée Pembélé,Le Havre,fr Ligue 1,3,208,Defender,included
+399826,304,Illia Zabarnyi,Paris Saint-Germain,fr Ligue 1,6,540,Defender,included
+399829,134,Yukhym Konoplia,Borussia M.Gladbach,de Bundesliga,1,20,Defender,fewer_than_180_minutes
+399852,79,Konan N’Dri,Lecce,it Serie A,12,604,Forward,included
+399952,60,Miguel Rodríguez,Deportivo Alaves,es La Liga,3,11,Forward,fewer_than_180_minutes
+399961,71,Arthur Theate,Bologna,it Serie A,8,673,Defender,included
+399989,86,Oier Zarraga,Udinese,it Serie A,5,164,Midfielder,fewer_than_180_minutes
+400009,62,Couhaib Driouech,Celta Vigo,es La Liga,7,244,Forward,included
+400010,796,Derrick Köhn,Union Berlin,de Bundesliga,5,281,Defender,included
+400097,73,Radu Dragusin,Fiorentina,it Serie A,11,990,Defender,included
+400138,211,Bart Verbruggen,Brighton,eng Premier League,10,900,Goalkeeper,excluded_goalkeeper
+400163,15,Emmanuel Emegha,Chelsea,eng Premier League,2,67,Forward,fewer_than_180_minutes
+400165,84,Devyne Rensch,Roma,it Serie A,7,212,Defender,included
+400166,30,Mohammed Kudus,Tottenham,eng Premier League,10,628,Midfielder,included
+400185,68,Arsen Zakharyan,Real Sociedad,es La Liga,5,72,Midfielder,fewer_than_180_minutes
+400237,53,Robert Navarro,Athletic Club,es La Liga,10,658,Midfielder,included
+400295,78,Kevin Carlos,Cagliari,it Serie A,7,147,Forward,fewer_than_180_minutes
+400357,80,Yunus Musah,AC Milan,it Serie A,11,758,Midfielder,included
+400496,162,Daniel Muñoz,Crystal Palace,eng Premier League,1,55,Defender,fewer_than_180_minutes
+400496,174,Daniel Muñoz,Nottingham Forest,eng Premier League,9,666,Defender,included
+400505,38,Terem Moffi,Hamburger SV,de Bundesliga,9,339,Forward,included
+400610,189,Jaidon Anthony,Brentford,eng Premier League,9,478,Forward,included
+400646,313,Charlie Cresswell,Rennes,fr Ligue 1,10,900,Defender,included
+400816,79,Jamil Siebert,Lecce,it Serie A,12,800,Defender,included
+400826,839,Luiz Júnior,Villarreal,es La Liga,4,360,Goalkeeper,excluded_goalkeeper
+401014,7614,Rocco Reitz,RB Leipzig,de Bundesliga,6,314,Midfielder,included
+401042,79,Ivan Ilic,Lecce,it Serie A,5,256,Midfielder,included
+401044,30,Destiny Udogie,Tottenham,eng Premier League,6,253,Defender,included
+401073,19,Anton Stach,Leeds,eng Premier League,10,681,Midfielder,included
+401089,39,Ron Schallenberg,Schalke 04,de Bundesliga,3,95,Midfielder,fewer_than_180_minutes
+401098,278,Junior Messias,Genoa,it Serie A,11,581,Forward,included
+401107,219,Paul Nebel,Mainz 05,de Bundesliga,4,109,Midfielder,fewer_than_180_minutes
+401122,77,Kenneth Taylor,Lazio,it Serie A,12,967,Midfielder,included
+401130,15,Maxence Lacroix,Chelsea,eng Premier League,8,634,Defender,included
+401168,189,Mikkel Damsgaard,Brentford,eng Premier League,8,356,Midfielder,included
+401173,70,Urko González de Zárate,Espanyol,es La Liga,9,483,Midfielder,included
+401254,174,Liam Delap,Nottingham Forest,eng Premier League,10,772,Forward,included
+401354,309,Michal Skóras,Lens,fr Ligue 1,8,371,Forward,included
+401385,189,Fábio Carvalho,Brentford,eng Premier League,1,3,Midfielder,fewer_than_180_minutes
+401632,282,Imad Rondic,FC Koln,de Bundesliga,2,6,Forward,fewer_than_180_minutes
+401742,41,Leonidas Stergiou,VfB Stuttgart,de Bundesliga,1,16,Defender,fewer_than_180_minutes
+401743,38,Miro Muheim,Hamburger SV,de Bundesliga,5,390,Defender,included
+402046,24,Matteo Ruggeri,Aston Villa,eng Premier League,4,160,Defender,fewer_than_180_minutes
+402059,246,Rasmus Nicolaisen,Toulouse,fr Ligue 1,7,624,Defender,included
+402087,833,Tete Morente,Elche,es La Liga,12,544,Forward,included
+402092,69,José Salinas,Malaga,es La Liga,9,448,Defender,included
+402123,71,Tommaso Pobega,Bologna,it Serie A,10,735,Midfielder,included
+402130,607,Dilane Bakwa,Lille,fr Ligue 1,8,362,Forward,included
+402137,56,Iñigo Vicente,Racing Santander,es La Liga,12,967,Forward,included
+402184,32,Senne Lammens,Manchester United,eng Premier League,10,900,Goalkeeper,excluded_goalkeeper
+402197,65,Pedri,Barcelona,es La Liga,12,847,Midfielder,included
+402206,54,Natan,Real Betis,es La Liga,10,900,Defender,included
+402207,2832,Otávio,Paris FC,fr Ligue 1,7,478,Defender,included
+402367,189,Aaron Hickey,Brentford,eng Premier League,10,353,Defender,included
+402596,167,Elliot Anderson,Manchester City,eng Premier League,11,878,Midfielder,included
+402663,53,Aitor Paredes,Athletic Club,es La Liga,7,488,Defender,included
+402664,167,Josko Gvardiol,Manchester City,eng Premier League,11,715,Defender,included
+402666,77,Josip Sutalo,Lazio,it Serie A,8,598,Defender,included
+402697,1211,Albian Hajdari,Hoffenheim,de Bundesliga,4,312,Defender,included
+402749,282,Gideon Mensah,FC Koln,de Bundesliga,4,334,Defender,included
+402849,2889,Ignace Van der Brempt,Sassuolo,it Serie A,4,304,Defender,included
+402855,148,Sékou Mara,Strasbourg,fr Ligue 1,2,76,Forward,fewer_than_180_minutes
+402862,833,Víctor Chust,Elche,es La Liga,12,1080,Defender,included
+402874,41,Lorenz Assignon,VfB Stuttgart,de Bundesliga,2,56,Defender,fewer_than_180_minutes
+403097,308,Fredrik Oppegård,Auxerre,fr Ligue 1,8,650,Defender,included
+403647,63,Morten Hjulmand,Atletico Madrid,es La Liga,11,620,Midfielder,included
+403648,77,Gustav Isaksen,Lazio,it Serie A,12,727,Forward,included
+403649,170,Rodrigo Muniz,Fulham,eng Premier League,9,179,Forward,fewer_than_180_minutes
+403693,24,João Gomes,Aston Villa,eng Premier League,7,406,Midfielder,included
+403747,45,Ansgar Knauff,Eintracht Frankfurt,de Bundesliga,7,325,Forward,included
+403803,819,Martín Satriano,Getafe,es La Liga,12,932,Forward,included
+403850,15,Malo Gusto,Chelsea,eng Premier League,8,325,Defender,included
+403859,87,Pape Matar Sarr,Juventus,it Serie A,6,307,Midfielder,included
+403865,162,Yéremy Pino,Crystal Palace,eng Premier League,11,771,Midfielder,included
+403913,300,Nicola Zalewski,Atalanta,it Serie A,9,442,Midfielder,included
+404108,69,Jens Cajuste,Malaga,es La Liga,3,17,Midfielder,fewer_than_180_minutes
+404109,17,Frank Onyeka,Coventry,eng Premier League,8,401,Midfielder,included
+404193,1730,Fabian Rieder,Augsburg,de Bundesliga,9,803,Midfielder,included
+404201,309,Abdallah Sima,Lens,fr Ligue 1,5,384,Forward,included
+404249,71,Martin Vitík,Bologna,it Serie A,4,128,Defender,fewer_than_180_minutes
+404252,300,Nikola Krstovic,Atalanta,it Serie A,11,712,Forward,included
+404262,282,Luka Lochoshvili,FC Koln,de Bundesliga,8,708,Defender,included
+404275,85,Bartol Franjic,Venezia,it Serie A,2,138,Defender,fewer_than_180_minutes
+404283,278,Mario Mitaj,Genoa,it Serie A,2,130,Defender,fewer_than_180_minutes
+404336,219,Eric Martel,Mainz 05,de Bundesliga,6,111,Midfielder,fewer_than_180_minutes
+404353,24341,Franco Carboni,Parma Calcio 1913,it Serie A,3,228,Defender,baseline_advanced_exposure_mismatch
+404497,77,Matteo Cancellieri,Lazio,it Serie A,8,345,Forward,included
+404568,16,Brian Brobbey,Sunderland,eng Premier League,8,623,Forward,included
+404623,80,Koni De Winter,AC Milan,it Serie A,11,970,Defender,included
+404749,148,Filip Jörgensen,Strasbourg,fr Ligue 1,10,900,Goalkeeper,excluded_goalkeeper
+404776,37,Ismael Saibari,Bayern Munich,de Bundesliga,8,362,Midfielder,included
+404832,13,Piero Hincapié,Arsenal,eng Premier League,5,67,Defender,fewer_than_180_minutes
+404852,19,James Trafford,Leeds,eng Premier League,11,990,Goalkeeper,excluded_goalkeeper
+404922,269,Exequiel Zeballos,Monza,it Serie A,5,168,Forward,fewer_than_180_minutes
+404952,308,Marvin Senaya,Auxerre,fr Ligue 1,2,92,Defender,fewer_than_180_minutes
+405133,300,Giorgio Scalvini,Atalanta,it Serie A,9,783,Defender,included
+405170,38,Warmed Omari,Hamburger SV,de Bundesliga,7,557,Defender,included
+405227,146,Aiyegun Tosin,Lorient,fr Ligue 1,4,134,Forward,fewer_than_180_minutes
+405310,611,Raúl Torrente,Le Mans,fr Ligue 1,4,254,Defender,included
+405380,134,Lion Schweers,Borussia M.Gladbach,de Bundesliga,1,6,Defender,fewer_than_180_minutes
+406062,282,Ísak Jóhannesson,FC Koln,de Bundesliga,10,566,Midfielder,included
+406063,85,Thórir Helgason,Venezia,it Serie A,7,296,Midfielder,included
+406564,183,Djordje Petrovic,Bournemouth,eng Premier League,11,990,Goalkeeper,excluded_goalkeeper
+406672,1134,Lukas Petkov,Elversberg,de Bundesliga,10,891,Forward,included
+406937,832,Carlos Álvarez,Levante,es La Liga,1,46,Midfielder,fewer_than_180_minutes
+407080,68,Luka Sucic,Real Sociedad,es La Liga,11,868,Midfielder,included
+407138,68,Beñat Turrientes,Real Sociedad,es La Liga,7,416,Midfielder,included
+407149,78,Riccardo Ciervo,Cagliari,it Serie A,2,19,Forward,fewer_than_180_minutes
+407149,2889,Riccardo Ciervo,Sassuolo,it Serie A,1,2,Forward,fewer_than_180_minutes
+407222,50,Igor Matanovic,Freiburg,de Bundesliga,10,706,Forward,included
+407260,189,Kevin Schade,Brentford,eng Premier League,10,781,Midfielder,included
+407284,42,Olivier Deman,Werder Bremen,de Bundesliga,9,749,Defender,included
+407476,41,Angelo Stiller,VfB Stuttgart,de Bundesliga,7,573,Midfielder,included
+407567,832,Iván Romero,Levante,es La Liga,12,829,Forward,included
+407661,613,Elye Wahi,Nice,fr Ligue 1,10,772,Forward,included
+407884,613,Isak Jansson,Nice,fr Ligue 1,5,42,Forward,fewer_than_180_minutes
+407944,1290,Martin Baturina,Como,it Serie A,11,579,Midfielder,included
+407949,278,Vítinha,Genoa,it Serie A,10,477,Forward,included
+408033,248,Vanderson,Monaco,fr Ligue 1,10,846,Defender,included
+408252,68,Unai Marrero,Real Sociedad,es La Liga,1,90,Goalkeeper,excluded_goalkeeper
+408357,42,Eren Dinkçi,Werder Bremen,de Bundesliga,9,545,Forward,included
+408449,53,Nico Williams,Athletic Club,es La Liga,11,706,Forward,included
+408616,85,Akor Adams,Venezia,it Serie A,11,946,Forward,included
+408732,55,Jesús Vázquez,Valencia,es La Liga,10,362,Defender,included
+408735,67,Juan Iglesias,Sevilla,es La Liga,12,1062,Defender,included
+408909,810,Marvin Pieringer,Paderborn,de Bundesliga,10,511,Forward,included
+408914,614,Usman Simbakoli,Angers,fr Ligue 1,8,100,Forward,fewer_than_180_minutes
+408942,67,Alfon González,Sevilla,es La Liga,5,65,Forward,fewer_than_180_minutes
+408946,24,Lamare Bogarde,Aston Villa,eng Premier League,1,16,Midfielder,fewer_than_180_minutes
+409030,62,Ilaix Moriba,Celta Vigo,es La Liga,12,899,Midfielder,included
+409130,59,Mario Soriano,Deportivo de A Coruna,es La Liga,13,1000,Midfielder,included
+409221,87,Francisco Conceição,Juventus,it Serie A,7,433,Forward,included
+409250,73,Mateo Pellegrino,Fiorentina,it Serie A,11,804,Forward,included
+409279,214,Hidemasa Morita,Hull,eng Premier League,5,109,Midfielder,fewer_than_180_minutes
+409376,30,Mykhailo Mudryk,Tottenham,eng Premier League,1,16,Midfielder,fewer_than_180_minutes
+409424,17,Victor Torp,Coventry,eng Premier League,7,300,Midfielder,included
+409440,308,Naouirou Ahamada,Auxerre,fr Ligue 1,10,683,Midfielder,included
+409467,60,Antonio Blanco,Deportivo Alaves,es La Liga,12,935,Midfielder,included
+409740,819,Abdel Abqar,Getafe,es La Liga,4,202,Defender,included
+410175,15,Moisés Caicedo,Chelsea,eng Premier League,7,465,Midfielder,included
+410457,228,Mads Bidstrup,Lyon,fr Ligue 1,9,641,Midfielder,included
+410525,796,Zeno Van den Bosch,Union Berlin,de Bundesliga,9,739,Defender,included
+410639,44,Carney Chukwuemeka,Borussia Dortmund,de Bundesliga,4,148,Midfielder,fewer_than_180_minutes
+410988,819,Saba Sazonov,Getafe,es La Liga,6,156,Defender,fewer_than_180_minutes
+410998,183,Alex Scott,Bournemouth,eng Premier League,6,468,Midfielder,included
+411021,24341,David Romero,Parma Calcio 1913,it Serie A,9,445,Forward,included
+411078,162,Quinten Timber,Crystal Palace,eng Premier League,7,523,Midfielder,included
+411078,249,Quinten Timber,Marseille,fr Ligue 1,1,46,Midfielder,fewer_than_180_minutes
+411087,313,Quentin Merlin,Rennes,fr Ligue 1,5,250,Defender,included
+411101,134,Daiki Hashioka,Borussia M.Gladbach,de Bundesliga,6,381,Defender,included
+411201,17,Kaine Kesler-Hayden,Coventry,eng Premier League,1,3,Defender,fewer_than_180_minutes
+411335,165,Jaden Philogene,Ipswich,eng Premier League,6,298,Forward,included
+411433,36,Equi Fernández,Bayer Leverkusen,de Bundesliga,10,659,Midfielder,included
+411913,248,Flávio Nazinho,Monaco,fr Ligue 1,10,862,Defender,included
+411914,148,Dário Essugo,Strasbourg,fr Ligue 1,8,459,Midfielder,included
+411939,24341,Mandela Keita,Parma Calcio 1913,it Serie A,12,1065,Midfielder,baseline_advanced_exposure_mismatch
+412171,228,Pavel Sulc,Lyon,fr Ligue 1,7,417,Midfielder,included
+412299,796,Kastriot Imeri,Union Berlin,de Bundesliga,5,272,Midfielder,included
+412831,67,Félix Correia,Sevilla,es La Liga,8,611,Forward,included
+412831,607,Félix Correia,Lille,fr Ligue 1,2,94,Forward,fewer_than_180_minutes
+412864,24341,Abdoulaye Ndiaye,Parma Calcio 1913,it Serie A,3,144,Defender,fewer_than_180_minutes
+413211,23,Anthony Elanga,Newcastle,eng Premier League,6,329,Forward,included
+413272,37,Josip Stanisic,Bayern Munich,de Bundesliga,9,571,Defender,included
+413346,832,Jon Ander Olasagasti,Levante,es La Liga,12,976,Midfielder,included
+413758,56,Pablo Ramón,Racing Santander,es La Liga,10,757,Defender,included
+414038,39,Soufiane El-Faouzi,Schalke 04,de Bundesliga,8,673,Midfielder,included
+414212,60,Nicolás Valentini,Deportivo Alaves,es La Liga,8,541,Defender,included
+414233,7614,Maxime Estève,RB Leipzig,de Bundesliga,5,300,Defender,included
+414249,248,Matthis Abline,Monaco,fr Ligue 1,9,508,Forward,included
+414264,2732,Wisdom Amey,Frosinone,it Serie A,4,24,Defender,fewer_than_180_minutes
+414473,214,Cody Drameh,Hull,eng Premier League,2,65,Defender,fewer_than_180_minutes
+414495,607,Nathan Ngoy,Lille,fr Ligue 1,9,810,Defender,included
+414501,228,Ruben Kluivert,Lyon,fr Ligue 1,5,207,Defender,included
+414601,146,Noah Mbamba,Lorient,fr Ligue 1,4,153,Midfielder,fewer_than_180_minutes
+414643,53,Beñat Prados,Athletic Club,es La Liga,4,92,Midfielder,fewer_than_180_minutes
+415163,183,Daniel Jebbison,Bournemouth,eng Premier League,3,33,Forward,fewer_than_180_minutes
+415172,7614,Castello Lukeba,RB Leipzig,de Bundesliga,7,600,Defender,included
+415174,23,Tino Livramento,Newcastle,eng Premier League,2,33,Defender,fewer_than_180_minutes
+415181,52,Arda Güler,Real Madrid,es La Liga,12,745,Midfielder,included
+415277,613,Antoine Mendy,Nice,fr Ligue 1,3,124,Defender,fewer_than_180_minutes
+415341,38,David Møller Wolfe,Hamburger SV,de Bundesliga,8,701,Defender,included
+415345,832,Hugo Sotelo,Levante,es La Liga,5,145,Midfielder,fewer_than_180_minutes
+415415,75,Andy Diouf,Inter,it Serie A,10,694,Midfielder,included
+415682,23,Lukás Hornícek,Newcastle,eng Premier League,10,900,Goalkeeper,excluded_goalkeeper
+415781,72,Kian Fitz-Jim,Torino,it Serie A,8,571,Midfielder,included
+415892,2732,Antonio Raimondo,Frosinone,it Serie A,10,762,Forward,included
+416030,7614,Antonio Nusa,RB Leipzig,de Bundesliga,10,743,Midfielder,included
+416149,313,Anthony Rouault,Rennes,fr Ligue 1,6,540,Defender,included
+416165,810,Nahuel Noll,Paderborn,de Bundesliga,10,900,Goalkeeper,excluded_goalkeeper
+416208,31,Tim Iroegbunam,Everton,eng Premier League,1,4,Midfielder,fewer_than_180_minutes
+416208,214,Tim Iroegbunam,Hull,eng Premier League,7,360,Midfielder,included
+416209,23,William Osula,Newcastle,eng Premier League,6,354,Forward,included
+416238,86,Nicolò Bertola,Udinese,it Serie A,5,146,Defender,fewer_than_180_minutes
+416242,2832,Moustapha Mbow,Paris FC,fr Ligue 1,7,321,Defender,included
+417745,165,Marcelino Núñez,Ipswich,eng Premier League,2,142,Midfielder,fewer_than_180_minutes
+417747,165,Julio Enciso,Ipswich,eng Premier League,11,920,Midfielder,included
+418171,77,Christos Mandas,Lazio,it Serie A,12,1080,Goalkeeper,excluded_goalkeeper
+418203,23,Amar Dedic,Newcastle,eng Premier League,8,626,Defender,included
+418516,85,Albion Rrahmani,Venezia,it Serie A,8,131,Forward,fewer_than_180_minutes
+418579,71,Emil Holm,Bologna,it Serie A,5,279,Defender,included
+418584,44,Daniel Svensson,Borussia Dortmund,de Bundesliga,10,878,Defender,included
+418587,7614,Nicolas Seiwald,RB Leipzig,de Bundesliga,8,332,Midfielder,included
+418588,1211,Alexander Prass,Hoffenheim,de Bundesliga,5,366,Defender,included
+418589,1211,Patrick Wimmer,Hoffenheim,de Bundesliga,4,207,Midfielder,included
+418590,39,Junior Adamu,Schalke 04,de Bundesliga,7,397,Forward,included
+419341,15,Valentín Barco,Chelsea,eng Premier League,4,119,Midfielder,fewer_than_180_minutes
+419616,833,Federico Redondo,Elche,es La Liga,9,652,Midfielder,included
+419916,1134,Maximilian Rohr,Elversberg,de Bundesliga,10,891,Defender,included
+419917,41,Ameen Al-Dakhil,VfB Stuttgart,de Bundesliga,1,5,Defender,fewer_than_180_minutes
+419935,70,Clemens Riedel,Espanyol,es La Liga,9,633,Defender,included
+419945,31,Merlin Röhl,Everton,eng Premier League,7,594,Midfielder,included
+420245,134,Nicolas Kühn,Borussia M.Gladbach,de Bundesliga,3,39,Forward,fewer_than_180_minutes
+420405,42,Senne Lynen,Werder Bremen,de Bundesliga,3,130,Midfielder,fewer_than_180_minutes
+421081,84,Santiago Castro,Roma,it Serie A,9,327,Forward,included
+421351,15,Levi Colwill,Chelsea,eng Premier League,10,838,Defender,included
+421944,17,Carl Rushworth,Coventry,eng Premier League,11,990,Goalkeeper,excluded_goalkeeper
+421975,1290,Yan Couto,Como,it Serie A,11,908,Defender,included
+421983,78,Alieu Fadera,Cagliari,it Serie A,10,298,Forward,included
+422135,300,Kamaldeen Sulemana,Atalanta,it Serie A,2,29,Forward,fewer_than_180_minutes
+422183,189,Dango Ouattara,Brentford,eng Premier League,10,447,Forward,included
+422186,2832,Ilan Kebbal,Paris FC,fr Ligue 1,10,771,Midfielder,included
+422187,2332,Bradley Locko,Brest,fr Ligue 1,10,898,Defender,included
+422188,614,Jim Allevinah,Angers,fr Ligue 1,10,662,Forward,included
+422192,613,Alidu Seidu,Nice,fr Ligue 1,5,311,Defender,included
+422240,38,Bilal Nadir,Hamburger SV,de Bundesliga,4,209,Midfielder,included
+422365,44,Jobe Bellingham,Borussia Dortmund,de Bundesliga,10,704,Midfielder,included
+422637,2889,Jay Idzes,Sassuolo,it Serie A,5,441,Defender,included
+422716,50,Patrick Osterhage,Freiburg,de Bundesliga,3,87,Midfielder,fewer_than_180_minutes
+422717,37,Hiroki Ito,Bayern Munich,de Bundesliga,2,8,Defender,fewer_than_180_minutes
+422718,39,Bryan Lasme,Schalke 04,de Bundesliga,1,7,Forward,fewer_than_180_minutes
+422739,276,Sam Beukema,Napoli,it Serie A,4,202,Defender,included
+422766,278,Milutin Osmajic,Genoa,it Serie A,10,825,Forward,included
+422803,2889,Cas Odenthal,Sassuolo,it Serie A,4,334,Defender,included
+422814,16,Robin Roefs,Sunderland,eng Premier League,11,990,Goalkeeper,excluded_goalkeeper
+422818,16,Habib Diarra,Sunderland,eng Premier League,4,70,Midfielder,fewer_than_180_minutes
+422820,53,Jesús Areso,Athletic Club,es La Liga,6,371,Defender,included
+422824,65,Joan García,Barcelona,es La Liga,11,946,Goalkeeper,excluded_goalkeeper
+422864,313,Issa Soumaré,Rennes,fr Ligue 1,8,410,Forward,included
+422873,1290,Tasos Douvikas,Como,it Serie A,12,948,Forward,included
+422885,30,Mathys Tel,Tottenham,eng Premier League,8,482,Forward,included
+422891,217,Kaito Mizuta,Le Havre,fr Ligue 1,8,311,Midfielder,included
+422909,41,Ramon Hendriks,VfB Stuttgart,de Bundesliga,8,632,Defender,included
+422916,833,Matías Dituro,Elche,es La Liga,12,1080,Goalkeeper,excluded_goalkeeper
+422918,63,Giuliano Simeone,Atletico Madrid,es La Liga,12,862,Forward,included
+422937,65,Gavi,Barcelona,es La Liga,5,162,Midfielder,fewer_than_180_minutes
+422938,65,Alejandro Balde,Barcelona,es La Liga,3,101,Defender,fewer_than_180_minutes
+422939,23,Nico González,Newcastle,eng Premier League,8,562,Midfielder,included
+422956,67,José Ángel Carmona,Sevilla,es La Liga,5,85,Defender,fewer_than_180_minutes
+422957,54,Fran García,Real Betis,es La Liga,10,841,Defender,included
+422958,64,Óscar Valentín,Rayo Vallecano,es La Liga,9,467,Midfielder,included
+422959,64,Isi Palazón,Rayo Vallecano,es La Liga,7,281,Midfielder,included
+422960,64,Randy Nteka,Rayo Vallecano,es La Liga,5,226,Midfielder,included
+422961,56,Andrés Martín,Racing Santander,es La Liga,6,380,Forward,included
+422963,64,Pathé Ciss,Rayo Vallecano,es La Liga,11,990,Midfielder,included
+423108,56,Julen Agirrezabala,Racing Santander,es La Liga,12,1080,Goalkeeper,excluded_goalkeeper
+423109,53,Nico Serrano,Athletic Club,es La Liga,1,4,Forward,fewer_than_180_minutes
+423273,309,Maik Nawrocki,Lens,fr Ligue 1,2,152,Defender,fewer_than_180_minutes
+423282,170,David Affengruber,Fulham,eng Premier League,8,720,Defender,included
+423282,833,David Affengruber,Elche,es La Liga,3,270,Defender,included
+423347,19,Ao Tanaka,Leeds,eng Premier League,10,727,Midfielder,included
+423356,2332,Axel Camblan,Brest,fr Ligue 1,1,19,Midfielder,fewer_than_180_minutes
+423420,59,Leo Román,Deportivo de A Coruna,es La Liga,13,1170,Goalkeeper,excluded_goalkeeper
+423440,87,Andrea Cambiaso,Juventus,it Serie A,7,208,Defender,included
+423491,37,Jonas Urbig,Bayern Munich,de Bundesliga,6,496,Goalkeeper,excluded_goalkeeper
+423508,71,Nadir Zortea,Bologna,it Serie A,9,645,Defender,included
+423515,86,Alessandro Zanoli,Udinese,it Serie A,2,45,Defender,fewer_than_180_minutes
+423516,269,Nicolas Galazzi,Monza,it Serie A,1,20,Midfielder,fewer_than_180_minutes
+423518,211,Michael Svoboda,Brighton,eng Premier League,2,5,Defender,fewer_than_180_minutes
+423857,85,Pasquale Mazzocchi,Venezia,it Serie A,5,274,Defender,included
+423863,77,Tijjani Noslin,Lazio,it Serie A,11,751,Forward,included
+423962,146,Théo Le Bris,Lorient,fr Ligue 1,6,284,Midfielder,included
+423973,56,Manu Hernando,Racing Santander,es La Liga,5,397,Defender,included
+424191,32,Benjamin Sesko,Manchester United,eng Premier League,4,76,Forward,fewer_than_180_minutes
+424252,607,Hákon Haraldsson,Lille,fr Ligue 1,10,747,Midfielder,included
+424273,26,Milos Kerkez,Liverpool,eng Premier League,10,825,Defender,included
+424280,79,Omri Gandelman,Lecce,it Serie A,4,86,Midfielder,fewer_than_180_minutes
+424368,810,Gabriel Vidovic,Paderborn,de Bundesliga,10,724,Forward,included
+424374,796,Marin Ljubicic,Union Berlin,de Bundesliga,3,217,Forward,included
+424465,1134,Lukasz Poreba,Elversberg,de Bundesliga,10,900,Midfielder,included
+424495,31,Jake O'Brien,Everton,eng Premier League,6,226,Defender,included
+424514,16,Trai Hume,Sunderland,eng Premier League,10,732,Defender,included
+424534,78,Adam Obert,Cagliari,it Serie A,11,981,Defender,included
+424575,60,Ville Koski,Deportivo Alaves,es La Liga,13,1089,Defender,included
+424622,39,Adrian Gantenbein,Schalke 04,de Bundesliga,2,139,Defender,fewer_than_180_minutes
+424675,819,Francho Serrano,Getafe,es La Liga,10,587,Midfielder,included
+424805,607,Maurits Kjærgaard,Lille,fr Ligue 1,6,196,Midfielder,included
+424806,278,Morten Frendrup,Genoa,it Serie A,10,831,Midfielder,included
+424809,38,Albert Grønbæk,Hamburger SV,de Bundesliga,8,536,Midfielder,included
+424815,819,Iván Azón,Getafe,es La Liga,8,425,Forward,included
+424819,276,Lorenzo Lucca,Napoli,it Serie A,10,286,Forward,included
+424834,278,Mikael Ellertsson,Genoa,it Serie A,11,922,Midfielder,included
+425056,278,Tommaso Baldanzi,Genoa,it Serie A,7,422,Midfielder,included
+425057,1134,Lasse Günther,Elversberg,de Bundesliga,10,810,Defender,included
+425079,84,Matías Soulé,Roma,it Serie A,12,791,Forward,baseline_advanced_exposure_mismatch
+425115,278,Johan Vásquez,Genoa,it Serie A,10,881,Defender,included
+425118,17,Loum Tchaouna,Coventry,eng Premier League,5,217,Forward,included
+425229,30,Micky van de Ven,Tottenham,eng Premier League,9,736,Defender,included
+425234,148,Sebastian Nanasi,Strasbourg,fr Ligue 1,7,440,Midfielder,included
+425319,15,Roméo Lavia,Chelsea,eng Premier League,9,551,Midfielder,included
+425338,45,Raphael Onyedika,Eintracht Frankfurt,de Bundesliga,10,895,Midfielder,included
+425366,26,Bradley Barcola,Liverpool,eng Premier League,8,584,Forward,included
+425471,85,Redouane Halhal,Venezia,it Serie A,8,673,Defender,included
+425568,228,Tyler Morton,Lyon,fr Ligue 1,7,533,Midfielder,included
+425574,249,CJ Egan-Riley,Marseille,fr Ligue 1,10,885,Defender,included
+425576,174,James McAtee,Nottingham Forest,eng Premier League,11,911,Midfielder,included
+425591,13,Cristhian Mosquera,Arsenal,eng Premier League,2,169,Defender,fewer_than_180_minutes
+425916,2332,Mamady Diambou,Brest,fr Ligue 1,7,156,Midfielder,fewer_than_180_minutes
+426050,24,Nicolas Jackson,Aston Villa,eng Premier League,10,801,Forward,included
+426239,796,Andrej Ilic,Union Berlin,de Bundesliga,2,83,Forward,fewer_than_180_minutes
+426271,246,Casper Tengstedt,Toulouse,fr Ligue 1,8,586,Forward,included
+426515,269,Noel Törnqvist,Monza,it Serie A,7,630,Goalkeeper,excluded_goalkeeper
+426648,304,Maghnes Akliouche,Paris Saint-Germain,fr Ligue 1,10,613,Midfielder,included
+426757,833,Rubén Sánchez,Elche,es La Liga,7,298,Defender,included
+426905,77,Romano Floriani Mussolini,Lazio,it Serie A,12,976,Defender,included
+426913,165,Sindre Egeli,Ipswich,eng Premier League,2,19,Forward,fewer_than_180_minutes
+427001,62,Hugo Álvarez,Celta Vigo,es La Liga,10,617,Midfielder,included
+427117,62,Hugo González,Celta Vigo,es La Liga,7,352,Forward,included
+427130,2889,Cristian Volpato,Sassuolo,it Serie A,5,209,Midfielder,included
+427283,54,Abde Ezzalzouli,Real Betis,es La Liga,9,682,Forward,included
+427360,63,Carlos Martín,Atletico Madrid,es La Liga,1,57,Forward,fewer_than_180_minutes
+427362,2332,Kamory Doumbia,Brest,fr Ligue 1,10,797,Midfielder,included
+427502,796,Leopold Querfeld,Union Berlin,de Bundesliga,4,335,Defender,included
+427577,42,Youri Regeer,Werder Bremen,de Bundesliga,8,679,Midfielder,included
+427824,7614,Johan Bakayoko,RB Leipzig,de Bundesliga,3,85,Forward,fewer_than_180_minutes
+427831,55,César Tárrega,Valencia,es La Liga,10,780,Defender,included
+428031,1211,Robin Hranác,Hoffenheim,de Bundesliga,5,160,Defender,fewer_than_180_minutes
+428060,170,Shea Charles,Fulham,eng Premier League,11,825,Midfielder,included
+428066,68,Orri Óskarsson,Real Sociedad,es La Liga,10,595,Forward,included
+428122,2889,Fedde Leysen,Sassuolo,it Serie A,6,402,Defender,included
+428308,45,Noah Atubolu,Eintracht Frankfurt,de Bundesliga,10,900,Goalkeeper,excluded_goalkeeper
+428330,7614,Rômulo,RB Leipzig,de Bundesliga,8,469,Forward,included
+428426,1211,Fisnik Asllani,Hoffenheim,de Bundesliga,8,471,Forward,included
+428499,134,Fabio Chiarodia,Borussia M.Gladbach,de Bundesliga,6,434,Defender,included
+428500,839,Ilias Akhomach,Villarreal,es La Liga,9,388,Forward,included
+428531,148,Omari Kellyman,Strasbourg,fr Ligue 1,1,6,Midfielder,fewer_than_180_minutes
+428532,146,Ibrahima Baldé,Lorient,fr Ligue 1,7,377,Forward,included
+428620,59,Luismi Cruz,Deportivo de A Coruna,es La Liga,13,731,Forward,included
+428633,2889,Benja Domínguez,Sassuolo,it Serie A,6,170,Forward,fewer_than_180_minutes
+429003,59,Zakaria Eddahchouri,Deportivo de A Coruna,es La Liga,4,70,Forward,fewer_than_180_minutes
+429023,611,Lucas Calodat,Le Mans,fr Ligue 1,10,637,Defender,included
+429174,170,Kevin,Fulham,eng Premier League,5,75,Forward,fewer_than_180_minutes
+429273,70,Bryan Zaragoza,Espanyol,es La Liga,9,458,Forward,included
+429427,15,Mike Penders,Chelsea,eng Premier League,4,286,Goalkeeper,excluded_goalkeeper
+429481,84,Wesley,Roma,it Serie A,11,770,Defender,baseline_advanced_exposure_mismatch
+429529,276,Antonio Vergara,Napoli,it Serie A,7,272,Midfielder,included
+429531,165,Kasey McAteer,Ipswich,eng Premier League,3,42,Midfielder,fewer_than_180_minutes
+429556,165,Emersonn,Ipswich,eng Premier League,11,678,Forward,included
+429675,810,Stefano Marino,Paderborn,de Bundesliga,10,667,Forward,included
+429683,2832,Diego Coppola,Paris FC,fr Ligue 1,10,900,Defender,included
+429723,71,Jonathan Rowe,Bologna,it Serie A,1,31,Forward,fewer_than_180_minutes
+429723,300,Jonathan Rowe,Atalanta,it Serie A,8,486,Forward,included
+429922,30,Archie Gray,Tottenham,eng Premier League,10,717,Midfielder,included
+430019,36,Jarell Quansah,Bayer Leverkusen,de Bundesliga,10,792,Defender,included
+430148,63,Marc Pubill,Atletico Madrid,es La Liga,10,764,Defender,included
+430294,23,Lewis Hall,Newcastle,eng Premier League,10,900,Defender,included
+430301,276,Rafa Marín,Napoli,it Serie A,10,891,Defender,included
+430308,38,Martin Adeline,Hamburger SV,de Bundesliga,8,501,Midfielder,included
+430350,183,Ben Gannon-Doak,Bournemouth,eng Premier League,8,86,Forward,fewer_than_180_minutes
+430451,70,Jofre Carreras,Espanyol,es La Liga,3,18,Forward,fewer_than_180_minutes
+430704,1730,Arijon Ibrahimovic,Augsburg,de Bundesliga,7,477,Midfielder,included
+430709,170,Oscar Bobb,Fulham,eng Premier League,11,816,Midfielder,included
+430710,614,Jacques Ekomié,Angers,fr Ligue 1,1,90,Defender,fewer_than_180_minutes
+430765,79,Sadik Fofana,Lecce,it Serie A,2,7,Midfielder,fewer_than_180_minutes
+430774,162,Adam Wharton,Crystal Palace,eng Premier League,11,975,Midfielder,included
+430899,2732,Giorgio Cittadini,Frosinone,it Serie A,8,522,Defender,included
+430900,72,Emirhan Ilkhan,Torino,it Serie A,7,153,Midfielder,fewer_than_180_minutes
+430908,80,Omari Hutchinson,AC Milan,it Serie A,7,216,Forward,included
+430909,248,Mika Biereth,Monaco,fr Ligue 1,3,58,Forward,fewer_than_180_minutes
+430985,165,Abdul Fatawu Issahaku,Ipswich,eng Premier League,10,578,Forward,included
+431032,2732,Anthony Oyono,Frosinone,it Serie A,10,803,Defender,included
+431045,613,Mohammed Amoura,Nice,fr Ligue 1,9,691,Forward,included
+431067,613,Mohamed Abdelmonem,Nice,fr Ligue 1,10,738,Defender,included
+431121,55,Aliou Dieng,Valencia,es La Liga,7,239,Midfielder,included
+431167,72,Saúl Coco,Torino,it Serie A,11,940,Defender,included
+431184,308,Pierre Ekwah,Auxerre,fr Ligue 1,6,142,Midfielder,fewer_than_180_minutes
+431275,134,Jens Castrop,Borussia M.Gladbach,de Bundesliga,3,96,Midfielder,fewer_than_180_minutes
+431281,1730,Anton Kade,Augsburg,de Bundesliga,6,415,Midfielder,included
+431282,37,Tom Bischof,Bayern Munich,de Bundesliga,9,331,Midfielder,included
+431302,614,Louis Mouton,Angers,fr Ligue 1,5,74,Midfielder,fewer_than_180_minutes
+431340,56,Jeanuël Belocian,Racing Santander,es La Liga,8,665,Defender,included
+431346,2832,Lassine Sinayoko,Paris FC,fr Ligue 1,10,871,Forward,included
+431359,78,Jacopo Fazzini,Cagliari,it Serie A,8,426,Midfielder,included
+431507,55,Javi Guerra,Valencia,es La Liga,13,1063,Midfielder,included
+431509,67,Kike Salas,Sevilla,es La Liga,10,898,Defender,included
+431539,17,Tatsuhiro Sakamoto,Coventry,eng Premier League,7,490,Midfielder,included
+431570,56,Juan Carlos Arana,Racing Santander,es La Liga,3,62,Forward,fewer_than_180_minutes
+431573,214,Brooke Norton-Cuffy,Hull,eng Premier League,6,169,Defender,fewer_than_180_minutes
+431573,278,Brooke Norton-Cuffy,Genoa,it Serie A,2,180,Defender,included
+431641,611,Louis Mafouta,Le Mans,fr Ligue 1,10,823,Forward,included
+431667,2832,Pablo Pagis,Paris FC,fr Ligue 1,10,771,Forward,included
+431668,53,Johaneko Louis-Jean,Athletic Club,es La Liga,9,283,Defender,included
+431768,59,Lucas Noubi,Deportivo de A Coruna,es La Liga,6,540,Defender,included
+431864,1211,Koki Machida,Hoffenheim,de Bundesliga,8,635,Defender,included
+432104,2732,Enzo Tchato,Frosinone,it Serie A,3,126,Defender,fewer_than_180_minutes
+432173,148,Ismaël Doukouré,Strasbourg,fr Ligue 1,5,406,Defender,included
+432217,309,Junior Kadile,Lens,fr Ligue 1,5,128,Forward,fewer_than_180_minutes
+432378,304,Willian Pacho,Paris Saint-Germain,fr Ligue 1,8,659,Defender,included
+432384,833,Facundo Buonanotte,Elche,es La Liga,8,354,Midfielder,included
+432471,148,Mateo del Blanco,Strasbourg,fr Ligue 1,2,12,Defender,fewer_than_180_minutes
+432475,54,Nelson Deossa,Real Betis,es La Liga,12,447,Midfielder,included
+433100,1211,Bambasé Conté,Hoffenheim,de Bundesliga,8,465,Midfielder,included
+433183,304,Désiré Doué,Paris Saint-Germain,fr Ligue 1,10,571,Forward,included
+433219,72,Cesare Casadei,Torino,it Serie A,3,95,Midfielder,fewer_than_180_minutes
+433286,54,Valentín Gómez,Real Betis,es La Liga,5,438,Defender,included
+433572,41,Bilal El Khannouss,VfB Stuttgart,de Bundesliga,9,467,Midfielder,included
+433937,165,Abdoul Ouattara,Ipswich,eng Premier League,11,637,Defender,included
+433972,1290,Máximo Perrone,Como,it Serie A,12,627,Midfielder,included
+433973,833,Abiel Osorio,Elche,es La Liga,9,343,Forward,included
+434076,1730,Rodrigo Ribeiro,Augsburg,de Bundesliga,9,276,Forward,included
+434077,839,Renato Veiga,Villarreal,es La Liga,11,990,Defender,included
+434138,63,Pablo Barrios,Atletico Madrid,es La Liga,9,606,Midfielder,included
+434179,50,Yannik Engelhardt,Freiburg,de Bundesliga,9,753,Midfielder,included
+434710,614,Yassin Belkhdim,Angers,fr Ligue 1,10,819,Midfielder,included
+435053,2732,Tomás Bobcek,Frosinone,it Serie A,3,65,Forward,fewer_than_180_minutes
+435100,80,Ardon Jashari,AC Milan,it Serie A,9,307,Midfielder,included
+435108,72,Gvidas Gineitis,Torino,it Serie A,10,462,Midfielder,included
+435993,39,Hasan Kuruçay,Schalke 04,de Bundesliga,9,766,Defender,included
+436048,32,Carlos Baleba,Manchester United,eng Premier League,4,235,Midfielder,included
+436119,50,Mio Backhaus,Freiburg,de Bundesliga,10,900,Goalkeeper,excluded_goalkeeper
+436553,249,Igor Paixão,Marseille,fr Ligue 1,9,727,Forward,included
+436617,64,Alemão,Rayo Vallecano,es La Liga,11,210,Forward,included
+436627,276,Giovane,Napoli,it Serie A,5,114,Forward,fewer_than_180_minutes
+437020,796,Tom Rothe,Union Berlin,de Bundesliga,8,635,Defender,included
+437022,24,Alejandro Garnacho,Aston Villa,eng Premier League,4,35,Forward,fewer_than_180_minutes
+437299,32,Leny Yoro,Manchester United,eng Premier League,7,441,Defender,included
+437310,183,Julio Soler,Bournemouth,eng Premier League,1,6,Defender,fewer_than_180_minutes
+437449,16,Noah Sadiki,Sunderland,eng Premier League,11,937,Midfielder,included
+437583,52,Álvaro Carreras,Real Madrid,es La Liga,5,248,Defender,included
+437646,80,Mario Gila,AC Milan,it Serie A,9,785,Defender,included
+437724,42,Arthur,Werder Bremen,de Bundesliga,8,663,Defender,included
+437747,246,Santiago Hidalgo,Toulouse,fr Ligue 1,9,316,Forward,included
+437775,217,Junior Mwanga,Le Havre,fr Ligue 1,10,712,Midfielder,included
+438066,42,Justin Njinmah,Werder Bremen,de Bundesliga,2,84,Forward,fewer_than_180_minutes
+438067,31,Tyler Dibling,Everton,eng Premier League,4,119,Forward,fewer_than_180_minutes
+438102,16,Malick Fofana,Sunderland,eng Premier League,5,133,Forward,fewer_than_180_minutes
+438102,228,Malick Fofana,Lyon,fr Ligue 1,2,56,Forward,fewer_than_180_minutes
+438297,229,Dermane Karim,Troyes,fr Ligue 1,10,804,Midfielder,included
+438349,80,Diego Moreira,AC Milan,it Serie A,7,486,Forward,included
+438351,833,Martim Neto,Elche,es La Liga,8,313,Midfielder,included
+438493,1134,Felix Keidel,Elversberg,de Bundesliga,10,883,Defender,included
+438654,614,Ousmane Camara,Angers,fr Ligue 1,9,754,Defender,included
+438655,2832,Samir Chergui,Paris FC,fr Ligue 1,6,468,Defender,included
+438657,211,Jaouen Hadjam,Brighton,eng Premier League,3,37,Defender,fewer_than_180_minutes
+438661,217,Rassoul Ndiaye,Le Havre,fr Ligue 1,8,494,Midfielder,included
+438897,607,Alexsandro,Lille,fr Ligue 1,9,810,Defender,included
+438951,228,Julien Duranville,Lyon,fr Ligue 1,5,280,Forward,included
+438959,2832,Luca Koleosho,Paris FC,fr Ligue 1,8,538,Forward,included
+439236,246,Jacen Russell-Rowe,Toulouse,fr Ligue 1,10,628,Forward,included
+439533,19,Tarik Muharemovic,Leeds,eng Premier League,11,990,Defender,included
+439534,75,Petar Sucic,Inter,it Serie A,10,520,Midfielder,included
+439584,276,Rasmus Højlund,Napoli,it Serie A,10,705,Forward,included
+439607,79,Medon Berisha,Lecce,it Serie A,1,8,Midfielder,fewer_than_180_minutes
+439636,73,Wilfried Gnonto,Fiorentina,it Serie A,9,262,Forward,included
+439736,72,Gaetano Oristanio,Torino,it Serie A,4,96,Midfielder,fewer_than_180_minutes
+439909,87,Federico Gatti,Juventus,it Serie A,5,184,Defender,included
+440029,300,Thomas Kristensen,Atalanta,it Serie A,5,364,Defender,included
+440085,304,Beraldo,Paris Saint-Germain,fr Ligue 1,8,248,Defender,included
+440159,839,Alex Freeman,Villarreal,es La Liga,11,620,Defender,included
+441888,62,Jones El Abdellaoui,Celta Vigo,es La Liga,3,152,Forward,fewer_than_180_minutes
+442501,796,Matheo Raab,Union Berlin,de Bundesliga,1,90,Goalkeeper,excluded_goalkeeper
+442971,189,Mamadou Sangaré,Brentford,eng Premier League,10,617,Midfielder,included
+442979,85,Richie Sagrado,Venezia,it Serie A,6,272,Defender,included
+443064,16,Nilson Angulo,Sunderland,eng Premier League,10,542,Forward,included
+443545,174,Jair Cunha,Nottingham Forest,eng Premier League,9,805,Defender,included
+443613,183,António Silva,Bournemouth,eng Premier League,11,990,Defender,included
+443621,2732,Daniel Bîrligea,Frosinone,it Serie A,6,184,Forward,included
+443655,217,Elias Jelert,Le Havre,fr Ligue 1,4,279,Defender,included
+443663,174,Ousmane Diomande,Nottingham Forest,eng Premier League,5,344,Defender,included
+443784,189,Igor Thiago,Brentford,eng Premier League,10,826,Forward,included
+443796,170,Hugo Larsson,Fulham,eng Premier League,7,126,Midfielder,fewer_than_180_minutes
+443871,229,Mouhamed Diop,Troyes,fr Ligue 1,11,910,Midfielder,included
+443980,71,Oussama El Azzouzi,Bologna,it Serie A,3,123,Midfielder,fewer_than_180_minutes
+444136,162,Anan Khalaili,Crystal Palace,eng Premier League,11,757,Defender,included
+444148,248,Edan Diop,Monaco,fr Ligue 1,5,249,Midfielder,included
+444227,62,Williot Swedberg,Celta Vigo,es La Liga,11,450,Forward,included
+444239,55,Arnau Martínez,Valencia,es La Liga,9,473,Defender,included
+444244,819,Ramón Terrats,Getafe,es La Liga,11,854,Midfielder,included
+444251,63,Arnau Ortiz,Atletico Madrid,es La Liga,5,149,Forward,fewer_than_180_minutes
+444252,55,Copete,Valencia,es La Liga,1,73,Defender,fewer_than_180_minutes
+444253,131,Jorge Herrando,Osasuna,es La Liga,3,187,Defender,included
+444254,60,Pablo Ibáñez,Deportivo Alaves,es La Liga,13,1052,Midfielder,included
+444264,56,Facu González,Racing Santander,es La Liga,5,246,Defender,included
+444265,64,Fran Pérez,Rayo Vallecano,es La Liga,6,152,Forward,fewer_than_180_minutes
+444285,134,Lukas Ullrich,Borussia M.Gladbach,de Bundesliga,8,676,Defender,included
+444289,50,Derry Scherhant,Freiburg,de Bundesliga,10,762,Forward,included
+444292,810,Laurin Ulrich,Paderborn,de Bundesliga,9,587,Midfielder,included
+444293,36,Tim Oermann,Bayer Leverkusen,de Bundesliga,1,12,Defender,fewer_than_180_minutes
+444298,41,Dzenan Pejcinovic,VfB Stuttgart,de Bundesliga,8,355,Forward,included
+444304,189,Yehor Yarmoliuk,Brentford,eng Premier League,8,383,Midfielder,included
+444558,2889,Kieron Bowie,Sassuolo,it Serie A,11,551,Forward,included
+444597,309,Robin Risser,Lens,fr Ligue 1,10,900,Goalkeeper,excluded_goalkeeper
+444679,304,Warren Zaïre-Emery,Paris Saint-Germain,fr Ligue 1,11,838,Midfielder,included
+444691,24341,Christian Ordóñez,Parma Calcio 1913,it Serie A,9,333,Midfielder,baseline_advanced_exposure_mismatch
+444725,45,Farès Chaïbi,Eintracht Frankfurt,de Bundesliga,8,572,Midfielder,included
+444739,70,Quilindschy Hartman,Espanyol,es La Liga,7,494,Defender,included
+444748,19,Jean-Mattéo Bahoya,Leeds,eng Premier League,3,11,Forward,fewer_than_180_minutes
+444755,308,Kévin Danois,Auxerre,fr Ligue 1,10,795,Midfielder,included
+444791,167,Rico Lewis,Manchester City,eng Premier League,2,102,Defender,fewer_than_180_minutes
+444806,53,Álvaro Djaló,Athletic Club,es La Liga,1,9,Forward,fewer_than_180_minutes
+444816,146,Isaak Touré,Lorient,fr Ligue 1,5,429,Defender,included
+444938,79,Danilo Veiga,Lecce,it Serie A,12,1080,Defender,included
+445059,211,Mats Wieffer,Brighton,eng Premier League,4,229,Midfielder,included
+445095,832,Karl Etta Eyong,Levante,es La Liga,7,227,Forward,included
+445119,839,Nathan Saliba,Villarreal,es La Liga,7,360,Midfielder,included
+445248,162,Darío Osorio,Crystal Palace,eng Premier League,5,73,Midfielder,fewer_than_180_minutes
+445292,839,Tani Oluwaseyi,Villarreal,es La Liga,7,207,Forward,included
+445322,87,Juan Cabal,Juventus,it Serie A,4,191,Defender,included
+445354,37,Nathaniel Brown,Bayern Munich,de Bundesliga,10,606,Defender,included
+445367,85,Joël Schingtienne,Venezia,it Serie A,7,475,Defender,included
+445424,174,Murillo,Nottingham Forest,eng Premier League,11,990,Defender,included
+445430,7614,Arthur Vermeeren,RB Leipzig,de Bundesliga,1,7,Midfielder,fewer_than_180_minutes
+445649,52,Endrick,Real Madrid,es La Liga,4,84,Forward,fewer_than_180_minutes
+445732,84,Devis Vásquez,Roma,it Serie A,1,90,Goalkeeper,excluded_goalkeeper
+445983,1730,Calvin Brackelmann,Augsburg,de Bundesliga,7,539,Defender,included
+446133,211,Diego Gómez,Brighton,eng Premier League,10,878,Midfielder,included
+446529,1730,Robin Fellhauer,Augsburg,de Bundesliga,9,666,Midfielder,included
+446532,1134,Nicolas Kristof,Elversberg,de Bundesliga,10,900,Goalkeeper,excluded_goalkeeper
+446537,1134,Lukas Pinckert,Elversberg,de Bundesliga,10,847,Defender,included
+446542,1134,Luca Schnellbacher,Elversberg,de Bundesliga,3,25,Midfielder,fewer_than_180_minutes
+446729,832,Thiago Fernández,Levante,es La Liga,10,706,Forward,included
+446934,276,Costantino Favasuli,Napoli,it Serie A,2,62,Defender,fewer_than_180_minutes
+446988,86,James Abankwah,Udinese,it Serie A,10,840,Defender,included
+446991,2889,Ibrahim Sulemana,Sassuolo,it Serie A,4,212,Midfielder,included
+447025,607,Tiago Santos,Lille,fr Ligue 1,6,472,Defender,included
+447045,249,Himad Abdelli,Marseille,fr Ligue 1,10,786,Midfielder,included
+447184,78,Yanis Massolin,Cagliari,it Serie A,4,158,Midfielder,fewer_than_180_minutes
+447231,30,Mateus Fernandes,Tottenham,eng Premier League,11,606,Midfielder,included
+447439,2732,Lorenzo Palmisani,Frosinone,it Serie A,11,990,Goalkeeper,excluded_goalkeeper
+447442,2732,Gabriele Bracaglia,Frosinone,it Serie A,10,768,Defender,included
+447445,78,Gennaro Borrelli,Cagliari,it Serie A,2,36,Forward,fewer_than_180_minutes
+447449,36,Guéla Doué,Bayer Leverkusen,de Bundesliga,1,27,Defender,fewer_than_180_minutes
+447449,148,Guéla Doué,Strasbourg,fr Ligue 1,1,90,Defender,fewer_than_180_minutes
+447452,2732,Patrizio Masini,Frosinone,it Serie A,9,659,Midfielder,included
+447489,75,Ange-Yoan Bonny,Inter,it Serie A,10,246,Forward,included
+447493,85,Antoine Hainaut,Venezia,it Serie A,11,946,Defender,included
+447528,24341,Giovanni Fabbian,Parma Calcio 1913,it Serie A,10,438,Midfielder,baseline_advanced_exposure_mismatch
+447544,56,Matteo Prati,Racing Santander,es La Liga,9,684,Midfielder,included
+447561,78,Raphael Kofler,Cagliari,it Serie A,6,306,Defender,included
+447570,24,Zion Suzuki,Aston Villa,eng Premier League,10,900,Goalkeeper,excluded_goalkeeper
+447590,134,Shuto Machino,Borussia M.Gladbach,de Bundesliga,8,424,Forward,included
+447689,248,Lamine Camara,Monaco,fr Ligue 1,10,900,Midfielder,included
+447835,60,Abde Rebbach,Deportivo Alaves,es La Liga,13,948,Forward,included
+447842,131,Enzo Boyomo,Osasuna,es La Liga,7,561,Defender,included
+447853,131,Jonathan Dubasin,Osasuna,es La Liga,12,501,Forward,included
+447938,69,Carlos Puga,Malaga,es La Liga,10,581,Defender,included
+448009,59,Diego Villares,Deportivo de A Coruna,es La Liga,7,365,Midfielder,included
+448011,59,Yeremay Hernández,Deportivo de A Coruna,es La Liga,12,624,Forward,included
+448041,59,Adrià Altimira,Deportivo de A Coruna,es La Liga,9,571,Defender,included
+448048,69,Álex Pastor,Malaga,es La Liga,1,90,Defender,fewer_than_180_minutes
+448050,833,Marc Aguado,Elche,es La Liga,6,376,Midfielder,included
+448208,54,Álvaro Valles,Real Betis,es La Liga,12,1080,Goalkeeper,excluded_goalkeeper
+448209,839,Sergi Cardona,Villarreal,es La Liga,7,511,Defender,included
+448211,839,Alberto Moleiro,Villarreal,es La Liga,12,733,Midfielder,included
+448231,832,Roger Brugué,Levante,es La Liga,11,922,Midfielder,included
+448273,59,Miguel Loureiro,Deportivo de A Coruna,es La Liga,9,560,Defender,included
+448284,67,Andrés Castrín,Sevilla,es La Liga,11,857,Defender,included
+448289,69,Ramón Enríquez,Malaga,es La Liga,11,364,Midfielder,included
+448292,69,Haitam Abaida,Malaga,es La Liga,3,41,Forward,fewer_than_180_minutes
+448294,69,Dani Lorenzo,Malaga,es La Liga,11,789,Midfielder,included
+448296,70,Roberto Fernández,Espanyol,es La Liga,13,1137,Forward,included
+448303,69,David Larrubia,Malaga,es La Liga,12,948,Forward,included
+448397,56,Álvaro Mantilla,Racing Santander,es La Liga,10,812,Defender,included
+448400,56,Íñigo Sainz-Maza,Racing Santander,es La Liga,4,123,Midfielder,fewer_than_180_minutes
+448450,59,Riki Rodríguez,Deportivo de A Coruna,es La Liga,10,419,Midfielder,included
+448468,15,Pep Chavarría,Chelsea,eng Premier League,9,467,Defender,included
+448514,64,Pedro Díaz,Rayo Vallecano,es La Liga,11,622,Midfielder,included
+448659,1290,Nico Paz,Como,it Serie A,11,857,Midfielder,included
+448735,62,Sebastián Cáceres,Celta Vigo,es La Liga,5,408,Defender,included
+448936,839,Santiago Mouriño,Villarreal,es La Liga,9,581,Defender,included
+449409,70,Ángel Fortuño,Espanyol,es La Liga,6,540,Goalkeeper,excluded_goalkeeper
+449410,70,Omar El Hilali,Espanyol,es La Liga,12,1065,Defender,included
+449839,2889,Luca Lipani,Sassuolo,it Serie A,9,314,Midfielder,included
+449840,2732,Seydou Fini,Frosinone,it Serie A,7,236,Forward,included
+450125,45,Nnamdi Collins,Eintracht Frankfurt,de Bundesliga,6,332,Defender,included
+450142,78,Zé Pedro,Cagliari,it Serie A,12,967,Defender,included
+450254,16,Romaine Mundle,Sunderland,eng Premier League,1,1,Forward,fewer_than_180_minutes
+450271,17,Aurèle Amenda,Coventry,eng Premier League,4,360,Defender,included
+450272,79,Joël Monteiro,Lecce,it Serie A,9,432,Forward,included
+450288,2732,Luis Hasa,Frosinone,it Serie A,5,103,Midfielder,fewer_than_180_minutes
+450295,134,Hugo Bolin,Borussia M.Gladbach,de Bundesliga,7,562,Midfielder,included
+451213,833,Roy Revivo,Elche,es La Liga,9,703,Defender,included
+451236,32,Andrey Santos,Manchester United,eng Premier League,6,329,Midfielder,included
+452020,78,Mattia Felici,Cagliari,it Serie A,2,37,Forward,fewer_than_180_minutes
+452107,79,Nikola Stulic,Lecce,it Serie A,10,450,Forward,included
+452407,54,Álvaro Fidalgo,Real Betis,es La Liga,4,68,Midfielder,fewer_than_180_minutes
+454321,309,Samson Baidoo,Lens,fr Ligue 1,5,338,Defender,included
+454334,71,Jay Enem,Bologna,it Serie A,3,97,Forward,fewer_than_180_minutes
+454341,1290,Álex Valle,Como,it Serie A,9,541,Defender,included
+454342,162,Chadi Riad,Crystal Palace,eng Premier League,1,72,Defender,fewer_than_180_minutes
+454343,59,Marc Casadó,Deportivo de A Coruna,es La Liga,5,228,Midfielder,included
+454351,134,David Herold,Borussia M.Gladbach,de Bundesliga,5,155,Defender,fewer_than_180_minutes
+454356,80,Davide Bartesaghi,AC Milan,it Serie A,6,280,Defender,included
+454749,148,Martial Godo,Strasbourg,fr Ligue 1,3,141,Forward,fewer_than_180_minutes
+454790,67,Robbie Ure,Sevilla,es La Liga,12,582,Forward,included
+454870,39,Satoshi Tanaka,Schalke 04,de Bundesliga,8,667,Midfielder,included
+454901,86,Lennon Miller,Udinese,it Serie A,9,400,Midfielder,included
+454985,77,Reda Belahyane,Lazio,it Serie A,11,937,Midfielder,included
+455459,229,Junior Diaz,Troyes,fr Ligue 1,10,900,Defender,included
+455470,308,Rémy Labeau Lascary,Auxerre,fr Ligue 1,6,273,Forward,included
+455515,217,Amir Richardson,Le Havre,fr Ligue 1,11,891,Midfielder,included
+455539,79,Amar Fatah,Lecce,it Serie A,11,546,Forward,included
+455785,796,Aljoscha Kemlein,Union Berlin,de Bundesliga,9,277,Midfielder,included
+456006,71,Rahim Alhassane,Bologna,it Serie A,5,220,Defender,included
+456749,248,Christian Mawissa,Monaco,fr Ligue 1,4,74,Defender,fewer_than_180_minutes
+456771,44,Ethan Nwaneri,Borussia Dortmund,de Bundesliga,8,337,Midfielder,included
+456795,309,Ismaëlo Ganiou,Lens,fr Ligue 1,5,433,Defender,included
+457006,30,Antonín Kinsky,Tottenham,eng Premier League,11,990,Goalkeeper,excluded_goalkeeper
+457079,217,Ayumu Seko,Le Havre,fr Ligue 1,9,781,Defender,included
+457103,309,Saud Abdulhamid,Lens,fr Ligue 1,5,343,Defender,included
+457282,84,Konstantinos Koulierakis,Roma,it Serie A,7,210,Defender,baseline_advanced_exposure_mismatch
+457785,309,Yacine Titraoui,Lens,fr Ligue 1,8,491,Midfielder,included
+457802,214,Mohamed Belloumi,Hull,eng Premier League,9,690,Forward,included
+459075,75,Aleksandar Stankovic,Inter,it Serie A,4,90,Midfielder,fewer_than_180_minutes
+459082,62,Pablo Durán,Celta Vigo,es La Liga,9,511,Forward,included
+459677,68,Pablo Marín,Real Sociedad,es La Liga,1,66,Midfielder,fewer_than_180_minutes
+459707,67,Lucas Stassin,Sevilla,es La Liga,7,472,Forward,included
+460260,32,Kobbie Mainoo,Manchester United,eng Premier League,8,569,Midfielder,included
+460461,56,Giorgi Guliashvili,Racing Santander,es La Liga,7,91,Forward,fewer_than_180_minutes
+460562,2732,Gabriele Calvani,Frosinone,it Serie A,10,874,Defender,included
+460699,269,Leonardo Colombo,Monza,it Serie A,4,274,Midfielder,included
+460772,183,Álvaro Rodríguez,Bournemouth,eng Premier League,6,58,Forward,fewer_than_180_minutes
+461465,217,Lionel Mpasi,Le Havre,fr Ligue 1,3,270,Goalkeeper,excluded_goalkeeper
+461527,69,Carlos Dotor,Malaga,es La Liga,11,808,Midfielder,included
+461771,131,Abel Bretones,Osasuna,es La Liga,12,979,Defender,included
+462099,304,Mika Godts,Paris Saint-Germain,fr Ligue 1,10,379,Forward,included
+462111,148,Pape Diop,Strasbourg,fr Ligue 1,10,594,Midfielder,included
+462243,214,Jens Hjertø-Dahl,Hull,eng Premier League,1,8,Midfielder,fewer_than_180_minutes
+462768,62,Miguel Román,Celta Vigo,es La Liga,7,579,Midfielder,included
+463147,228,Ernest Nuamah,Lyon,fr Ligue 1,8,566,Forward,included
+463347,79,Kialonda Gaspar,Lecce,it Serie A,7,606,Defender,included
+463425,69,Eneko Jauregi,Malaga,es La Liga,3,60,Forward,fewer_than_180_minutes
+463588,62,Javi Rueda,Celta Vigo,es La Liga,12,716,Defender,included
+463838,65,Fermín López,Barcelona,es La Liga,11,776,Midfielder,included
+463938,63,Rodrigo Mendoza,Atletico Madrid,es La Liga,5,141,Midfielder,fewer_than_180_minutes
+463961,68,Jon Aramburu,Real Sociedad,es La Liga,10,775,Defender,included
+464541,70,Marcos Fernández,Espanyol,es La Liga,10,244,Forward,included
+464921,146,Isak Jensen,Lorient,fr Ligue 1,6,156,Forward,fewer_than_180_minutes
+464952,67,Peque Fernández,Sevilla,es La Liga,4,215,Forward,included
+465388,304,João Neves,Paris Saint-Germain,fr Ligue 1,9,618,Midfielder,included
+467181,832,Enzo Bardeli,Levante,es La Liga,7,449,Midfielder,included
+467216,308,Mamadou Diop,Auxerre,fr Ligue 1,6,540,Goalkeeper,excluded_goalkeeper
+467223,614,Amine Sbaï,Angers,fr Ligue 1,10,864,Forward,included
+467299,79,Oumar Ngom,Lecce,it Serie A,12,787,Midfielder,included
+467303,2832,Obed Nkambadio,Paris FC,fr Ligue 1,1,90,Goalkeeper,excluded_goalkeeper
+467452,79,Mohamed Kaba,Lecce,it Serie A,8,292,Midfielder,included
+467715,15,Jorrel Hato,Chelsea,eng Premier League,6,416,Defender,included
+467776,45,Can Uzun,Eintracht Frankfurt,de Bundesliga,8,581,Midfielder,included
+467913,68,Mamadou Sarr,Real Sociedad,es La Liga,6,508,Defender,included
+467918,13,Myles Lewis-Skelly,Arsenal,eng Premier League,7,433,Defender,included
+468000,1290,Kaiki,Como,it Serie A,10,557,Defender,included
+468119,41,Leo Sauer,VfB Stuttgart,de Bundesliga,6,100,Forward,fewer_than_180_minutes
+468190,146,Arthur Avom,Lorient,fr Ligue 1,10,686,Midfielder,included
+468675,269,Adam Bakoune,Monza,it Serie A,8,295,Defender,included
+468761,70,Cala,Espanyol,es La Liga,11,570,Midfielder,included
+468827,26,Jérémy Jacquet,Liverpool,eng Premier League,10,865,Defender,included
+468829,313,Djaoui Cissé,Rennes,fr Ligue 1,5,135,Midfielder,fewer_than_180_minutes
+468847,167,Nico O'Reilly,Manchester City,eng Premier League,9,441,Defender,included
+468852,52,Dean Huijsen,Real Madrid,es La Liga,10,862,Defender,included
+468853,2332,Joseph Nonge,Brest,fr Ligue 1,8,217,Midfielder,included
+468855,71,Samuel Mbangula,Bologna,it Serie A,6,194,Forward,included
+468859,607,Ethan Mbappé,Lille,fr Ligue 1,9,568,Midfielder,included
+468899,246,Guillaume Restes,Toulouse,fr Ligue 1,9,791,Goalkeeper,excluded_goalkeeper
+468931,839,Carlos Romero,Villarreal,es La Liga,8,542,Defender,included
+468938,607,Ngal'ayel Mukau,Lille,fr Ligue 1,10,646,Midfielder,included
+469329,819,Andrés García,Getafe,es La Liga,11,798,Defender,included
+469372,308,Lamine Sy,Auxerre,fr Ligue 1,10,790,Defender,included
+469506,614,Emmanuel Biumla,Angers,fr Ligue 1,2,128,Midfielder,fewer_than_180_minutes
+469507,73,Arthur Atta,Fiorentina,it Serie A,5,335,Midfielder,included
+469508,214,Nobel Mendy,Hull,eng Premier League,7,523,Defender,included
+469547,67,Manu Bueno,Sevilla,es La Liga,5,143,Midfielder,fewer_than_180_minutes
+469629,211,Jack Hinshelwood,Brighton,eng Premier League,5,158,Midfielder,fewer_than_180_minutes
+469645,16,Chris Rigg,Sunderland,eng Premier League,6,231,Midfielder,included
+469660,24341,Benjamín Cremaschi,Parma Calcio 1913,it Serie A,3,80,Midfielder,fewer_than_180_minutes
+469827,2732,Farès Ghedjemis,Frosinone,it Serie A,9,686,Forward,included
+469927,79,Ali Dembélé,Lecce,it Serie A,2,88,Defender,fewer_than_180_minutes
+469984,611,Daouda Traoré,Le Mans,fr Ligue 1,4,164,Midfielder,fewer_than_180_minutes
+470031,189,Michael Kayode,Brentford,eng Premier League,10,748,Defender,included
+470032,59,Lorenzo Amatucci,Deportivo de A Coruna,es La Liga,11,867,Midfielder,included
+470690,211,Yasin Ayari,Brighton,eng Premier League,9,746,Midfielder,included
+470779,611,Erwan Colas,Le Mans,fr Ligue 1,2,51,Forward,fewer_than_180_minutes
+471047,819,Mario Martín,Getafe,es La Liga,8,601,Midfielder,included
+471064,614,Lilian Raolisoa,Angers,fr Ligue 1,9,433,Defender,included
+471784,7614,Brajan Gruda,RB Leipzig,de Bundesliga,8,523,Forward,included
+471855,44,Konstantinos Karetsas,Borussia Dortmund,de Bundesliga,8,353,Midfielder,included
+471958,69,Rafa Rodríguez,Malaga,es La Liga,8,291,Midfielder,included
+472122,183,Rayan,Bournemouth,eng Premier League,11,970,Forward,included
+472403,50,Yuito Suzuki,Freiburg,de Bundesliga,9,643,Midfielder,included
+472895,278,Alex Amorim,Genoa,it Serie A,7,212,Midfielder,included
+472904,56,Gustavo Puerta,Racing Santander,es La Liga,3,268,Midfielder,included
+474264,23,Lewis Miley,Newcastle,eng Premier League,8,577,Midfielder,included
+474267,131,Iker Muñoz,Osasuna,es La Liga,10,660,Midfielder,included
+474412,1730,Mert Kömür,Augsburg,de Bundesliga,9,175,Midfielder,fewer_than_180_minutes
+475137,2332,Giovani Versini,Brest,fr Ligue 1,5,187,Forward,included
+475462,23,Matias Fernandez-Pardo,Newcastle,eng Premier League,6,321,Forward,included
+475578,1211,Mats Rots,Hoffenheim,de Bundesliga,9,574,Defender,included
+475622,80,Alphadjo Cisse,AC Milan,it Serie A,9,407,Midfielder,included
+476035,45,Younes Ebnoutalib,Eintracht Frankfurt,de Bundesliga,10,677,Forward,included
+476109,73,Cher Ndour,Fiorentina,it Serie A,11,927,Midfielder,included
+476110,16,Chemsdine Talbi,Sunderland,eng Premier League,5,253,Forward,included
+476166,183,Alex Tóth,Bournemouth,eng Premier League,2,18,Midfielder,fewer_than_180_minutes
+476440,84,Niccolò Pisilli,Roma,it Serie A,11,453,Midfielder,baseline_advanced_exposure_mismatch
+476469,86,Juan Arizala,Udinese,it Serie A,5,93,Midfielder,fewer_than_180_minutes
+476789,832,Petar Ratkov,Levante,es La Liga,7,273,Forward,included
+476822,146,Dembo Sylla,Lorient,fr Ligue 1,10,876,Defender,included
+476927,44,Giannis Konstantelias,Borussia Dortmund,de Bundesliga,1,54,Midfielder,fewer_than_180_minutes
+477051,24341,Matija Frigan,Parma Calcio 1913,it Serie A,7,171,Forward,fewer_than_180_minutes
+477060,2732,Giorgi Kvernadze,Frosinone,it Serie A,11,901,Forward,included
+477549,1730,Seol Young-Woo,Augsburg,de Bundesliga,6,126,Defender,fewer_than_180_minutes
+477985,36,Ibrahim Maza,Bayer Leverkusen,de Bundesliga,9,778,Midfielder,included
+478033,36,Afonso Moreira,Bayer Leverkusen,de Bundesliga,10,755,Forward,included
+478314,167,Vitor Reis,Manchester City,eng Premier League,1,1,Defender,fewer_than_180_minutes
+478316,56,Pedro Felipe,Racing Santander,es La Liga,6,235,Defender,included
+478349,70,Gabriel Moscardo,Espanyol,es La Liga,8,230,Midfielder,included
+478378,78,Juan Rodríguez,Cagliari,it Serie A,12,931,Defender,included
+479170,183,Junior Kroupi,Bournemouth,eng Premier League,4,68,Forward,fewer_than_180_minutes
+479288,189,El Hadji Malick Diouf,Brentford,eng Premier League,6,186,Defender,included
+479328,24341,Nesta Elphege,Parma Calcio 1913,it Serie A,8,325,Forward,baseline_advanced_exposure_mismatch
+480033,300,Lorenzo Bernasconi,Atalanta,it Serie A,9,612,Defender,included
+480249,65,Lamine Yamal,Barcelona,es La Liga,12,995,Forward,included
+480619,86,Unai Gómez,Udinese,it Serie A,10,359,Midfielder,included
+481079,37,Aleksandar Pavlovic,Bayern Munich,de Bundesliga,9,724,Midfielder,included
+481154,15,Marco Palestra,Chelsea,eng Premier League,5,180,Defender,included
+481851,53,Hugo Rincón,Athletic Club,es La Liga,8,616,Defender,included
+481953,41,Dennis Seimen,VfB Stuttgart,de Bundesliga,5,450,Goalkeeper,excluded_goalkeeper
+482049,248,Mamadou Coulibaly,Monaco,fr Ligue 1,5,324,Midfielder,included
+482453,269,Ebenezer Akinsanmiro,Monza,it Serie A,9,630,Midfielder,included
+482583,246,Thomas Jørgensen,Toulouse,fr Ligue 1,10,882,Midfielder,included
+482895,148,Sam Amo-Ameyaw,Strasbourg,fr Ligue 1,8,273,Forward,included
+482951,85,Matías Moreno,Venezia,it Serie A,9,690,Defender,included
+483206,68,Héctor Fort,Real Sociedad,es La Liga,6,164,Defender,fewer_than_180_minutes
+483208,7614,Marc Guiu,RB Leipzig,de Bundesliga,1,16,Forward,fewer_than_180_minutes
+484175,211,Yankuba Minteh,Brighton,eng Premier League,1,8,Forward,fewer_than_180_minutes
+484251,819,Sebastián Boselli,Getafe,es La Liga,9,335,Defender,included
+484359,78,Kingstone Mutandwa,Cagliari,it Serie A,1,3,Forward,fewer_than_180_minutes
+484428,2889,Vasilije Adzic,Sassuolo,it Serie A,9,447,Midfielder,included
+484491,77,Oliver Provstgaard,Lazio,it Serie A,10,812,Defender,included
+484526,38,Zakaria El Ouahdi,Hamburger SV,de Bundesliga,7,475,Defender,included
+484837,246,Niko Sigur,Toulouse,fr Ligue 1,7,513,Midfielder,included
+485040,1134,Luca Sirch,Elversberg,de Bundesliga,9,418,Defender,included
+485102,1134,Tom Zimmerschied,Elversberg,de Bundesliga,2,75,Forward,fewer_than_180_minutes
+485118,38,Nicolai Remberg,Hamburger SV,de Bundesliga,5,401,Midfielder,included
+485137,1134,Maurice Krattenmacher,Elversberg,de Bundesliga,10,480,Midfielder,included
+485184,219,Benedict Hollerbach,Mainz 05,de Bundesliga,5,83,Forward,fewer_than_180_minutes
+485481,56,Maguette Gueye,Racing Santander,es La Liga,7,153,Midfielder,fewer_than_180_minutes
+485812,73,Viery,Fiorentina,it Serie A,10,673,Defender,included
+485928,308,Arthur Piedfort,Auxerre,fr Ligue 1,9,503,Midfielder,included
+485929,7614,Ezechiel Banzuzi,RB Leipzig,de Bundesliga,10,757,Midfielder,included
+486031,67,Arouna Sangante,Sevilla,es La Liga,6,357,Defender,included
+486033,217,Simon Ebonog,Le Havre,fr Ligue 1,11,956,Midfielder,included
+486042,308,Josué Casimir,Auxerre,fr Ligue 1,2,22,Forward,fewer_than_180_minutes
+486734,84,Neil El Aynaoui,Roma,it Serie A,1,11,Midfielder,fewer_than_180_minutes
+486734,7614,Neil El Aynaoui,RB Leipzig,de Bundesliga,9,743,Midfielder,included
+486739,1134,Noel Futkeu,Elversberg,de Bundesliga,8,187,Forward,included
+486744,84,Daniele Ghilardi,Roma,it Serie A,8,253,Defender,included
+486753,72,Rafik Belghali,Torino,it Serie A,9,599,Defender,included
+486776,50,Philipp Treu,Freiburg,de Bundesliga,9,695,Defender,included
+486781,810,Laurin Curda,Paderborn,de Bundesliga,10,877,Defender,included
+486802,50,Rihito Yamamoto,Freiburg,de Bundesliga,1,32,Midfielder,fewer_than_180_minutes
+486906,71,Eivind Helland,Bologna,it Serie A,7,342,Defender,included
+487063,7614,Assan Ouédraogo,RB Leipzig,de Bundesliga,1,35,Midfielder,fewer_than_180_minutes
+487066,810,Mattes Hansen,Paderborn,de Bundesliga,10,854,Defender,included
+487109,229,Kandet Diawara,Troyes,fr Ligue 1,11,533,Forward,included
+490379,2732,Anouar El Azzouzi,Frosinone,it Serie A,2,15,Midfielder,fewer_than_180_minutes
+490854,71,Mikel Amondarain,Bologna,it Serie A,5,118,Midfielder,fewer_than_180_minutes
+491385,269,Omari Forson,Monza,it Serie A,5,99,Forward,fewer_than_180_minutes
+492362,67,Isaac Romero,Sevilla,es La Liga,10,406,Forward,included
+492374,26,Lewis Koumas,Liverpool,eng Premier League,8,131,Forward,fewer_than_180_minutes
+492419,248,Paris Brunner,Monaco,fr Ligue 1,8,563,Forward,included
+492430,2332,Pathé Mboup,Brest,fr Ligue 1,10,735,Forward,included
+492867,45,Oscar Højlund,Eintracht Frankfurt,de Bundesliga,4,127,Midfielder,fewer_than_180_minutes
+493103,248,Sadibou Sané,Monaco,fr Ligue 1,10,885,Defender,included
+493206,167,Abdukodir Khusanov,Manchester City,eng Premier League,8,643,Defender,included
+494120,1290,Willy Kambwala,Como,it Serie A,2,53,Defender,fewer_than_180_minutes
+494154,810,Jano ter Horst,Paderborn,de Bundesliga,10,798,Defender,included
+494264,146,Panos Katseris,Lorient,fr Ligue 1,5,177,Defender,fewer_than_180_minutes
+494398,278,Alessandro Marcandalli,Genoa,it Serie A,11,817,Defender,included
+494399,24341,Rachid Kouda,Parma Calcio 1913,it Serie A,1,16,Midfielder,fewer_than_180_minutes
+494524,24341,Giovanni Daffara,Parma Calcio 1913,it Serie A,4,360,Goalkeeper,excluded_goalkeeper
+494525,87,Kenan Yildiz,Juventus,it Serie A,1,69,Forward,fewer_than_180_minutes
+494664,24341,Mariano Troilo,Parma Calcio 1913,it Serie A,12,1075,Defender,baseline_advanced_exposure_mismatch
+494670,313,Eliezer Mayenda,Rennes,fr Ligue 1,8,223,Forward,included
+495163,131,Rockson Yeboah,Osasuna,es La Liga,3,211,Defender,included
+495260,32,Patrick Dorgu,Manchester United,eng Premier League,6,196,Defender,included
+495281,810,Jonah Sticker,Paderborn,de Bundesliga,6,75,Defender,fewer_than_180_minutes
+495291,796,Livan Burcu,Union Berlin,de Bundesliga,8,384,Forward,included
+495459,68,Jon Martín,Real Sociedad,es La Liga,11,906,Defender,included
+495552,85,Matteo Dagasso,Venezia,it Serie A,2,39,Midfielder,fewer_than_180_minutes
+495757,72,Pietro Comuzzo,Torino,it Serie A,10,875,Defender,included
+496149,832,Dani Requena,Levante,es La Liga,9,555,Midfielder,included
+496170,2332,Noah Edjouma,Brest,fr Ligue 1,5,135,Forward,fewer_than_180_minutes
+496922,50,Jordy Makengo,Freiburg,de Bundesliga,10,900,Defender,included
+496923,50,Max Rosenfelder,Freiburg,de Bundesliga,3,48,Defender,fewer_than_180_minutes
+497047,269,Lorenzo Lucchesi,Monza,it Serie A,10,771,Defender,included
+497110,276,Luca Marianucci,Napoli,it Serie A,2,120,Defender,fewer_than_180_minutes
+497217,72,Alieu Njie,Torino,it Serie A,1,20,Forward,fewer_than_180_minutes
+497217,73,Alieu Njie,Fiorentina,it Serie A,9,675,Forward,included
+497222,75,Francesco Pio Esposito,Inter,it Serie A,11,580,Forward,included
+497295,73,Álex Jiménez,Fiorentina,it Serie A,10,786,Defender,included
+497562,7614,Max Finkgräfe,RB Leipzig,de Bundesliga,3,128,Defender,fewer_than_180_minutes
+497569,72,Diego Mascardi,Torino,it Serie A,2,180,Goalkeeper,excluded_goalkeeper
+497572,2732,Omar Fayed,Frosinone,it Serie A,2,26,Defender,fewer_than_180_minutes
+497721,146,Nosa Obaretin,Lorient,fr Ligue 1,3,37,Defender,fewer_than_180_minutes
+497764,148,Diogo Sousa,Strasbourg,fr Ligue 1,9,562,Midfielder,included
+498163,63,Dani Martinez,Atletico Madrid,es La Liga,2,136,Defender,fewer_than_180_minutes
+498386,65,Pau Cubarsí,Barcelona,es La Liga,9,782,Defender,included
+498798,170,Gonzalo García,Fulham,eng Premier League,11,838,Forward,included
+498812,62,Abdoulaye Faye,Celta Vigo,es La Liga,1,46,Defender,fewer_than_180_minutes
+498982,269,Saba Goglichidze,Monza,it Serie A,6,460,Defender,included
+499186,146,Srdjan Kuzmic,Lorient,fr Ligue 1,2,6,Defender,fewer_than_180_minutes
+499785,146,Souleymane Faye,Lorient,fr Ligue 1,7,223,Forward,included
+499786,86,Idrissa Gueye,Udinese,it Serie A,4,176,Forward,fewer_than_180_minutes
+499979,41,Luca Jaquez,VfB Stuttgart,de Bundesliga,2,120,Defender,fewer_than_180_minutes
+499993,309,Franjo Ivanovic,Lens,fr Ligue 1,7,306,Forward,included
+499996,228,Zachary Athekame,Lyon,fr Ligue 1,10,900,Defender,included
+502427,1290,Assane Diao,Como,it Serie A,6,427,Forward,included
+502544,810,Tjark Scheller,Paderborn,de Bundesliga,10,895,Defender,included
+502775,7614,Andrija Maksimovic,RB Leipzig,de Bundesliga,6,200,Midfielder,included
+502951,313,Aboubakar Nagida,Rennes,fr Ligue 1,10,600,Defender,included
+503382,45,Elias Baum,Eintracht Frankfurt,de Bundesliga,9,615,Defender,included
+504195,69,Adrián Niño,Malaga,es La Liga,8,460,Forward,included
+504830,167,Ayyoub Bouaddi,Manchester City,eng Premier League,6,262,Midfielder,included
+505295,30,Lucas Bergvall,Tottenham,eng Premier League,5,171,Midfielder,fewer_than_180_minutes
+505567,278,Sebastian Otoa,Genoa,it Serie A,4,220,Defender,included
+505602,162,Zavier Gozo,Crystal Palace,eng Premier League,2,28,Forward,fewer_than_180_minutes
+505924,64,Jozhua Vertrouwd,Rayo Vallecano,es La Liga,5,192,Defender,included
+506010,70,Javi Hernández,Espanyol,es La Liga,13,907,Midfielder,included
+506115,42,Chuki,Werder Bremen,de Bundesliga,9,648,Midfielder,included
+506205,60,Ángel Pérez,Deportivo Alaves,es La Liga,12,846,Defender,included
+507361,59,David Mella,Deportivo de A Coruna,es La Liga,7,377,Forward,included
+507590,67,Miguel Sierra,Sevilla,es La Liga,8,566,Forward,included
+507717,41,Finn Jeltsch,VfB Stuttgart,de Bundesliga,9,618,Defender,included
+508035,69,Izan Merino,Malaga,es La Liga,8,483,Midfielder,included
+508286,38,Otto Stange,Hamburger SV,de Bundesliga,7,199,Forward,included
+508331,62,Javi Rodríguez,Celta Vigo,es La Liga,8,548,Defender,included
+508339,833,Ali Houary,Elche,es La Liga,4,237,Forward,included
+508349,69,Rafita,Malaga,es La Liga,12,946,Defender,included
+508469,819,Joselu Pérez,Getafe,es La Liga,1,6,Forward,fewer_than_180_minutes
+509068,15,Geovany Quenda,Chelsea,eng Premier League,7,129,Midfielder,fewer_than_180_minutes
+509423,26,Trey Nyoni,Liverpool,eng Premier League,8,224,Midfielder,included
+509815,219,Kaishu Sano,Mainz 05,de Bundesliga,9,796,Midfielder,included
+509876,62,Álvaro Núñez,Celta Vigo,es La Liga,4,354,Defender,included
+510234,1211,Leon Avdullahu,Hoffenheim,de Bundesliga,10,887,Midfielder,included
+510360,833,Buba Sangaré,Elche,es La Liga,10,781,Defender,included
+510527,80,Francesco Camarda,AC Milan,it Serie A,4,36,Forward,fewer_than_180_minutes
+510581,1290,Jayden Addai,Como,it Serie A,3,67,Forward,fewer_than_180_minutes
+510728,15,Estêvão,Chelsea,eng Premier League,9,243,Forward,included
+510854,38,Kofi Amoako,Hamburger SV,de Bundesliga,4,40,Midfielder,fewer_than_180_minutes
+510999,55,David Otorbi,Valencia,es La Liga,9,346,Forward,included
+511028,59,Kevin Sánchez,Deportivo de A Coruna,es La Liga,2,15,Forward,fewer_than_180_minutes
+511043,69,Ángel Recio,Malaga,es La Liga,10,900,Defender,included
+511064,67,Oso,Sevilla,es La Liga,2,156,Defender,fewer_than_180_minutes
+511064,148,Oso,Strasbourg,fr Ligue 1,8,720,Defender,included
+511120,53,Mikel Jauregizar,Athletic Club,es La Liga,7,304,Midfielder,included
+511219,64,Rayane Belaid,Rayo Vallecano,es La Liga,1,23,Forward,fewer_than_180_minutes
+511225,2332,Luck Zogbé,Brest,fr Ligue 1,1,68,Defender,fewer_than_180_minutes
+511378,17,Sidiki Cherif,Coventry,eng Premier League,7,302,Forward,included
+511380,308,Clément Akpa,Auxerre,fr Ligue 1,10,823,Defender,included
+511411,7614,Tidiam Gomis,RB Leipzig,de Bundesliga,10,511,Forward,included
+511490,229,Lucas Maronnier,Troyes,fr Ligue 1,10,723,Defender,included
+511492,229,Hugo Picard,Troyes,fr Ligue 1,9,378,Midfielder,included
+511493,614,Amine El Ouazzani,Angers,fr Ligue 1,8,530,Forward,included
+511551,611,Lucas Bretelle,Le Mans,fr Ligue 1,9,674,Midfielder,included
+511557,2832,Omar Sissoko,Paris FC,fr Ligue 1,5,36,Forward,fewer_than_180_minutes
+511559,2832,Adama Camara,Paris FC,fr Ligue 1,8,672,Midfielder,included
+511597,146,Noah Cadiou,Lorient,fr Ligue 1,10,883,Midfielder,included
+511638,614,Joseph Kalulu,Angers,fr Ligue 1,9,738,Defender,included
+511679,308,Christ Makosso,Auxerre,fr Ligue 1,7,548,Defender,included
+511691,214,Robinio Vaz,Hull,eng Premier League,5,50,Forward,fewer_than_180_minutes
+511708,269,Manga Foe Ondoa,Monza,it Serie A,8,526,Midfielder,included
+512097,229,Antoine Mille,Troyes,fr Ligue 1,11,894,Midfielder,included
+512330,45,Noël Aséko,Eintracht Frankfurt,de Bundesliga,8,481,Midfielder,included
+512414,217,Ismaïl Bouneb,Le Havre,fr Ligue 1,4,45,Midfielder,fewer_than_180_minutes
+512611,54,Facundo Bernal,Real Betis,es La Liga,8,468,Midfielder,included
+512740,148,Samir El Mourabet,Strasbourg,fr Ligue 1,8,368,Midfielder,included
+512879,65,Gerard Martín,Barcelona,es La Liga,11,761,Defender,included
+513011,1730,Juma Bah,Augsburg,de Bundesliga,3,191,Defender,included
+513251,59,Teun Gijselhart,Deportivo de A Coruna,es La Liga,1,26,Midfielder,fewer_than_180_minutes
+513409,148,Gessime Yassine,Strasbourg,fr Ligue 1,10,831,Forward,included
+513547,228,Kaïl Boudache,Lyon,fr Ligue 1,10,391,Forward,included
+513551,308,Rayan Mandengue,Auxerre,fr Ligue 1,7,103,Defender,fewer_than_180_minutes
+513605,1134,Cole Campbell,Elversberg,de Bundesliga,9,400,Forward,included
+513607,69,Adam Aznou,Malaga,es La Liga,5,295,Defender,included
+513664,44,Joane Gadou,Borussia Dortmund,de Bundesliga,10,714,Defender,included
+513665,304,Senny Mayulu,Paris Saint-Germain,fr Ligue 1,5,280,Midfielder,included
+514447,1134,Francis Onyeka,Elversberg,de Bundesliga,8,381,Midfielder,included
+514499,1211,Adam Daghim,Hoffenheim,de Bundesliga,10,657,Forward,included
+514544,614,Anthony Bermont,Angers,fr Ligue 1,7,190,Midfielder,included
+514695,60,Aitor Mañas,Deportivo Alaves,es La Liga,9,157,Forward,fewer_than_180_minutes
+514810,73,Franco Mastantuono,Fiorentina,it Serie A,11,881,Forward,included
+515307,53,Adama Boiro,Athletic Club,es La Liga,1,20,Defender,fewer_than_180_minutes
+515492,146,Nathaniel Adjei,Lorient,fr Ligue 1,10,885,Defender,included
+515577,313,Estéban Lepaul,Rennes,fr Ligue 1,7,543,Forward,included
+515580,79,Tiago Gabriel,Lecce,it Serie A,11,842,Defender,included
+515865,170,Josh King,Fulham,eng Premier League,11,883,Midfielder,included
+516051,248,Stanis Idumbo,Monaco,fr Ligue 1,5,357,Midfielder,included
+516341,52,Carlos Espí,Real Madrid,es La Liga,7,33,Forward,fewer_than_180_minutes
+516374,1290,Jacobo Ramón,Como,it Serie A,12,1021,Defender,included
+516414,833,Lucas Cepeda,Elche,es La Liga,12,521,Forward,included
+517341,32,Ayden Heaven,Manchester United,eng Premier League,5,225,Defender,included
+517344,148,Jeyland Mitchell,Strasbourg,fr Ligue 1,8,640,Defender,included
+517371,282,Saïd El Mala,FC Koln,de Bundesliga,9,678,Midfielder,included
+517609,1211,Max Moerstedt,Hoffenheim,de Bundesliga,6,122,Forward,fewer_than_180_minutes
+517618,131,Iñigo Arguibide,Osasuna,es La Liga,11,666,Defender,included
+518604,15,Josh Acheampong,Chelsea,eng Premier League,9,654,Defender,included
+518928,131,Asier Osambela,Osasuna,es La Liga,10,412,Midfielder,included
+519755,211,Ibrahim Osman,Brighton,eng Premier League,3,40,Forward,fewer_than_180_minutes
+519969,60,Youssef Enriquez,Deportivo Alaves,es La Liga,10,381,Defender,included
+520919,24,Alysson,Aston Villa,eng Premier League,10,424,Forward,included
+520975,611,Rayan Bamba,Le Mans,fr Ligue 1,8,564,Defender,included
+521094,167,Allan,Manchester City,eng Premier League,3,33,Forward,fewer_than_180_minutes
+523331,819,Alberto Risco,Getafe,es La Liga,4,59,Midfielder,fewer_than_180_minutes
+523597,31,Tyrique George,Everton,eng Premier League,10,641,Forward,included
+523964,249,Keyliane Abdallah,Marseille,fr Ligue 1,9,182,Forward,included
+525732,282,Malek El Mala,FC Koln,de Bundesliga,2,34,Forward,fewer_than_180_minutes
+525757,246,Rafik Messali,Toulouse,fr Ligue 1,8,473,Midfielder,included
+525813,2889,Darryl Bakola,Sassuolo,it Serie A,9,658,Midfielder,included
+526481,30,Mikey Moore,Tottenham,eng Premier League,2,90,Forward,fewer_than_180_minutes
+526481,282,Mikey Moore,FC Koln,de Bundesliga,9,587,Forward,included
+526625,72,Niccolò Fortini,Torino,it Serie A,5,268,Defender,included
+526988,7614,Abdoul Koné,RB Leipzig,de Bundesliga,2,20,Defender,fewer_than_180_minutes
+527113,59,Jonathan Asp Jensen,Deportivo de A Coruna,es La Liga,9,282,Midfielder,included
+527354,38,Alexander Røssing-Lelesiit,Hamburger SV,de Bundesliga,4,52,Forward,fewer_than_180_minutes
+527501,269,Gustavo Varela,Monza,it Serie A,10,850,Forward,included
+527638,86,Matteo Palma,Udinese,it Serie A,6,451,Defender,included
+528001,62,Yoel Lago,Celta Vigo,es La Liga,11,945,Defender,included
+528204,228,Mohamed Ouédraogo,Lyon,fr Ligue 1,1,90,Defender,fewer_than_180_minutes
+528869,810,Deniz Zeitler,Paderborn,de Bundesliga,2,76,Forward,fewer_than_180_minutes
+531093,86,Lazar Jovanovic,Udinese,it Serie A,2,26,Forward,fewer_than_180_minutes
+531127,1290,Ivan Smolcic,Como,it Serie A,8,228,Defender,included
+531460,70,Rafel Bauzà,Espanyol,es La Liga,6,234,Midfielder,included
+531676,162,Jaydee Canvot,Crystal Palace,eng Premier League,9,737,Defender,included
+531677,246,Mathis Saka,Toulouse,fr Ligue 1,1,4,Midfielder,fewer_than_180_minutes
+531773,308,Lasso Coulibaly,Auxerre,fr Ligue 1,1,13,Midfielder,fewer_than_180_minutes
+531850,39,Vitalie Becker,Schalke 04,de Bundesliga,7,294,Defender,included
+531855,810,Santiago Castañeda,Paderborn,de Bundesliga,10,900,Midfielder,included
+531859,1134,Frederik Schmahl,Elversberg,de Bundesliga,4,138,Midfielder,fewer_than_180_minutes
+531953,64,Pelayo Fernández,Rayo Vallecano,es La Liga,2,67,Defender,fewer_than_180_minutes
+532188,211,Promise David,Brighton,eng Premier League,2,23,Forward,fewer_than_180_minutes
+532224,217,Yanis Zouaoui,Le Havre,fr Ligue 1,1,40,Defender,fewer_than_180_minutes
+532237,607,Basar Önal,Lille,fr Ligue 1,4,211,Forward,included
+532302,1211,Nathan De Cat,Hoffenheim,de Bundesliga,2,30,Midfielder,fewer_than_180_minutes
+532577,24,Johan Manzambi,Aston Villa,eng Premier League,8,527,Midfielder,included
+532725,84,Rodrigo Mora,Roma,it Serie A,10,484,Midfielder,baseline_advanced_exposure_mismatch
+532785,1730,Noahkai Banks,Augsburg,de Bundesliga,4,360,Defender,included
+533010,211,Luka Vuskovic,Brighton,eng Premier League,10,888,Defender,included
+533015,211,Malick Yalcouyé,Brighton,eng Premier League,10,324,Midfielder,included
+533130,50,Berkay Yilmaz,Freiburg,de Bundesliga,1,8,Defender,fewer_than_180_minutes
+533382,16,Juan Angulo,Sunderland,eng Premier League,1,9,Forward,fewer_than_180_minutes
+533537,1290,Mattia Liberali,Como,it Serie A,6,198,Midfielder,included
+533784,189,Jannik Schuster,Brentford,eng Premier League,4,299,Defender,included
+533892,78,Alessandro Sugamele,Cagliari,it Serie A,2,78,Forward,fewer_than_180_minutes
+533922,214,Christos Mouzakitis,Hull,eng Premier League,1,16,Midfielder,fewer_than_180_minutes
+533923,211,Charalampos Kostoulas,Brighton,eng Premier League,10,731,Forward,included
+534072,282,Jahmai Simpson-Pusey,FC Koln,de Bundesliga,10,900,Defender,included
+534073,17,Stephen Mfuni,Coventry,eng Premier League,6,398,Defender,included
+534076,87,Justin Oboavwoduo,Juventus,it Serie A,1,3,Forward,fewer_than_180_minutes
+534281,228,Felix Bacher,Lyon,fr Ligue 1,9,732,Defender,included
+534461,16,Dayann Méthalie,Sunderland,eng Premier League,2,107,Defender,fewer_than_180_minutes
+534462,282,Reigan Heskey,FC Koln,de Bundesliga,5,53,Forward,fewer_than_180_minutes
+534590,55,Iker Córdoba,Valencia,es La Liga,3,102,Defender,fewer_than_180_minutes
+534793,1134,Noah Darvich,Elversberg,de Bundesliga,5,260,Midfielder,included
+534796,65,Marc Bernal,Barcelona,es La Liga,10,430,Midfielder,included
+534797,85,Toni Fernández,Venezia,it Serie A,3,58,Forward,fewer_than_180_minutes
+534901,170,César Palacios,Fulham,eng Premier League,9,286,Midfielder,included
+535020,148,Fabio Baldé,Strasbourg,fr Ligue 1,4,89,Forward,fewer_than_180_minutes
+535185,2332,Ibrahim Kanté,Brest,fr Ligue 1,3,28,Forward,fewer_than_180_minutes
+535536,24,Ibrahim Mbaye,Aston Villa,eng Premier League,8,175,Forward,fewer_than_180_minutes
+535735,162,Honest Ahanor,Crystal Palace,eng Premier League,3,161,Defender,fewer_than_180_minutes
+535736,87,Jeff Ekhator,Juventus,it Serie A,1,12,Forward,fewer_than_180_minutes
+535879,31,Harrison Armstrong,Everton,eng Premier League,10,862,Midfielder,included
+536128,44,Filippo Mane,Borussia Dortmund,de Bundesliga,2,48,Defender,fewer_than_180_minutes
+536242,53,Peio Canales,Athletic Club,es La Liga,10,664,Midfielder,included
+536243,53,Beñat Gerenabarrena,Athletic Club,es La Liga,10,667,Midfielder,included
+536355,2732,Matteo Cichella,Frosinone,it Serie A,9,354,Midfielder,included
+536414,217,Guy Noël Zohouri,Le Havre,fr Ligue 1,1,6,Midfielder,fewer_than_180_minutes
+536415,217,Daren Mosengo,Le Havre,fr Ligue 1,4,31,Midfielder,fewer_than_180_minutes
+536480,71,Massimo Pessina,Bologna,it Serie A,2,180,Goalkeeper,excluded_goalkeeper
+537235,839,Pau Navarro,Villarreal,es La Liga,6,432,Defender,included
+537713,31,Thierno Barry,Everton,eng Premier League,10,855,Forward,included
+538158,56,Yassir Zabiri,Racing Santander,es La Liga,12,803,Forward,included
+538255,269,Jay Robinson,Monza,it Serie A,9,575,Forward,included
+538450,16,Tymur Tutierov,Sunderland,eng Premier League,2,84,Forward,fewer_than_180_minutes
+538489,85,Lamine Fanne,Venezia,it Serie A,2,25,Midfielder,fewer_than_180_minutes
+538533,269,Eddy Kouadio,Monza,it Serie A,10,765,Defender,included
+538807,148,Conrad Harder,Strasbourg,fr Ligue 1,8,428,Forward,included
+538807,7614,Conrad Harder,RB Leipzig,de Bundesliga,1,7,Forward,fewer_than_180_minutes
+538873,228,Noah Nartey,Lyon,fr Ligue 1,9,292,Midfielder,included
+538923,87,Kerim Alajbegovic,Juventus,it Serie A,10,473,Forward,included
+538927,309,Andrija Bulatovic,Lens,fr Ligue 1,8,275,Midfielder,included
+539085,313,Abdelhamid Aït Boudlal,Rennes,fr Ligue 1,6,540,Defender,included
+539559,1290,Jesús Rodríguez,Como,it Serie A,4,175,Forward,fewer_than_180_minutes
+539650,308,Aristide Zossou,Auxerre,fr Ligue 1,5,131,Midfielder,fewer_than_180_minutes
+539663,41,Chema Andrés,VfB Stuttgart,de Bundesliga,1,2,Midfielder,fewer_than_180_minutes
+539663,211,Chema Andrés,Brighton,eng Premier League,7,454,Midfielder,included
+540462,167,Kaden Braithwaite,Manchester City,eng Premier League,1,1,Defender,fewer_than_180_minutes
+540684,607,Orlando Gill,Lille,fr Ligue 1,1,90,Goalkeeper,excluded_goalkeeper
+541108,607,Isaac Cossier,Lille,fr Ligue 1,3,48,Defender,fewer_than_180_minutes
+541331,309,Kyllian Antonio,Lens,fr Ligue 1,7,507,Defender,included
+541570,833,Matia Barzic,Elche,es La Liga,1,13,Defender,fewer_than_180_minutes
+541704,53,Maroan Sannadi,Athletic Club,es La Liga,7,255,Forward,included
+541854,832,Paco Cortés,Levante,es La Liga,6,81,Forward,fewer_than_180_minutes
+541868,69,Chupe,Malaga,es La Liga,12,877,Forward,included
+541871,68,Jon Gorrotxategi,Real Sociedad,es La Liga,9,405,Midfielder,included
+541900,56,Jorge Salinas,Racing Santander,es La Liga,11,897,Defender,included
+542892,614,Marius Louër,Angers,fr Ligue 1,2,49,Defender,fewer_than_180_minutes
+542894,246,Mathys Niflore,Toulouse,fr Ligue 1,2,109,Goalkeeper,excluded_goalkeeper
+544767,819,Jean Valou,Getafe,es La Liga,4,243,Defender,included
+545662,30,Luca Williams-Barnett,Tottenham,eng Premier League,3,73,Midfielder,fewer_than_180_minutes
+545675,54,Ángel Ortiz,Real Betis,es La Liga,5,234,Defender,included
+545956,56,Diego Díaz,Racing Santander,es La Liga,1,13,Midfielder,fewer_than_180_minutes
+546268,819,Óscar López,Getafe,es La Liga,2,10,Midfielder,fewer_than_180_minutes
+546570,68,Luken Beitia,Real Sociedad,es La Liga,3,270,Defender,included
+546572,60,Mikel Rodríguez,Deportivo Alaves,es La Liga,3,149,Midfielder,fewer_than_180_minutes
+546574,68,Alex Marchal,Real Sociedad,es La Liga,5,112,Forward,fewer_than_180_minutes
+546589,23,Aladji Bamba,Newcastle,eng Premier League,3,27,Midfielder,fewer_than_180_minutes
+546604,832,Axel Tape,Levante,es La Liga,1,28,Defender,fewer_than_180_minutes
+546936,613,Everton Pereira,Nice,fr Ligue 1,3,111,Midfielder,fewer_than_180_minutes
+547317,70,José Ángel,Espanyol,es La Liga,2,119,Defender,fewer_than_180_minutes
+547352,73,Christ Inao Oulaï,Fiorentina,it Serie A,7,306,Midfielder,included
+547375,611,Jean Vercruysse,Le Mans,fr Ligue 1,9,509,Midfielder,included
+547433,246,Ismaïl Diallo,Toulouse,fr Ligue 1,7,317,Defender,included
+547546,611,Noa Boissé,Le Mans,fr Ligue 1,9,551,Defender,included
+547547,611,Harold Voyer,Le Mans,fr Ligue 1,7,617,Defender,included
+547548,611,Théo Eyoum,Le Mans,fr Ligue 1,2,180,Defender,included
+547554,146,Gabin Bernardeau,Lorient,fr Ligue 1,10,557,Midfielder,included
+547569,611,Milan Robin,Le Mans,fr Ligue 1,1,9,Midfielder,fewer_than_180_minutes
+547619,80,Sankhoun Diawara,AC Milan,it Serie A,4,267,Defender,included
+547622,50,Cyriaque Irié,Freiburg,de Bundesliga,7,139,Forward,fewer_than_180_minutes
+548106,26,Víctor Muñoz,Liverpool,eng Premier League,9,458,Forward,included
+548299,2332,Raphaël Le Guen,Brest,fr Ligue 1,5,450,Defender,included
+548566,26,Rio Ngumoha,Liverpool,eng Premier League,8,204,Forward,included
+549006,248,Mathys Detourbet,Monaco,fr Ligue 1,8,289,Forward,included
+549132,1134,David Mokwa,Elversberg,de Bundesliga,10,732,Forward,included
+549133,42,Patrice Covic,Werder Bremen,de Bundesliga,1,5,Midfielder,fewer_than_180_minutes
+549160,613,Djibril Coulibaly,Nice,fr Ligue 1,10,642,Midfielder,included
+549576,2332,Djylian N'Guessan,Brest,fr Ligue 1,3,28,Forward,fewer_than_180_minutes
+550174,78,Alessandro Romano,Cagliari,it Serie A,12,1039,Midfielder,included
+550465,36,Christian Kofane,Bayer Leverkusen,de Bundesliga,5,157,Forward,fewer_than_180_minutes
+550549,2832,Patrick Zabi,Paris FC,fr Ligue 1,8,116,Midfielder,fewer_than_180_minutes
+550581,282,Joël Schmied,FC Koln,de Bundesliga,7,352,Defender,included
+550709,50,Keisuke Goto,Freiburg,de Bundesliga,9,182,Forward,included
+550830,313,Henrick Do Marcolino,Rennes,fr Ligue 1,1,12,Forward,fewer_than_180_minutes
+551011,2889,Laurs Skjellerup,Sassuolo,it Serie A,1,8,Forward,fewer_than_180_minutes
+551088,1730,Hennes Behrens,Augsburg,de Bundesliga,9,810,Defender,included
+551091,810,Luka Djuric,Paderborn,de Bundesliga,1,13,Midfielder,fewer_than_180_minutes
+551153,2332,Justin Bourgault,Brest,fr Ligue 1,1,2,Defender,fewer_than_180_minutes
+551186,54,Pablo García,Real Betis,es La Liga,3,51,Forward,fewer_than_180_minutes
+551186,56,Pablo García,Racing Santander,es La Liga,8,354,Forward,included
+551822,44,Kauã Prates,Borussia Dortmund,de Bundesliga,1,6,Defender,fewer_than_180_minutes
+551925,300,Relja Obric,Atalanta,it Serie A,5,350,Defender,included
+551965,23,Bazoumana Touré,Newcastle,eng Premier League,6,118,Forward,fewer_than_180_minutes
+552235,613,Zoumana Diallo,Nice,fr Ligue 1,1,60,Forward,fewer_than_180_minutes
+552277,42,Dariusz Stalmach,Werder Bremen,de Bundesliga,6,109,Midfielder,fewer_than_180_minutes
+552278,219,Fabio Gruber,Mainz 05,de Bundesliga,6,540,Defender,included
+552363,42,Mick Schmetgens,Werder Bremen,de Bundesliga,7,194,Defender,included
+552573,23,Sean Steur,Newcastle,eng Premier League,8,330,Midfielder,included
+553350,607,Soriba Diaoune,Lille,fr Ligue 1,4,268,Forward,included
+554472,148,Karim Coulibaly,Strasbourg,fr Ligue 1,8,478,Defender,included
+554519,217,Rayan Fofana,Le Havre,fr Ligue 1,9,486,Forward,included
+554952,309,Souleymane Sagnan,Lens,fr Ligue 1,3,246,Defender,included
+555021,148,Genesis Antwi,Strasbourg,fr Ligue 1,8,709,Defender,included
+555136,70,Roger Hinojo,Espanyol,es La Liga,11,762,Defender,included
+555161,313,Gonçalo Oliveira,Rennes,fr Ligue 1,1,82,Defender,fewer_than_180_minutes
+555179,148,Lucas Høgsberg,Strasbourg,fr Ligue 1,6,378,Defender,included
+555332,24,Brian Madjo,Aston Villa,eng Premier League,3,29,Forward,fewer_than_180_minutes
+555515,73,Valde,Fiorentina,it Serie A,8,442,Defender,included
+556058,146,Arsène Kouassi,Lorient,fr Ligue 1,10,900,Defender,included
+556141,833,Umaru,Elche,es La Liga,1,21,Forward,fewer_than_180_minutes
+557000,52,Yan Diomande,Real Madrid,es La Liga,12,716,Forward,included
+557295,24341,Thomás de Martis,Parma Calcio 1913,it Serie A,1,1,Forward,fewer_than_180_minutes
+557454,75,Matteo Lavelli,Inter,it Serie A,1,5,Forward,fewer_than_180_minutes
+557549,276,Alisson Santos,Napoli,it Serie A,4,216,Forward,included
+557706,37,Lennart Karl,Bayern Munich,de Bundesliga,9,411,Midfielder,included
+557883,2832,Rudy Matondo,Paris FC,fr Ligue 1,10,315,Midfielder,included
+557907,45,Otávio,Eintracht Frankfurt,de Bundesliga,1,5,Defender,fewer_than_180_minutes
+558190,228,Mathys de Carvalho,Lyon,fr Ligue 1,1,69,Midfielder,fewer_than_180_minutes
+558193,228,Alejandro Gomes Rodríguez,Lyon,fr Ligue 1,1,11,Forward,fewer_than_180_minutes
+558845,308,Telli Siwe,Auxerre,fr Ligue 1,1,64,Defender,fewer_than_180_minutes
+558992,72,Alessio Cacciamani,Torino,it Serie A,10,746,Midfielder,included
+559360,614,Prosper Peter,Angers,fr Ligue 1,10,488,Forward,included
+559489,65,Hamza Abdelkarim,Barcelona,es La Liga,2,12,Forward,fewer_than_180_minutes
+559897,246,Ilyas Azizi,Toulouse,fr Ligue 1,7,360,Forward,included
+560362,53,Alejandro Rego,Athletic Club,es La Liga,4,64,Midfielder,fewer_than_180_minutes
+560433,39,Mertcan Ayhan,Schalke 04,de Bundesliga,4,167,Defender,fewer_than_180_minutes
+560493,304,Quentin Ndjantou,Paris Saint-Germain,fr Ligue 1,3,48,Forward,fewer_than_180_minutes
+560627,300,Javison Idele,Atalanta,it Serie A,1,14,Midfielder,fewer_than_180_minutes
+561984,17,Caleb Yirenkyi,Coventry,eng Premier League,10,652,Midfielder,included
+562981,55,Ryunosuke Sato,Valencia,es La Liga,5,297,Midfielder,included
+563779,32,Shea Lacey,Manchester United,eng Premier League,3,46,Forward,fewer_than_180_minutes
+564821,278,David Puczka,Genoa,it Serie A,4,139,Defender,fewer_than_180_minutes
+565461,44,Samuele Inácio,Borussia Dortmund,de Bundesliga,2,6,Forward,fewer_than_180_minutes
+565462,44,Mathis Albert,Borussia Dortmund,de Bundesliga,2,38,Forward,fewer_than_180_minutes
+566483,249,Tochukwu Nnadi,Marseille,fr Ligue 1,7,409,Midfielder,included
+566595,219,Otto Ruoppi,Mainz 05,de Bundesliga,3,29,Midfielder,fewer_than_180_minutes
+566743,134,Jan Leszczynski,Borussia M.Gladbach,de Bundesliga,3,183,Defender,included
+568257,810,Ruben Müller,Paderborn,de Bundesliga,3,138,Defender,fewer_than_180_minutes
+568298,45,Jeremiaha Maluze,Eintracht Frankfurt,de Bundesliga,2,180,Defender,included
+568403,1730,Uchenna Ogundu,Augsburg,de Bundesliga,3,20,Forward,fewer_than_180_minutes
+568737,819,Davinchi,Getafe,es La Liga,7,183,Defender,included
+569759,42,Salim Musah,Werder Bremen,de Bundesliga,3,48,Forward,fewer_than_180_minutes
+570078,282,Paul Okon-Engstler,FC Koln,de Bundesliga,8,401,Midfielder,included
+570091,134,Zento Uno,Borussia M.Gladbach,de Bundesliga,6,408,Midfielder,included
+570092,217,Sota Nakamura,Le Havre,fr Ligue 1,9,388,Forward,included
+570315,278,Robinho Júnior,Genoa,it Serie A,1,7,Forward,fewer_than_180_minutes
+571738,1211,Cajetan Lenz,Hoffenheim,de Bundesliga,1,3,Midfielder,fewer_than_180_minutes
+571885,80,Christian Comotto,AC Milan,it Serie A,2,4,Midfielder,fewer_than_180_minutes
+571994,13,Max Dowman,Arsenal,eng Premier League,2,19,Forward,fewer_than_180_minutes
+572003,78,Joseph Liteta,Cagliari,it Serie A,4,61,Midfielder,fewer_than_180_minutes
+572005,78,Yael Trepy,Cagliari,it Serie A,4,80,Forward,fewer_than_180_minutes
+572174,217,Lamine N'Diaye,Le Havre,fr Ligue 1,5,240,Defender,included
+572375,304,Dro Fernández,Paris Saint-Germain,fr Ligue 1,7,245,Midfielder,included
+572954,86,Giulio Vinciati,Udinese,it Serie A,1,7,Forward,fewer_than_180_minutes
+573881,219,Kacper Potulski,Mainz 05,de Bundesliga,9,710,Defender,included
+574054,24341,Ousmane Diallo,Parma Calcio 1913,it Serie A,3,52,Forward,fewer_than_180_minutes
+574364,246,Seny Koumbassa,Toulouse,fr Ligue 1,6,288,Defender,included
+574367,246,Alexis Vossah,Toulouse,fr Ligue 1,8,299,Midfielder,included
+575106,607,Maxima Goffi,Lille,fr Ligue 1,4,269,Defender,included
+575108,228,Khalis Merah,Lyon,fr Ligue 1,7,241,Midfielder,included
+575110,228,Rémi Himbert,Lyon,fr Ligue 1,2,64,Forward,fewer_than_180_minutes
+575454,613,Hamza Koutoune,Nice,fr Ligue 1,4,58,Defender,fewer_than_180_minutes
+575655,134,Wael Mohya,Borussia M.Gladbach,de Bundesliga,10,625,Midfielder,included
+576066,24,George Hemmings,Aston Villa,eng Premier League,6,319,Midfielder,included
+577174,79,Olaf Gorter,Lecce,it Serie A,4,196,Midfielder,included
+577403,52,Thiago Pitarch,Real Madrid,es La Liga,1,1,Midfielder,fewer_than_180_minutes
+577575,810,Niklas Mohr,Paderborn,de Bundesliga,1,1,Midfielder,fewer_than_180_minutes
+577894,308,Elikya Legros,Auxerre,fr Ligue 1,5,155,Defender,fewer_than_180_minutes
+578262,55,Aimar Blázquez,Valencia,es La Liga,2,39,Forward,fewer_than_180_minutes
+578266,832,Nacho Pérez,Levante,es La Liga,11,628,Defender,included
+578366,131,Mauro Echegoyen,Osasuna,es La Liga,1,27,Midfielder,fewer_than_180_minutes
+578592,84,Emanuele Lulli,Roma,it Serie A,8,533,Defender,baseline_advanced_exposure_mismatch
+578793,246,Julián Vignolo,Toulouse,fr Ligue 1,5,186,Forward,included
+581362,24341,Sascha Britschgi,Parma Calcio 1913,it Serie A,10,628,Defender,baseline_advanced_exposure_mismatch
+582356,278,Ethan Meichtry,Genoa,it Serie A,7,78,Midfielder,fewer_than_180_minutes
+583276,16,Jules Ahoka,Sunderland,eng Premier League,3,201,Midfielder,included
+584098,217,Enzo Koffi,Le Havre,fr Ligue 1,10,422,Forward,included
+584301,78,Nicola Grandu,Cagliari,it Serie A,2,143,Midfielder,fewer_than_180_minutes
+584515,54,José Antonio Morante,Real Betis,es La Liga,2,13,Forward,fewer_than_180_minutes
+584927,167,Ryan McAidoo,Manchester City,eng Premier League,3,32,Forward,fewer_than_180_minutes
+584953,248,Pape Cabral,Monaco,fr Ligue 1,1,14,Midfielder,fewer_than_180_minutes
+586240,56,Sergio Martínez,Racing Santander,es La Liga,2,115,Midfielder,fewer_than_180_minutes
+587695,269,Yvan Maye,Monza,it Serie A,3,55,Defender,fewer_than_180_minutes
+587699,2889,Simone Cinquegrano,Sassuolo,it Serie A,9,610,Midfielder,included
+591617,65,Xavi Espart,Barcelona,es La Liga,8,650,Defender,included
+591723,614,Harouna Djibirin,Angers,fr Ligue 1,9,160,Forward,fewer_than_180_minutes
+598152,249,Tadjidine Mmadi,Marseille,fr Ligue 1,2,20,Forward,fewer_than_180_minutes
+598467,62,Andrés Antañón,Celta Vigo,es La Liga,3,147,Midfielder,fewer_than_180_minutes
+598468,62,Hugo Burcio,Celta Vigo,es La Liga,6,134,Midfielder,fewer_than_180_minutes
+598590,59,Bil Nsongo,Deportivo de A Coruna,es La Liga,13,870,Forward,included
+599169,39,Luca Vozar,Schalke 04,de Bundesliga,1,16,Midfielder,fewer_than_180_minutes
+599413,68,Job Ochieng,Real Sociedad,es La Liga,9,313,Forward,included
+599694,229,Patrick Beach,Troyes,fr Ligue 1,7,630,Goalkeeper,excluded_goalkeeper
+599855,24341,Abdou-Salam Konate,Parma Calcio 1913,it Serie A,2,94,Midfielder,fewer_than_180_minutes
+599927,304,David Boly,Paris Saint-Germain,fr Ligue 1,1,19,Defender,fewer_than_180_minutes
+602167,2889,Tommaso Macchioni,Sassuolo,it Serie A,1,74,Defender,fewer_than_180_minutes
+602515,60,Xanet Oláiz,Deportivo Alaves,es La Liga,2,20,Defender,fewer_than_180_minutes
+602560,7614,Samba Konaté,RB Leipzig,de Bundesliga,2,12,Forward,fewer_than_180_minutes
+602708,611,William Harhouz,Le Mans,fr Ligue 1,4,68,Forward,fewer_than_180_minutes
+602812,229,Yvann Titi,Troyes,fr Ligue 1,3,118,Defender,fewer_than_180_minutes
+602813,229,Merwan Ifnaoui,Troyes,fr Ligue 1,8,656,Midfielder,included
+602815,229,Noah Donkor,Troyes,fr Ligue 1,5,177,Defender,fewer_than_180_minutes
+602817,229,Anis Ouzenadji,Troyes,fr Ligue 1,6,540,Defender,included
+602909,38,Shafiq Nandja,Hamburger SV,de Bundesliga,5,361,Defender,included
+603190,839,Carlos Maciá,Villarreal,es La Liga,8,368,Midfielder,included
+604188,134,Fritz Fleck,Borussia M.Gladbach,de Bundesliga,1,10,Midfielder,fewer_than_180_minutes
+604365,832,Kareem Tunde,Levante,es La Liga,1,14,Forward,fewer_than_180_minutes
+604368,131,Unai Santos,Osasuna,es La Liga,3,209,Defender,included
+604987,614,Maël Gernigon,Angers,fr Ligue 1,2,118,Defender,fewer_than_180_minutes
+604989,2332,Mathis Lainé,Brest,fr Ligue 1,4,15,Forward,fewer_than_180_minutes
+605047,1730,Tim Schnitzer,Augsburg,de Bundesliga,1,17,Midfielder,fewer_than_180_minutes
+605071,229,Christ Batola,Troyes,fr Ligue 1,1,12,Forward,fewer_than_180_minutes
+605076,146,Mamadou Koné,Lorient,fr Ligue 1,9,389,Forward,included
+605150,308,Lamfia Dioubaté,Auxerre,fr Ligue 1,4,45,Midfielder,fewer_than_180_minutes
+605151,248,Ilane Touré,Monaco,fr Ligue 1,1,10,Midfielder,fewer_than_180_minutes
+605289,269,Mathis Mout,Monza,it Serie A,8,256,Midfielder,included
+605344,45,Keita Kosugi,Eintracht Frankfurt,de Bundesliga,8,632,Defender,included
+605345,45,Love Arrhov,Eintracht Frankfurt,de Bundesliga,4,39,Midfielder,fewer_than_180_minutes
+605380,45,Ayoube Amaimouni-Echghouyab,Eintracht Frankfurt,de Bundesliga,5,107,Forward,fewer_than_180_minutes
+605419,607,Angel Yondjo,Lille,fr Ligue 1,1,10,Forward,fewer_than_180_minutes
+605436,67,Julio Díaz,Sevilla,es La Liga,6,104,Defender,fewer_than_180_minutes
+605437,56,Iker Luque,Racing Santander,es La Liga,6,338,Forward,included
+605523,1134,Raif Adam,Elversberg,de Bundesliga,5,58,Forward,fewer_than_180_minutes
+605995,24341,Dominik Drobnic,Parma Calcio 1913,it Serie A,6,451,Defender,included
+606004,170,Manuel Ángel,Fulham,eng Premier League,1,19,Midfielder,fewer_than_180_minutes
+606073,16,Jocelin Ta Bi,Sunderland,eng Premier League,1,17,Forward,fewer_than_180_minutes
+606459,45,Malik Pimpong,Eintracht Frankfurt,de Bundesliga,3,33,Forward,fewer_than_180_minutes
+606483,41,Yanik Spalt,VfB Stuttgart,de Bundesliga,3,139,Defender,fewer_than_180_minutes
+606532,214,Lucas Herrington,Hull,eng Premier League,8,354,Defender,included
+607388,38,Louis Lemke,Hamburger SV,de Bundesliga,6,325,Defender,included
+607609,611,Adil Bourabaa,Le Mans,fr Ligue 1,5,398,Midfielder,included
+607629,1290,Adrian Lahdo,Como,it Serie A,2,18,Midfielder,fewer_than_180_minutes
+608138,44,Luca Reggiani,Borussia Dortmund,de Bundesliga,1,27,Defender,fewer_than_180_minutes
+608279,1211,Valentin Lässig,Hoffenheim,de Bundesliga,1,1,Defender,fewer_than_180_minutes
+608421,78,Paul Mendy,Cagliari,it Serie A,12,793,Forward,included
+609014,278,Samuel Wiafe,Genoa,it Serie A,6,356,Midfielder,included
+609574,55,Aaron Mayol,Valencia,es La Liga,5,355,Midfielder,included
+614510,214,Elliot Stroud,Hull,eng Premier League,8,504,Midfielder,included
+617819,833,Javi Morcillo,Elche,es La Liga,10,745,Midfielder,included
+619549,796,Linus Güther,Union Berlin,de Bundesliga,3,26,Forward,fewer_than_180_minutes
+619609,614,Bané Diatta,Angers,fr Ligue 1,5,124,Midfielder,fewer_than_180_minutes
+620098,249,Nouhoum Kamissoko,Marseille,fr Ligue 1,3,159,Midfielder,fewer_than_180_minutes
+621717,249,Kelyann Bezahaf,Marseille,fr Ligue 1,3,113,Defender,fewer_than_180_minutes
+621852,148,Yaya Diémé,Strasbourg,fr Ligue 1,3,55,Forward,fewer_than_180_minutes
+621893,67,Nico Guillén,Sevilla,es La Liga,2,91,Midfielder,fewer_than_180_minutes
+622003,309,Mezian Mesloub,Lens,fr Ligue 1,5,149,Midfielder,fewer_than_180_minutes
+623567,211,Zadok Yohanna,Brighton,eng Premier League,1,12,Forward,fewer_than_180_minutes
+624395,42,Oskar Wójcik,Werder Bremen,de Bundesliga,4,114,Defender,fewer_than_180_minutes
+624837,71,Marco Libra,Bologna,it Serie A,3,93,Midfielder,fewer_than_180_minutes
+625101,84,Alessandro Di Nunzio,Roma,it Serie A,1,2,Midfielder,fewer_than_180_minutes
+625161,810,Clemens Lippmann,Paderborn,de Bundesliga,3,49,Defender,fewer_than_180_minutes
+631146,1211,Natnael Abraha,Hoffenheim,de Bundesliga,1,90,Defender,fewer_than_180_minutes
+631884,59,Bright Ede,Deportivo de A Coruna,es La Liga,6,461,Defender,included
+635418,246,Christ Tapé,Toulouse,fr Ligue 1,10,894,Defender,included
+635815,1211,Jykese Fields,Hoffenheim,de Bundesliga,1,3,Forward,fewer_than_180_minutes
+637210,832,Yanis Musuayi,Levante,es La Liga,4,124,Forward,fewer_than_180_minutes
+638021,796,Mekhi Gray,Union Berlin,de Bundesliga,4,106,Forward,fewer_than_180_minutes
+638280,42,Paul Erevbenagie,Werder Bremen,de Bundesliga,4,41,Forward,fewer_than_180_minutes
+638607,2832,Emmanuel Mbemba,Paris FC,fr Ligue 1,3,50,Defender,fewer_than_180_minutes
+640448,45,Niko Ilicevic,Eintracht Frankfurt,de Bundesliga,2,27,Midfielder,fewer_than_180_minutes
+640457,37,Tim Binder,Bayern Munich,de Bundesliga,1,45,Forward,fewer_than_180_minutes
+640690,15,Mahdi Nicoll-Jazuli,Chelsea,eng Premier League,1,3,Midfielder,fewer_than_180_minutes
+640699,832,Ifeanyi Ndukwe,Levante,es La Liga,8,542,Defender,included
+640745,69,Juani,Malaga,es La Liga,1,11,Forward,fewer_than_180_minutes
+640749,839,Nizar,Villarreal,es La Liga,2,10,Forward,fewer_than_180_minutes
+641046,65,Brian Fariñas,Barcelona,es La Liga,2,136,Midfielder,fewer_than_180_minutes
+641096,63,Jorge Domínguez,Atletico Madrid,es La Liga,1,46,Defender,fewer_than_180_minutes
+641142,613,Xavier Mandza,Nice,fr Ligue 1,10,826,Midfielder,included
+641371,278,Adam Zulevic,Genoa,it Serie A,1,3,Forward,fewer_than_180_minutes
+641375,148,Jacobo Ortega,Strasbourg,fr Ligue 1,10,396,Forward,included
+641813,64,Gnangoro,Rayo Vallecano,es La Liga,9,250,Midfielder,included
+642004,79,Paco Esteban,Lecce,it Serie A,8,266,Forward,included
+642014,1211,Yasin Zor,Hoffenheim,de Bundesliga,1,3,Forward,fewer_than_180_minutes
+642119,246,Sion Oppong,Toulouse,fr Ligue 1,7,236,Forward,included
+642596,248,Safouane Benzahra,Monaco,fr Ligue 1,2,42,Midfielder,fewer_than_180_minutes
+642597,248,Anis Soubeir,Monaco,fr Ligue 1,4,81,Midfielder,fewer_than_180_minutes
+642598,248,Oumar Konaté,Monaco,fr Ligue 1,1,9,Forward,fewer_than_180_minutes
+643385,134,Mathieu Nguefack,Borussia M.Gladbach,de Bundesliga,6,185,Midfielder,included
+643386,134,Iaia Danfa,Borussia M.Gladbach,de Bundesliga,1,12,Forward,fewer_than_180_minutes
+643601,24341,Simone Lontani,Parma Calcio 1913,it Serie A,12,572,Forward,baseline_advanced_exposure_mismatch
+644082,832,Marc Santos,Levante,es La Liga,3,48,Defender,fewer_than_180_minutes
+644183,2889,Gabriel Kulla,Sassuolo,it Serie A,2,3,Forward,fewer_than_180_minutes
+644193,833,Álvaro Padilla,Elche,es La Liga,1,9,Forward,fewer_than_180_minutes
+644956,229,Idrissa Soukouna,Troyes,fr Ligue 1,1,18,Midfielder,fewer_than_180_minutes
+644957,229,Yacouba Koné,Troyes,fr Ligue 1,5,29,Forward,fewer_than_180_minutes
+644960,613,Aboulaye Camara,Nice,fr Ligue 1,1,5,Midfielder,fewer_than_180_minutes
+645115,217,Djibril Ouziad,Le Havre,fr Ligue 1,10,694,Defender,included
+645133,219,Rael Nakuzola,Mainz 05,de Bundesliga,3,39,Defender,fewer_than_180_minutes
+645738,38,Jason Bissi Mouelle,Hamburger SV,de Bundesliga,1,1,Defender,fewer_than_180_minutes
+648268,246,Aymen Amaaouch,Toulouse,fr Ligue 1,1,1,Forward,fewer_than_180_minutes
+648498,613,Djelan Morana,Nice,fr Ligue 1,1,8,Forward,fewer_than_180_minutes
+649901,217,Hakim Dongopandji,Le Havre,fr Ligue 1,5,70,Forward,fewer_than_180_minutes
+655061,53,Christian Imga,Athletic Club,es La Liga,1,22,Forward,fewer_than_180_minutes
+655209,308,Youssef Khoudda,Auxerre,fr Ligue 1,3,21,Forward,fewer_than_180_minutes
+657076,53,Txus Vizcay,Athletic Club,es La Liga,2,10,Forward,fewer_than_180_minutes
+658267,70,Alejandro Santiago,Espanyol,es La Liga,3,249,Forward,included
+658268,70,Jan Peries,Espanyol,es La Liga,1,13,Forward,fewer_than_180_minutes
+659301,611,Adnane Kharroubi,Le Mans,fr Ligue 1,1,24,Forward,fewer_than_180_minutes
+661193,37,Noah Codjo-Evora,Bayern Munich,de Bundesliga,1,3,Forward,fewer_than_180_minutes
+661195,217,Bocar Wade,Le Havre,fr Ligue 1,1,3,Defender,fewer_than_180_minutes
