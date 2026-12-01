@@ -1,7 +1,34 @@
 # Football Role Explorer
 
-Open **[index.html](index.html)** in a browser. The complete site works offline;
-keep this folder's files together. No Python server, package install or account is needed to view it.
+## Open the published website
+
+**[Open Football Role Explorer](https://zaiddib1.github.io/AI_Football_Project/)**
+
+The default view is **Position models**. Use the tabs for feature importance,
+accuracy and time, player styles, and player stories; the tuning results are linked
+from the position-model view. No installation or account is needed.
+
+Direct links: [parameter tuning](https://zaiddib1.github.io/AI_Football_Project/#tuning),
+[player styles](https://zaiddib1.github.io/AI_Football_Project/#styles), and
+[player stories](https://zaiddib1.github.io/AI_Football_Project/#cases).
+
+## View locally or offline
+
+Download and extract the repository using **Code → Download ZIP** on GitHub, or
+clone it. Open **`docs/index.html`** in a browser and keep the entire `docs/` folder
+together. Plotly, display data, styles and images are bundled locally; viewing the
+site does not require Python or rerunning the models.
+
+For an optional local server, run this from the repository root:
+
+```sh
+python3 -m http.server 8000 --directory docs
+```
+
+Open **[http://localhost:8000/](http://localhost:8000/)** and stop the server with
+**Ctrl+C** when finished. No project dependencies are needed for this command.
+
+## Explore the results
 
 The **[visual edition](visual.html)** adds locally bundled football photography and original
 icons. It includes the same analyses and all 15 player stories. Its entry point and frontend
@@ -103,10 +130,17 @@ It also regenerates interpretation counts from saved predictions, without fittin
 Refresh only those explanations with `python scripts/build_model_interpretation.py`.
 Browser tests require Google Chrome. Plotly.js is bundled locally with its MIT license.
 
-For HTTP preview: `python3 -m http.server 8000 --directory site`, then open
-`http://localhost:8000`. For static hosting, use this entire `site/` folder as the publish
-directory. Links work under a project subpath. Use `#models`, `#runtime` or `#styles`
-at the end of the URL to start a slide demonstration on a particular view.
+## GitHub Pages and presentation links
+
+For branch-based GitHub Pages hosting, select **Settings → Pages → Deploy from a
+branch → main → /docs → Save**. For Actions-based hosting, publish the contents
+of `docs/` with `index.html` at the artifact root. The current published address is
+**[Football Role Explorer](https://zaiddib1.github.io/AI_Football_Project/)**;
+`/docs/` is the source folder and is omitted from the public URL.
+Check the deployment status in GitHub and use **Visit site** after it succeeds.
+
+Links work under a project subpath. Use `#models`, `#importance`, `#runtime` or
+`#styles` at the end of the URL to start a slide demonstration on a particular view.
 Use `#tuning` to jump to the parameter-search results, `#cases` to open player stories,
 or `#case/pedri` to open a specific player record.
 
